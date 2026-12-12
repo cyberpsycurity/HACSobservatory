@@ -126,7 +126,7 @@ Requested 12 Dec 2026: place local incidents where they hit, and national organi
 
 ## Picks: "Who wins? AI vs HACS"
 
-A just-for-fun tracker, no money. Friends back the side they think will win. Picks are added by hand
+Friends back the side they think will win. Picks are added by hand
 by the site owner; the page has no input form.
 
 The file is `data/picks.json`.
