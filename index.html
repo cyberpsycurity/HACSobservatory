@@ -123,6 +123,18 @@ footer p{max-width:80ch}
 .tband .sky{position:absolute;z-index:-1;top:-28px;left:calc(50% - 50vw);width:100vw;height:calc(100% + 36px);pointer-events:none;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 60%);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 60%)}
 .mark{display:inline-block;width:.8em;height:.8em;vertical-align:-.08em;margin-left:.25em;color:#0b1b2e}
 @media(max-width:600px){.tband .sky{opacity:.75}}
+.viewsw{display:flex;justify-content:flex-end;margin:22px 0 -8px}
+.viewsw .seg{display:inline-flex;background:#e3e8ef;border-radius:99px;padding:3px}
+.viewsw button{font:inherit;font-size:14px;font-weight:600;color:#3a4a5e;background:transparent;border:0;border-radius:99px;padding:8px 16px;min-height:40px;cursor:pointer}
+.viewsw button[aria-pressed="true"]{background:#0b1b2e;color:#fff}
+.viewsw button:focus-visible{outline:3px solid #1d47c8;outline-offset:2px}
+.mtn{display:block;width:100%;height:auto;margin:18px 0 0;max-height:520px}
+.mtn text{font-family:inherit}
+.mtn .clb{transition:transform 1.8s cubic-bezier(.3,.7,.3,1)}
+.mtn .flg{transition:opacity .5s 1.4s}
+.mtn.pre .flg{opacity:0}
+.mtn .bob{animation:mbob .5s ease-in-out 4 alternate}
+@keyframes mbob{to{transform:translateY(-3px)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[▲▼]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -134,6 +146,7 @@ footer p{max-width:80ch}
   <h1><b>HACS Observatory</b><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(35 20 24)"><path d="M6 22 A14 8 0 0 0 34 22 Z"/><path d="M20 22 V11"/><circle cx="20" cy="9.5" r="1.8" fill="currentColor" stroke="none"/></g><path d="M18 31 L13 43 M22 31 L28 43 M10 43 H31"/><path d="M33 9 a6 6 0 0 1 6 6" stroke="#b3122e"/><path d="M33 3.5 a11.5 11.5 0 0 1 11.5 11.5" stroke="#1d47c8"/></svg><br><span id="headline">Australia's cyber attacks since 4 December 2026</span></h1>
   <p class="lede">Since 4 December, Australian organisations have reported a run of cyber attacks. For each one we record two things: whether AI was involved, and whether a human factor was involved, such as phishing, social engineering or a tricked IT help desk. Each is either mentioned or confirmed.</p>
   </div>
+  <div class="viewsw" id="viewSw" role="group" aria-label="Top graphic"><div class="seg"><button type="button" data-v="std" aria-pressed="true">Standard</button><button type="button" data-v="fun" aria-pressed="false">Fun</button></div></div>
   <div id="figs" aria-live="polite"></div>
   <div class="tick" id="tick" role="timer" aria-live="off"><div class="lv"><i class="dot"></i><span id="tLab">Next check for new incidents</span></div><div class="clk" id="tClk"></div><div class="nx" id="tNx"></div><i class="pr" id="tPr"></i></div>
  </div>
@@ -225,9 +238,11 @@ function summary(){
  const ac=cnt(aiLevel,"confirmed"),am=n-cnt(aiLevel,"none"),hc=cnt(hfLevel,"confirmed"),hm=n-cnt(hfLevel,"none");
  $("headline").textContent=n?`${n} Australian cyber attacks since 4 December`:"Australia's cyber attacks since 4 December 2026";
  const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%";
- $("figs").innerHTML=`<div class="vs"><div class="side ai"><span class="lab">AI</span><span class="big">${am}</span><span class="sm">mentioned, <b>${ac}</b> confirmed</span></div><div class="side r hacs"><span class="lab">Human factor</span><span class="big">${hm}</span><span class="sm">mentioned, <b>${hc}</b> confirmed</span></div></div>
+ const std=`<div class="vs"><div class="side ai"><span class="lab">AI</span><span class="big">${am}</span><span class="sm">mentioned, <b>${ac}</b> confirmed</span></div><div class="side r hacs"><span class="lab">Human factor</span><span class="big">${hm}</span><span class="sm">mentioned, <b>${hc}</b> confirmed</span></div></div>
   <div class="ebar" role="img" aria-label="Out of ${n} attacks: AI mentioned in ${am}, confirmed in ${ac}. Human factor mentioned in ${hm}, confirmed in ${hc}."><div class="grp" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div><div class="grp r" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div></div>
   <div class="ekey"><span><i class="aic" style="background:#b3122e"></i>AI confirmed</span><span><i style="background:#f2a3b1"></i>AI mentioned</span><span><i style="background:#a9c0ff"></i>Human factor mentioned</span><span><i style="background:#1d47c8"></i>Human factor confirmed</span><span class="note">The bar spans ${2*n}: each side reaches the middle line at ${n}, the number of attacks, and the bar grows as attacks are added. Dark = confirmed by the organisation or an official. Light = mentioned in coverage only.</span></div>`;
+ $("figs").innerHTML=view==="fun"?mountain(n,am,ac,hm,hc):std;
+ if(view==="fun")climb();
 }
 
 function render(){
@@ -298,6 +313,58 @@ function tick(){
  $("tPr").style.width=running?"":((now-prev)/(next-prev)*100).toFixed(2)+"%";
 }
 tick();setInterval(tick,1000);
+// Fun view: two climbers race up the two faces of one mountain. Summit = all attacks.
+let view="std",animate=true;
+try{if(localStorage.getItem("hacs-view")==="fun")view="fun"}catch(e){}
+const MB=330,MS=56,ML=40,MR=560,MX=300;
+const facePt=(side,f)=>side<0?[ML+(MX-ML)*f,MB-(MB-MS)*f]:[MR-(MR-MX)*f,MB-(MB-MS)*f];
+function hiker(col,dark){return `<path d="M-4 0 L-1 -11 L5 -1" fill="none" stroke="#2b3a4c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-11" y="-24" width="7" height="12" rx="2.5" fill="${dark}"/><rect x="-6" y="-25" width="12" height="15" rx="4" fill="${col}"/>
+<path d="M3 -20 L9 -14" stroke="${col}" stroke-width="3.5" stroke-linecap="round"/><path d="M9 -22 L12 1" stroke="#5b6b7d" stroke-width="2" stroke-linecap="round"/><path d="M7 -23 L12 -22" stroke="#5b6b7d" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1" cy="-31" r="5.5" fill="#f2d3b5"/><path d="M-5 -32 A6 6 0 0 1 7 -32 Z" fill="${dark}"/><circle cx="4" cy="-31" r="1" fill="#2b3a4c"/>`}
+function mountain(n,am,ac,hm,hc){
+ const N=Math.max(1,n),step=N<=20?5:N<=60?10:20;
+ const fa=am/N,fh=hm/N,ca=ac/N,ch=hc/N;
+ const lead=am===hm?`Neck and neck at ${am}`:am>hm?`AI leads, ${am} to ${hm}`:`Human factor leads, ${hm} to ${am}`;
+ let ticks="";
+ for(let v=step;v<N;v+=step){for(const s of [-1,1]){const [x,y]=facePt(s,v/N);ticks+=`<path d="M${x} ${y} l${s*-8} 0" stroke="#9aa8b8" stroke-width="1.5"/><text x="${x+s*-12}" y="${y+5}" text-anchor="${s<0?"end":"start"}" font-size="14" fill="#6a7a8c">${v}</text>`}}
+ const flag=(s,f,c,dark)=>{if(!c)return"";const [x,y]=facePt(s,f);return `<g class="flg"><path d="M${x} ${y} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${x} ${y-30} l${-s*22} 7 l${s*22} 7 Z" fill="${dark}"/><text x="${x-s*8}" y="${y+18}" text-anchor="${s<0?"start":"end"}" font-size="15" font-weight="700" fill="${dark}">${c} confirmed</text></g>`};
+ const climber=(s,f,v,col,dark,lab)=>{const [x,y]=facePt(s,f);const [bx,by]=facePt(s,0);const tx=animate?bx:x,ty=animate?by:y;
+  const out=(s<0?x:600-x)>=130,o=out?s:-s,an=o<0?"end":"start";
+  return `<g class="clb" data-x="${x}" data-y="${y}" style="transform:translate(${tx}px,${ty}px)"><g class="${animate?"bob":""}"><g transform="scale(${-s},1) rotate(-14)">${hiker(col,dark)}</g></g>
+  <text x="${o*16}" y="-44" text-anchor="${an}" font-size="17" font-weight="700" fill="${dark}">${lab}</text><text x="${o*16}" y="-25" text-anchor="${an}" font-size="15" fill="#3a4a5e">${v} mentioned</text></g>`};
+ return `<svg class="mtn${animate?" pre":""}" viewBox="0 0 600 360" role="img" aria-label="Mountain race out of ${n} attacks. AI has climbed to ${am} mentioned, ${ac} confirmed. Human factor has climbed to ${hm} mentioned, ${hc} confirmed. ${lead}.">
+ <defs><linearGradient id="mrock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e3"/><stop offset="1" stop-color="#e9eef4"/></linearGradient></defs>
+ <path d="M${ML-30} ${MB} L${MX} ${MS} L${MR+30} ${MB} Z" fill="url(#mrock)"/>
+ <path d="M${MX} ${MS} L${MX-34} ${MS+36} L${MX-14} ${MS+30} L${MX} ${MS+42} L${MX+16} ${MS+29} L${MX+34} ${MS+36} Z" fill="#fff"/>
+ <path d="M${MX} ${MS+60} L${MX-40} ${MB} M${MX} ${MS+60} L${MX+46} ${MB}" stroke="#d6dee8" stroke-width="2" fill="none"/>
+ <path d="M${ML} ${MB} L${MX} ${MS}" stroke="#f2a3b1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+ <path d="M${MR} ${MB} L${MX} ${MS}" stroke="#a9c0ff" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+ <path d="M${ML-40} ${MB} H${MR+40}" stroke="#9aa8b8" stroke-width="2"/>
+ ${ticks}
+ <path d="M${MX} ${MS} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${MX} ${MS-30} l22 7 l-22 7 Z" fill="#0b1b2e"/>
+ <text x="${MX+28}" y="${MS-14}" font-size="15" fill="#3a4a5e">Summit: all ${n}</text>
+ <text x="${MX}" y="${MB+24}" text-anchor="middle" font-size="18" font-weight="700" fill="#0b1b2e">${lead}</text>
+ ${flag(-1,ca,ac,"#b3122e")}${flag(1,ch,hc,"#1d47c8")}
+ ${climber(-1,fa,am,"#e0465f","#b3122e","AI")}${climber(1,fh,hm,"#4f74e6","#1d47c8","Human factor")}
+ </svg>
+ <div class="ekey"><span class="note">Each climber has reached the number of attacks where coverage mentions it. The dark flag marks how many are confirmed by the organisation or an official. The summit is all ${n} attacks, and the mountain grows as attacks are added.</span></div>`;
+}
+function climb(){
+ const svg=document.querySelector("#figs .mtn");if(!svg||!animate){return}
+ animate=false;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  svg.classList.remove("pre");
+  svg.querySelectorAll(".clb").forEach(g=>{g.style.transform=`translate(${g.dataset.x}px,${g.dataset.y}px)`});
+ }));
+}
+function setView(v){
+ view=v;animate=v==="fun";
+ try{localStorage.setItem("hacs-view",v)}catch(e){}
+ document.querySelectorAll("#viewSw button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
+ if(data.length)summary();
+}
+document.querySelectorAll("#viewSw button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.v===view));b.addEventListener("click",()=>{if(b.dataset.v!==view)setView(b.dataset.v)})});
 $("rows").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]");if(tr&&!e.target.closest("a"))openDetail(tr.dataset.id)});
 $("rows").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("tr[data-id]")){e.preventDefault();openDetail(e.target.dataset.id)}});
 $("dClose").addEventListener("click",closeDetail);
