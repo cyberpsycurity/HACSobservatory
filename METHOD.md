@@ -124,6 +124,31 @@ Requested 12 Dec 2026: place local incidents where they hit, and national organi
   `location_lon` (decimal degrees of the town centre). Without them, the page puts the incident at
   the state capital and says so.
 
+## Picks: "Who wins? AI vs HACS"
+
+A just-for-fun tracker, no money. Friends back the side they think will win. Picks are added by hand
+by the site owner; the page has no input form.
+
+The file is `data/picks.json`.
+
+It is a JSON array, oldest first:
+
+```json
+[
+  {"name": "Sam", "pick": "AI", "date": "2026-12-12"},
+  {"name": "Jo", "pick": "HACS", "date": "2026-12-13"}
+]
+```
+
+- `name`: as the person wants it shown (first name is enough).
+- `pick`: "AI" or "HACS".
+- `date`: YYYY-MM-DD, the day the pick was made.
+- One pick per person. If someone changes their mind, edit their entry rather than adding another.
+
+The page works out the result itself from the incidents: the side with more confirmed incidents at
+11:59 PM on 31 December 2026 (Adelaide time) wins, ties broken by mentions. Before then it shows who
+is ahead. After the deadline it counts only incidents reported up to 31 December.
+
 ## How the data is updated
 
 A scheduled scan runs every hour at 7 minutes past, from 8:07 AM to 9:07 PM Adelaide time, and is

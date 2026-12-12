@@ -164,6 +164,19 @@ footer p{max-width:80ch}
 #map .cityPanel li .sub{display:block;font-size:13px}
 #map .note{margin:12px 0 0}
 h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family:"Fraunces",Georgia,serif}
+#picks .pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,20px);margin-top:16px}
+#picks .col{background:var(--bg2);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:14px 16px}
+#picks .col.ai{--c:#e0465f}#picks .col.hacs{--c:#4f74e6}
+#picks .col h3{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(19px,2.6vw,24px)}
+#picks .col .ct{font-size:14px;color:var(--soft);margin-top:2px}
+#picks .badge{font:600 12px/1 "Source Sans 3",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;background:var(--c);color:#fff;border-radius:99px;padding:6px 10px}
+#picks .col ul{list-style:none;margin:10px 0 0;padding:0}
+#picks .col li{border-top:1px solid var(--line);padding:7px 0;display:flex;justify-content:space-between;gap:10px}
+#picks .col li span{color:var(--soft);font-size:14px;white-space:nowrap}
+#picks .empty{color:var(--soft);margin:10px 0 0;font-style:italic}
+#picks .score{margin:12px 0 0;font-size:17px}
+#picks .score b{font-family:"Fraunces",Georgia,serif}
+@media(max-width:520px){#picks .pk{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[▲▼]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -242,6 +255,17 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
  </div>
 </section>
 
+<section class="band" id="picks">
+ <div class="wrap">
+  <h2>Who wins? AI vs HACS</h2>
+  <p class="sub note" style="margin:0">Just for fun, no money involved. The winner is the side with more confirmed incidents at 11:59 PM on 31 December 2026, Adelaide time, with ties broken by mentions. Until then this shows who is ahead.</p>
+  <p class="score" id="pkScore" aria-live="polite"></p>
+  <div class="pk">
+   <div class="col ai"><h3>AI backers <span id="pkBadgeAI"></span></h3><div class="ct" id="pkCtAI"></div><div id="pkAI"></div></div>
+   <div class="col hacs"><h3>HACS backers <span id="pkBadgeHACS"></span></h3><div class="ct" id="pkCtHACS"></div><div id="pkHACS"></div></div>
+  </div>
+ </div>
+</section>
 <section class="band" id="yodeller">
  <div class="wrap">
   <h2>Yodeller mode</h2>
@@ -408,9 +432,31 @@ function locLine(i){
  return `<h3>Location on the map</h3><p>${esc([i.location_city,i.location_state].filter(Boolean).join(", "))}, ${i.location_basis==="incident"?"where the incident happened":"head office"}${i.location_place?` (${esc(i.location_place)})`:""}.</p>${i.location_note||src?`<p class="sub">${esc(i.location_note||"")}${src}</p>`:""}`;
 }
 
+// Picks: friends back AI or HACS. Added by hand to the picks file; no input here.
+const PICK_END=Date.UTC(2026,11,31,13,29);// 11:59 PM 31 Dec 2026 Adelaide (ACDT, UTC+10:30)
+let picks=[];
+function standing(){
+ const over=Date.now()>=PICK_END,pool=over?data.filter(i=>!i.date_reported||i.date_reported<="2026-12-31"):data;
+ const ac=pool.filter(i=>aiLevel(i)==="confirmed").length,hc=pool.filter(i=>hfLevel(i)==="confirmed").length;
+ const am=pool.filter(i=>aiLevel(i)!=="none").length,hm=pool.filter(i=>hfLevel(i)!=="none").length;
+ const lead=ac!==hc?(ac>hc?"AI":"HACS"):am!==hm?(am>hm?"AI":"HACS"):"";
+ return {over,ac,hc,am,hm,lead,byMentions:ac===hc&&!!lead};
+}
+function drawPicks(){
+ if(!$("pkScore"))return;
+ const st=standing(),badge=st.over?"Winner":"Currently winning";
+ $("pkScore").innerHTML=st.lead?`${st.over?"Final":"Right now"}: <b>${st.lead}</b> ${st.over?"wins":"is ahead"}, ${st.byMentions?`level on confirmed (${st.ac} each), ahead on mentions ${Math.max(st.am,st.hm)} to ${Math.min(st.am,st.hm)}`:`${Math.max(st.ac,st.hc)} confirmed to ${Math.min(st.ac,st.hc)}`}.`:`${st.over?"Final":"Right now"}: <b>level</b>, ${st.ac} confirmed and ${st.am} mentioned each.`;
+ for(const side of ["AI","HACS"]){
+  const list=picks.filter(p=>p&&p.name&&String(p.pick).toUpperCase()===side).sort((a,b)=>String(a.date||"").localeCompare(String(b.date||""))||String(a.name).localeCompare(String(b.name)));
+  $("pkBadge"+side).innerHTML=st.lead===side?`<span class="badge">${badge}</span>`:"";
+  $("pkCt"+side).textContent=`${list.length} backer${list.length===1?"":"s"}`;
+  $("pk"+side).innerHTML=list.length?`<ul>${list.map(p=>`<li>${esc(p.name)}${p.date?`<span>${esc(fmtDate(p.date))}</span>`:""}</li>`).join("")}</ul>`:'<p class="empty">No picks yet.</p>';
+ }
+}
+fetch("data/picks.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(Array.isArray(j)){picks=j;drawPicks()}}).catch(()=>{});
 function setData(list,from){
  data=list.filter(i=>i&&i.id&&i.org&&i.status!=="withdrawn"&&i.wave==="au-dec-2026");source=from;
- summary();render();drawMap();
+ summary();render();drawMap();drawPicks();
  const last=data.map(i=>i.checked||"").sort().pop();lastCheck=last;
  $("updated").textContent=`${data.length} incidents. Most recent check ${fmtDate(last)}.`;
  fromHash();
