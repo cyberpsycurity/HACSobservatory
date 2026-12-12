@@ -123,12 +123,8 @@ footer p{max-width:80ch}
 .tband .sky{position:absolute;z-index:-1;top:-28px;left:calc(50% - 50vw);width:100vw;height:calc(100% + 36px);pointer-events:none;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 60%);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 60%)}
 .mark{display:inline-block;width:.8em;height:.8em;vertical-align:-.08em;margin-left:.25em;color:#0b1b2e}
 @media(max-width:600px){.tband .sky{opacity:.75}}
-.viewsw{display:flex;justify-content:flex-end;margin:22px 0 -8px}
-.viewsw .seg{display:inline-flex;background:#e3e8ef;border-radius:99px;padding:3px}
-.viewsw button{font:inherit;font-size:14px;font-weight:600;color:#3a4a5e;background:transparent;border:0;border-radius:99px;padding:8px 16px;min-height:40px;cursor:pointer}
-.viewsw button[aria-pressed="true"]{background:#0b1b2e;color:#fff}
-.viewsw button:focus-visible{outline:3px solid #1d47c8;outline-offset:2px}
-.mtn{display:block;width:100%;height:auto;margin:18px 0 0;max-height:520px}
+.mtn{display:block;width:100%;height:auto;margin:0;max-height:520px}
+.yodel{background:#f6f8fb;color:#0b1b2e;border-radius:14px;padding:clamp(12px,3vw,28px)}
 .mtn text{font-family:inherit}
 .mtn .clb{transition:transform 1.8s cubic-bezier(.3,.7,.3,1)}
 .mtn .flg{transition:opacity .5s 1.4s}
@@ -177,7 +173,6 @@ footer p{max-width:80ch}
   <h1><b>HACS Observatory</b><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(35 20 24)"><path d="M6 22 A14 8 0 0 0 34 22 Z"/><path d="M20 22 V11"/><circle cx="20" cy="9.5" r="1.8" fill="currentColor" stroke="none"/></g><path d="M18 31 L13 43 M22 31 L28 43 M10 43 H31"/><path d="M33 9 a6 6 0 0 1 6 6" stroke="#b3122e"/><path d="M33 3.5 a11.5 11.5 0 0 1 11.5 11.5" stroke="#1d47c8"/></svg><br><span id="headline">Australia's cyber attacks since 4 December 2026</span></h1>
   <p class="lede">Since 4 December, Australian organisations have reported a run of cyber attacks. For each one we record two things: whether AI was involved, and whether a human factor was involved, such as phishing, social engineering or a tricked IT help desk. Each is either mentioned or confirmed.</p>
   </div>
-  <div class="viewsw" id="viewSw" role="group" aria-label="Top graphic"><div class="seg"><button type="button" data-v="std" aria-pressed="true">Election night</button><button type="button" data-v="fun" aria-pressed="false">Yodeller mode</button></div></div>
   <div id="figs" aria-live="polite"></div>
   <div class="tick" id="tick" role="timer" aria-live="off"><div class="lv"><i class="dot"></i><span id="tLab">Next check for new incidents</span></div><div class="clk" id="tClk"></div><div class="nx" id="tNx"></div><i class="pr" id="tPr"></i></div>
  </div>
@@ -245,6 +240,13 @@ footer p{max-width:80ch}
  </div>
 </section>
 
+<section class="band" id="yodeller">
+ <div class="wrap">
+  <h2>Yodeller mode</h2>
+  <p class="sub note" style="margin:0 0 16px">The same four figures as the bar at the top, as a race up a mountain.</p>
+  <div class="yodel" id="yodel"></div>
+ </div>
+</section>
 <footer>
  <div class="wrap">
   <p>This is a demonstration. Each incident was checked against the sources linked in its detail view on the date shown there. Organisations' own accounts can be incomplete, and many of these attacks are still being investigated.</p>
@@ -286,8 +288,8 @@ function summary(){
  const std=`<div class="vs"><div class="side ai"><span class="lab">AI</span><span class="big">${am}</span><span class="sm">mentioned, <b>${ac}</b> confirmed</span></div><div class="side r hacs"><span class="lab">Human factor</span><span class="big">${hm}</span><span class="sm">mentioned, <b>${hc}</b> confirmed</span></div></div>
   <div class="ebar" role="img" aria-label="Out of ${n} attacks: AI mentioned in ${am}, confirmed in ${ac}. Human factor mentioned in ${hm}, confirmed in ${hc}."><div class="grp" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div><div class="grp r" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div></div>
   <div class="ekey"><span><i class="aic" style="background:#b3122e"></i>AI confirmed</span><span><i style="background:#f2a3b1"></i>AI mentioned</span><span><i style="background:#a9c0ff"></i>Human factor mentioned</span><span><i style="background:#1d47c8"></i>Human factor confirmed</span><span class="note">The bar spans ${2*n}: each side reaches the middle line at ${n}, the number of attacks, and the bar grows as attacks are added. Dark = confirmed by the organisation or an official. Light = mentioned in coverage only.</span></div>`;
- $("figs").innerHTML=view==="fun"?mountain(n,am,ac,hm,hc):std;
- if(view==="fun")climb();
+ $("figs").innerHTML=std;
+ drawYodel(n,am,ac,hm,hc);
 }
 
 function render(){
@@ -437,8 +439,8 @@ function tick(){
 }
 tick();setInterval(tick,1000);
 // Yodeller mode: two climbers race up the two faces of one mountain. Summit = all attacks.
-let view="std",animate=true;
-try{if(localStorage.getItem("hacs-view")==="fun")view="fun"}catch(e){}
+const calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+let animate=false,yodelSeen=false,yodelObs=null;
 const MB=330,MS=56,ML=40,MR=560,MX=300;
 const facePt=(side,f)=>side<0?[ML+(MX-ML)*f,MB-(MB-MS)*f]:[MR-(MR-MX)*f,MB-(MB-MS)*f];
 function hiker(col,dark){return `<path d="M-4 0 L-1 -11 L5 -1" fill="none" stroke="#2b3a4c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -474,20 +476,22 @@ function mountain(n,am,ac,hm,hc){
  <div class="ekey"><span class="note">Each climber has reached the number of attacks where coverage mentions it. The dark flag marks how many are confirmed by the organisation or an official. The summit is all ${n} attacks, and the mountain grows as attacks are added.</span></div>`;
 }
 function climb(){
- const svg=document.querySelector("#figs .mtn");if(!svg||!animate){return}
+ const svg=document.querySelector("#yodel .mtn");if(!svg||!animate){return}
  animate=false;
  requestAnimationFrame(()=>requestAnimationFrame(()=>{
   svg.classList.remove("pre");
   svg.querySelectorAll(".clb").forEach(g=>{g.style.transform=`translate(${g.dataset.x}px,${g.dataset.y}px)`});
  }));
 }
-function setView(v){
- view=v;animate=v==="fun";
- try{localStorage.setItem("hacs-view",v)}catch(e){}
- document.querySelectorAll("#viewSw button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
- if(data.length)summary();
+function drawYodel(n,am,ac,hm,hc){
+ const box=$("yodel");if(!box)return;
+ animate=!calm&&!yodelSeen;
+ box.innerHTML=mountain(n,am,ac,hm,hc);
+ if(!animate)return;
+ if(!("IntersectionObserver" in window)){yodelSeen=true;climb();return}
+ if(!yodelObs)yodelObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){yodelSeen=true;yodelObs.disconnect();climb()}},{threshold:.35});
+ yodelObs.disconnect();yodelObs.observe(box);
 }
-document.querySelectorAll("#viewSw button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.v===view));b.addEventListener("click",()=>{if(b.dataset.v!==view)setView(b.dataset.v)})});
 $("rows").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]");if(tr&&!e.target.closest("a"))openDetail(tr.dataset.id)});
 $("rows").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("tr[data-id]")){e.preventDefault();openDetail(e.target.dataset.id)}});
 $("dClose").addEventListener("click",closeDetail);
