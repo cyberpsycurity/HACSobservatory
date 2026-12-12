@@ -85,11 +85,44 @@ AI being tricked by attackers counts as AI involvement, not as a human-factor ri
   "caveats": ["Anything that could not be verified, and why."],
   "checked": "2026-12-12",               // date the sources were last read
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne", "location_state": "VIC", "location_basis": "HQ"   // see Location below
 }
 ```
 
 The comments above are for explanation only; the real file is plain JSON.
+
+## Location (for the map)
+
+Every incident carries a location so the map at the bottom of the page can place it.
+Requested 12 Dec 2026: place local incidents where they hit, and national organisations at their head office.
+
+```json
+  "location_city": "Melbourne",          // required; a city or town name
+  "location_state": "VIC",               // required; NSW | VIC | QLD | WA | SA | TAS | NT | ACT
+  "location_basis": "HQ",                // required; "incident" or "HQ"
+  "location_place": "Australia Post head office, Burnley",   // short description of the spot
+  "location_source": {"label": "...", "url": "https://..."}, // where the HQ city was checked; omit for "incident" when obvious
+  "location_note": "Optional caveat, e.g. several head offices listed.",
+  "location_lat": -37.81, "location_lon": 144.96             // only for a city the page does not already know (see below)
+```
+
+- **incident**: the incident hit a specific place: a state or local government body, a hospital,
+  a university campus, a regional council. Use that city.
+- **HQ**: a national or multi-state organisation. Use the city of its head office. For an overseas
+  company, use its Australian head office. For a federal department, use Canberra unless coverage
+  puts the incident somewhere else.
+- **Check the HQ city, don't guess.** Good sources: the company's own about or contact page, its
+  annual report or ASX profile, or the ABN Lookup record (abr.business.gov.au). Put the one used in
+  `location_source`. If sources disagree or list several head offices, pick the main one and say so in
+  `location_note`.
+- The page already knows these places: Sydney, Melbourne, Brisbane, Perth, Adelaide, Hobart, Darwin,
+  Canberra, Gold Coast, Newcastle, Wollongong, Geelong, Sunshine Coast, Townsville, Cairns, Toowoomba,
+  Ballarat, Bendigo, Launceston, Albury, Wodonga, Armidale, Port Macquarie, Lismore, Coffs Harbour,
+  Wagga Wagga, Orange, Dubbo, Tamworth, Mackay, Rockhampton, Bundaberg, Alice Springs, Bunbury,
+  Mildura, Mount Gambier, Whyalla, Devonport, Burnie. For any other place add `location_lat` and
+  `location_lon` (decimal degrees of the town centre). Without them, the page puts the incident at
+  the state capital and says so.
 
 ## How the data is updated
 

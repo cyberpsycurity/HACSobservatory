@@ -80,7 +80,15 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_place": "Woolworths Group head office, Bella Vista",
+  "location_source": {
+   "label": "Yahoo Finance company profile",
+   "url": "https://au.finance.yahoo.com/q/pr?s=WOW.AX"
+  }
  },
  {
   "id": "2026-12-australia-post",
@@ -145,7 +153,15 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "Australia Post head office, Burnley",
+  "location_source": {
+   "label": "Commercial Real Estate",
+   "url": "https://commercialrealestate.com.au/news/welcome-to-australia-posts-hq-just-dont-call-it-the-hq-1339706"
+  }
  },
  {
   "id": "2026-12-monash-ivf",
@@ -196,7 +212,15 @@
   },
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "Monash IVF head office, Cremorne",
+  "location_source": {
+   "label": "Yahoo Finance company profile",
+   "url": "https://au.finance.yahoo.com/q/pr?s=MVF.AX"
+  }
  },
  {
   "id": "2026-12-doordash",
@@ -255,7 +279,16 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "DoorDash Australian head office",
+  "location_source": {
+   "label": "Invest Victoria",
+   "url": "https://invest.vic.gov.au/news-and-events/news/2019/september/delivery-tech-giant-dashes-into-melbourne"
+  },
+  "location_note": "US company; placed at its Australian head office."
  },
  {
   "id": "2026-12-bunnings",
@@ -312,7 +345,15 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "Bunnings head office, Burnley",
+  "location_source": {
+   "label": "Real Estate Source",
+   "url": "https://www.realestatesource.com.au/bunnings-chooses-growthpoints-botanicca-3-for-hq/"
+  }
  },
  {
   "id": "2026-12-nab",
@@ -370,7 +411,15 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "NAB registered office",
+  "location_source": {
+   "label": "NAB",
+   "url": "https://www.nab.com.au/contact-us/services-of-legal-notices-registered-office"
+  }
  },
  {
   "id": "2026-12-megaport",
@@ -402,7 +451,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_basis": "HQ",
+  "location_place": "Megaport head office, Fortitude Valley",
+  "location_source": {
+   "label": "Yahoo Finance company profile",
+   "url": "https://au.finance.yahoo.com/q/pr?s=MP1.AX"
+  }
  },
  {
   "id": "2026-12-dan-murphys",
@@ -434,7 +491,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_place": "Endeavour Group head office",
+  "location_source": {
+   "label": "ABN Lookup",
+   "url": "https://abr.business.gov.au/ABN/View/77159767843"
+  }
  },
  {
   "id": "2026-12-david-jones",
@@ -491,7 +556,16 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "David Jones head office, Burnley",
+  "location_source": {
+   "label": "Invest Victoria",
+   "url": "https://www.invest.vic.gov.au/news-and-events/news/2018/october/david-jones-brings-their-hq-to-melbourne"
+  },
+  "location_note": "Source dates from 2018, when the head office moved from Sydney."
  },
  {
   "id": "2026-12-crown-resorts",
@@ -529,7 +603,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "Crown head office, Southbank",
+  "location_source": {
+   "label": "ABN Lookup",
+   "url": "https://abr.business.gov.au/AbnHistory/View/46006973262"
+  }
  },
  {
   "id": "2026-12-tfe-hotels",
@@ -586,7 +668,15 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_place": "TFE Hotels head office",
+  "location_source": {
+   "label": "TFE Hotels",
+   "url": "https://www.tfehotels.com/about"
+  }
  },
  {
   "id": "2026-12-attorney-generals-dept",
@@ -637,7 +727,16 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Canberra",
+  "location_state": "ACT",
+  "location_basis": "HQ",
+  "location_place": "Attorney-General's Department, Robert Garran Offices",
+  "location_source": {
+   "label": "Attorney-General's Department",
+   "url": "https://www.ag.gov.au/about-us/connect-us/contact-us"
+  },
+  "location_note": "Federal department; placed at its Canberra head office."
  },
  {
   "id": "2026-12-qld-justice",
@@ -688,7 +787,11 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_basis": "incident",
+  "location_place": "Queensland state department"
  },
  {
   "id": "2026-12-boost-juice",
@@ -720,7 +823,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "Boost Juice head office",
+  "location_source": {
+   "label": "ABN Lookup",
+   "url": "https://abr.business.gov.au/ABN/View/11092165681"
+  }
  },
  {
   "id": "2026-12-4wd-supacentre",
@@ -752,7 +863,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_place": "Outdoor Supacentre head office, Sydney Olympic Park",
+  "location_source": {
+   "label": "ABN Lookup",
+   "url": "https://abr.business.gov.au/ABN/View/30609212624"
+  }
  },
  {
   "id": "2026-12-village-roadshow",
@@ -784,7 +903,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Gold Coast",
+  "location_state": "QLD",
+  "location_basis": "HQ",
+  "location_place": "Village Roadshow Theme Parks head office",
+  "location_source": {
+   "label": "SEEK company profile",
+   "url": "https://au.seek.com/companies/village-roadshow-theme-parks-433673"
+  }
  },
  {
   "id": "2026-12-jb-hifi",
@@ -816,7 +943,15 @@
   "human": [],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_place": "JB Hi-Fi head office, Southbank",
+  "location_source": {
+   "label": "Yahoo Finance company profile",
+   "url": "https://au.finance.yahoo.com/q/in?s=JBH.AX"
+  }
  },
  {
   "id": "2026-12-regional-australia-bank",
@@ -867,7 +1002,16 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Armidale",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_place": "Regional Australia Bank head office",
+  "location_source": {
+   "label": "Regional Australia Bank",
+   "url": "https://regionalaustraliabank.com.au/about-us/who-we-are/our-story"
+  },
+  "location_note": "The bank lists head offices in Armidale, Port Macquarie and Lismore; placed at Armidale."
  },
  {
   "id": "2026-12-ofx",
@@ -918,7 +1062,15 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_place": "OFX head office",
+  "location_source": {
+   "label": "Yahoo Finance company profile",
+   "url": "https://au.finance.yahoo.com/q/pr?s=OFX.AX"
+  }
  },
  {
   "id": "2026-12-university-of-sydney",
@@ -969,6 +1121,10 @@
   ],
   "checked": "2026-12-12",
   "demo": true,
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "incident",
+  "location_place": "University of Sydney, Camperdown campus"
  }
 ]
