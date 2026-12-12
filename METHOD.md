@@ -93,7 +93,8 @@ The comments above are for explanation only; the real file is plain JSON.
 
 ## How the data is updated
 
-A scheduled scan runs each morning (about 7:30 AM Adelaide time). It looks for newly reported
+A scheduled scan runs every hour at 7 minutes past, from 8:07 AM to 9:07 PM Adelaide time, and is
+paused overnight. It looks for newly reported
 Australian incidents and new statements about ones already listed, checks primary sources,
 codes them under the rules above and commits the changes to `data/incidents.json`. To hide a
 row without losing it, remove it from the file; the commit history keeps the old version.

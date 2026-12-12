@@ -43,7 +43,8 @@ The full rules are in [METHOD.md](METHOD.md).
 Incidents come from news coverage and are then checked against primary sources where they
 exist: company statements, stock exchange notices, regulator notices and government alerts.
 Each row records the best available account of the attack method and links every source used.
-A scheduled scan checks for new Australian incidents and new statements each morning and
+A scheduled scan checks for new Australian incidents and new statements every hour, from
+8:07 AM to 9:07 PM Adelaide time (paused overnight), and
 updates `data/incidents.json`.
 
 Organisations' own accounts can be incomplete, and many of these attacks are still under
