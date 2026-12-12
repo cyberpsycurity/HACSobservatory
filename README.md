@@ -1,11 +1,8 @@
 # HACS Observatory
 
 **A demo.** HACS Observatory tracks cyber attacks reported in Australia since 4 December 2026
-and records, for each one, whether **AI** and whether a **human factor** played a part, and
-how firmly that is known.
-
-**HACS stands for Human Aspects of Cyber Security.** It covers people-related risks such as
-phishing, social engineering, a compromised IT help desk, and insider actions.
+and records, for each one, whether **AI** and whether a **human factor** (HACS, the human
+aspects of cyber security) played a part, and how firmly that is known.
 
 The page is a single static file (`index.html`) that reads `data/incidents.json`. It needs no
 account or sign-in to view.
