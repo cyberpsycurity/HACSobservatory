@@ -126,24 +126,16 @@ Requested 12 Dec 2026: place local incidents where they hit, and national organi
 
 ## Picks: "Who wins? AI vs HACS"
 
-Friends back the side they think will win. Picks are added by hand
-by the site owner; the page has no input form.
+Friends back the side they think will win. The page shows only how many back each side: no names
+and no stakes. The counts are updated by hand when the site owner gets them.
 
 The file is `data/picks.json`.
 
-It is a JSON array, oldest first:
+It holds two counts:
 
 ```json
-[
-  {"name": "Sam", "pick": "AI", "date": "2026-12-12"},
-  {"name": "Jo", "pick": "HACS", "date": "2026-12-13"}
-]
+{"AI": 1, "HACS": 0}
 ```
-
-- `name`: as the person wants it shown (first name is enough).
-- `pick`: "AI" or "HACS".
-- `date`: YYYY-MM-DD, the day the pick was made.
-- One pick per person. If someone changes their mind, edit their entry rather than adding another.
 
 The page works out the result itself from the incidents: the side with more confirmed incidents at
 11:59 PM on 31 December 2026 (Adelaide time) wins, ties broken by mentions. Before then it shows who
