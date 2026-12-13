@@ -1799,5 +1799,66 @@
   "location_place": "Queensland Parliament",
   "location_lat": -27.47,
   "location_lon": 153.03
+ },
+ {
+  "id": "2026-12-scanlan-theodore",
+  "org": "Scanlan Theodore (via supplier Triple Whale)",
+  "sector": "Fashion retail",
+  "country": "Australia",
+  "date_reported": "2026-12-08",
+  "incident_date": "2026-10-30",
+  "method": "Customer data held by US analytics supplier Triple Whale was accessed. Triple Whale says the attack was carried out by AI agents using the ARTEX framework; it has not said how the attackers got in.",
+  "method_tier": "primary",
+  "impact": "Online store customers' names, emails, phone numbers, postal addresses and spending records may be exposed. Passwords and payment details were not involved.",
+  "ai": {
+   "confirmed": true,
+   "mentioned": true,
+   "note": "Triple Whale's own incident update says 'The attack was carried out by AI agents using the ARTEX framework'. That is the supplier's statement, not Scanlan Theodore's, and not an independent finding.",
+   "sources": [
+    {
+     "kind": "Company statement",
+     "label": "Triple Whale, An update on the Triple Whale security incident, 3 Dec 2026",
+     "tier": "primary",
+     "url": "https://www.triplewhale.com/blog/security-incident-update"
+    },
+    {
+     "kind": "Journalism",
+     "label": "YourLifeChoices, Fashion retailer warns customer data may have been exposed, 8 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.yourlifechoices.com.au/technology/fashion-retailer-warns-customer-data-may-have-been-exposed-in-cyber-attack/"
+    }
+   ]
+  },
+  "human": [],
+  "caveats": [
+   "Added 13 Dec 2026 by the scan; reported earlier but missed.",
+   "Scanlan Theodore's customer email not read; its link to Triple Whale comes from YourLifeChoices. Triple Whale's own update does not name Scanlan Theodore.",
+   "AI confirmation comes from the supplier's statement, not from Scanlan Theodore.",
+   "Later phishing emails to Triple Whale's merchant contacts are not counted as a human factor in the attack."
+  ],
+  "checked": "2026-12-13",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "Scanlan Theodore head office",
+  "location_note": "Mapped to Melbourne as the label's home city, not checked against a source.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "YourLifeChoices, Fashion retailer warns customer data may have been exposed, 8 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yourlifechoices.com.au/technology/fashion-retailer-warns-customer-data-may-have-been-exposed-in-cyber-attack/"
+   },
+   {
+    "kind": "Company statement",
+    "label": "Triple Whale, An update on the Triple Whale security incident, 3 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.triplewhale.com/blog/security-incident-update"
+   }
+  ]
  }
 ]
