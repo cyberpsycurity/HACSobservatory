@@ -1,1130 +1,1632 @@
 [
- {
-  "id": "2026-12-woolworths",
-  "org": "Woolworths Group",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "2026-12-04",
-  "date_reported": "2026-12-04",
-  "method": "Criminal access to a customer database, followed days later by a further attack across additional systems. How the attackers got in has not been disclosed.",
-  "impact": "A database of about 14 million customer records (names, contact details, dates of birth, rewards numbers) was accessed. Online shopping for Woolworths, BIG W and Milkrun was switched off after the second attack.",
-  "method_tier": "primary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Al Jazeera calls it the latest in a series of AI-led hacks, and the ABC reports officials saying AI is speeding up the wave. Woolworths has not said AI was involved.",
-   "sources": [
-    {
-     "label": "Al Jazeera, 9 Dec 2026",
-     "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
-     "tier": "secondary",
-     "kind": "Journalism"
+  {
+    "id": "2026-12-woolworths",
+    "org": "Woolworths Group",
+    "sector": "Retail",
+    "country": "Australia",
+    "incident_date": "2026-12-04",
+    "date_reported": "2026-12-04",
+    "method": "Criminal access to a customer database, followed days later by a further attack across additional systems. How the attackers got in has not been disclosed.",
+    "impact": "A database of about 14 million customer records (names, contact details, dates of birth, rewards numbers) was accessed. Online shopping for Woolworths, BIG W and Milkrun was switched off after the second attack.",
+    "method_tier": "primary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Al Jazeera calls it the latest in a series of AI-led hacks, and the ABC reports officials saying AI is speeding up the wave. Woolworths has not said AI was involved.",
+      "sources": [
+        {
+          "label": "Al Jazeera, 9 Dec 2026",
+          "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+          "tier": "secondary",
+          "kind": "Journalism"
+        },
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
     },
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
+    "sources": [
+      {
+        "label": "Woolworths Group cyber incident updates page",
+        "url": "https://woolworthsgroup.com.au/au/en/cyber-incident.html",
+        "tier": "primary",
+        "kind": "Company statement"
+      },
+      {
+        "label": "Woolworths Group media release, 4 Dec 2026",
+        "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "tier": "primary",
+        "kind": "Company statement"
+      },
+      {
+        "label": "BleepingComputer on the second Woolworths incident, 8 Dec 2026",
+        "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
+        "tier": "secondary",
+        "kind": "Journalism"
+      },
+      {
+        "label": "Al Jazeera, 9 Dec 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+        "tier": "secondary",
+        "kind": "Journalism"
+      },
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Woolworths' own pages give no method. The 14 million figure is the size of the database as reported from its ASX notice; how many records were actually taken is still being assessed.",
+      "A forum seller calling itself KrimCo claimed the attack and offered the data for sale. That claim is unverified.",
+      "Commentary about outsourced IT or a Microsoft flaw being the way in is speculation; no source connects either to this incident."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "Woolworths Group head office, Bella Vista",
+    "location_source": {
+      "label": "Yahoo Finance company profile",
+      "url": "https://au.finance.yahoo.com/q/pr?s=WOW.AX"
     }
-   ]
   },
-  "sources": [
-   {
-    "label": "Woolworths Group cyber incident updates page",
-    "url": "https://woolworthsgroup.com.au/au/en/cyber-incident.html",
-    "tier": "primary",
-    "kind": "Company statement"
-   },
-   {
-    "label": "Woolworths Group media release, 4 Dec 2026",
-    "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
-    "tier": "primary",
-    "kind": "Company statement"
-   },
-   {
-    "label": "BleepingComputer on the second Woolworths incident, 8 Dec 2026",
-    "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
-    "tier": "secondary",
-    "kind": "Journalism"
-   },
-   {
-    "label": "Al Jazeera, 9 Dec 2026",
-    "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
-    "tier": "secondary",
-    "kind": "Journalism"
-   },
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Woolworths' own pages give no method. The 14 million figure is the size of the database as reported from its ASX notice; how many records were actually taken is still being assessed.",
-   "A forum seller calling itself KrimCo claimed the attack and offered the data for sale. That claim is unverified.",
-   "Commentary about outsourced IT or a Microsoft flaw being the way in is speculation; no source connects either to this incident."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "Woolworths Group head office, Bella Vista",
-  "location_source": {
-   "label": "Yahoo Finance company profile",
-   "url": "https://au.finance.yahoo.com/q/pr?s=WOW.AX"
-  }
- },
- {
-  "id": "2026-12-australia-post",
-  "org": "Australia Post",
-  "sector": "Postal and logistics",
-  "country": "Australia",
-  "incident_date": "2026-12-04",
-  "date_reported": "2026-12-08",
-  "method": "Not disclosed. Australia Post says the incident is contained and is still investigating.",
-  "impact": "Customer names, addresses and emails, and staff personal and employment details (in some cases salary and super fund). Reported as more than 5 million customers and about 335,000 current and former staff.",
-  "method_tier": "primary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "Australia Post cyber security incident page",
-    "url": "https://auspost.com.au/cybersecurityincident",
-    "tier": "primary",
-    "kind": "Company statement"
-   },
-   {
-    "label": "Cyber Daily, 9 Dec 2026",
-    "url": "https://www.cyberdaily.au/security/14551-australia-post-discloses-cyber-attack-employee-customer-data-compromised",
-    "tier": "secondary",
-    "kind": "Journalism"
-   },
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "The customer and staff numbers come from press reports, not from Australia Post's own page.",
-   "An 11 Dec update says later reports were 'not a new incident'.",
-   "Australia Post's warning to watch for phishing afterwards is advice, not part of how the attack happened, so it is not counted."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "Australia Post head office, Burnley",
-  "location_source": {
-   "label": "Commercial Real Estate",
-   "url": "https://commercialrealestate.com.au/news/welcome-to-australia-posts-hq-just-dont-call-it-the-hq-1339706"
-  }
- },
- {
-  "id": "2026-12-monash-ivf",
-  "org": "Monash IVF",
-  "sector": "Healthcare",
-  "country": "Australia",
-  "incident_date": "2026-12-01",
-  "date_reported": "2026-12-04",
-  "method": "A successful social engineering attempt gave access to clinical auditing files. A separate route through information submitted via website enquiries was also used.",
-  "impact": "Health and treatment information, government ID numbers for some patients, and bank details for 53 patients. No evidence of publication so far.",
-  "method_tier": "primary",
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "confirmed",
-    "note": "Monash IVF's ASX update says access arose 'from a successful social engineering attempt'.",
-    "source": {
-     "label": "Monash IVF ASX update, 8 Dec 2026",
-     "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077m4zj195vw8f.pdf",
-     "tier": "primary",
-     "kind": "Company statement"
-    }
-   }
-  ],
-  "sources": [
-   {
-    "label": "Monash IVF ASX update, 8 Dec 2026",
-    "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077m4zj195vw8f.pdf",
-    "tier": "primary",
-    "kind": "Company statement"
-   },
-   {
-    "label": "iTnews, Dec 2026",
-    "url": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "The ASX update does not say who was deceived or how (phone, email or other), so phishing, vishing and help desk compromise are not recorded.",
-   "iTnews calls the second route a website vulnerability; the company's own words are 'a separate website pathway'."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "Monash IVF head office, Cremorne",
-  "location_source": {
-   "label": "Yahoo Finance company profile",
-   "url": "https://au.finance.yahoo.com/q/pr?s=MVF.AX"
-  }
- },
- {
-  "id": "2026-12-doordash",
-  "org": "DoorDash",
-  "sector": "Food delivery",
-  "country": "Australia (also US, Canada, NZ)",
-  "incident_date": "2026-11",
-  "date_reported": "2026-12-07",
-  "method": "Unauthorised actors used automated AI tools to get access through a vulnerability, which DoorDash says it has closed.",
-  "impact": "Mostly customer contact details such as names, email addresses and delivery addresses.",
-  "method_tier": "primary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": true,
-   "note": "DoorDash's own notice says the attackers 'used automated AI tools to gain access'. This is a company statement, not an independent finding.",
-   "sources": [
-    {
-     "label": "DoorDash help centre notice on the November 2026 security incident",
-     "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
-     "tier": "primary",
-     "kind": "Company statement"
+  {
+    "id": "2026-12-australia-post",
+    "org": "Australia Post",
+    "sector": "Postal and logistics",
+    "country": "Australia",
+    "incident_date": "2026-12-04",
+    "date_reported": "2026-12-08",
+    "method": "Not disclosed. Australia Post says the incident is contained and is still investigating.",
+    "impact": "Customer names, addresses and emails, and staff personal and employment details (in some cases salary and super fund). Reported as more than 5 million customers and about 335,000 current and former staff.",
+    "method_tier": "primary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
     },
-    {
-     "label": "FOX 5 DC, quoting DoorDash, 7 Dec 2026",
-     "url": "https://www.fox5dc.com/news/doordash-ai-attack-exposed-customers-addresses-names-email-addresses",
-     "tier": "secondary",
-     "kind": "Company statement reported by journalism"
+    "sources": [
+      {
+        "label": "Australia Post cyber security incident page",
+        "url": "https://auspost.com.au/cybersecurityincident",
+        "tier": "primary",
+        "kind": "Company statement"
+      },
+      {
+        "label": "Cyber Daily, 9 Dec 2026",
+        "url": "https://www.cyberdaily.au/security/14551-australia-post-discloses-cyber-attack-employee-customer-data-compromised",
+        "tier": "secondary",
+        "kind": "Journalism"
+      },
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "The customer and staff numbers come from press reports, not from Australia Post's own page.",
+      "An 11 Dec update says later reports were 'not a new incident'.",
+      "Australia Post's warning to watch for phishing afterwards is advice, not part of how the attack happened, so it is not counted."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "Australia Post head office, Burnley",
+    "location_source": {
+      "label": "Commercial Real Estate",
+      "url": "https://commercialrealestate.com.au/news/welcome-to-australia-posts-hq-just-dont-call-it-the-hq-1339706"
     }
-   ]
   },
-  "sources": [
-   {
-    "label": "DoorDash help centre notice on the November 2026 security incident",
-    "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
-    "tier": "primary",
-    "kind": "Company statement"
-   },
-   {
-    "label": "FOX 5 DC, quoting DoorDash, 7 Dec 2026",
-    "url": "https://www.fox5dc.com/news/doordash-ai-attack-exposed-customers-addresses-names-email-addresses",
-    "tier": "secondary",
-    "kind": "Company statement reported by journalism"
-   },
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Advice to customers to watch for phishing afterwards is not counted as a human factor in the attack.",
-   "DoorDash's notice does not list countries. Australian customers being affected comes from Australian press.",
-   "DoorDash is not an Australian company; it is included because Australian customers were affected during this week's wave."
-  ],
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "DoorDash Australian head office",
-  "location_source": {
-   "label": "Invest Victoria",
-   "url": "https://invest.vic.gov.au/news-and-events/news/2019/september/delivery-tech-giant-dashes-into-melbourne"
-  },
-  "location_note": "US company; placed at its Australian head office."
- },
- {
-  "id": "2026-12-bunnings",
-  "org": "Bunnings",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "2026-12-09",
-  "date_reported": "2026-12-10",
-  "method": "A cyber criminal exploited a system vulnerability.",
-  "impact": "About 70,000 customers and suppliers; names, email addresses and phone numbers.",
-  "method_tier": "primary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
+  {
+    "id": "2026-12-monash-ivf",
+    "org": "Monash IVF",
+    "sector": "Healthcare",
+    "country": "Australia",
+    "incident_date": "2026-12-01",
+    "date_reported": "2026-12-04",
+    "method": "A successful social engineering attempt gave access to clinical auditing files. A separate route through information submitted via website enquiries was also used.",
+    "impact": "Health and treatment information, government ID numbers for some patients, and bank details for 53 patients. No evidence of publication so far.",
+    "method_tier": "primary",
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "confirmed",
+        "note": "Monash IVF's ASX update says access arose 'from a successful social engineering attempt'.",
+        "source": {
+          "label": "Monash IVF ASX update, 8 Dec 2026",
+          "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077m4zj195vw8f.pdf",
+          "tier": "primary",
+          "kind": "Company statement"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Monash IVF ASX update, 8 Dec 2026",
+        "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077m4zj195vw8f.pdf",
+        "tier": "primary",
+        "kind": "Company statement"
+      },
+      {
+        "label": "iTnews, Dec 2026",
+        "url": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "The ASX update does not say who was deceived or how (phone, email or other), so phishing, vishing and help desk compromise are not recorded.",
+      "iTnews calls the second route a website vulnerability; the company's own words are 'a separate website pathway'."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "Monash IVF head office, Cremorne",
+    "location_source": {
+      "label": "Yahoo Finance company profile",
+      "url": "https://au.finance.yahoo.com/q/pr?s=MVF.AX"
     }
-   ]
   },
-  "sources": [
-   {
-    "label": "Bunnings notice regarding data breach, 10 Dec 2026",
-    "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
-    "tier": "primary",
-    "kind": "Company statement"
-   },
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Bunnings does not say which system or vulnerability."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
+  {
+    "id": "2026-12-doordash",
+    "org": "DoorDash",
+    "sector": "Food delivery",
+    "country": "Australia (also US, Canada, NZ)",
+    "incident_date": "2026-11",
+    "date_reported": "2026-12-07",
+    "method": "Unauthorised actors used automated AI tools to get access through a vulnerability, which DoorDash says it has closed.",
+    "impact": "Mostly customer contact details such as names, email addresses and delivery addresses.",
+    "method_tier": "primary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": true,
+      "note": "DoorDash's own notice says the attackers 'used automated AI tools to gain access'. This is a company statement, not an independent finding.",
+      "sources": [
+        {
+          "label": "DoorDash help centre notice on the November 2026 security incident",
+          "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
+          "tier": "primary",
+          "kind": "Company statement"
+        },
+        {
+          "label": "FOX 5 DC, quoting DoorDash, 7 Dec 2026",
+          "url": "https://www.fox5dc.com/news/doordash-ai-attack-exposed-customers-addresses-names-email-addresses",
+          "tier": "secondary",
+          "kind": "Company statement reported by journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "DoorDash help centre notice on the November 2026 security incident",
+        "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
+        "tier": "primary",
+        "kind": "Company statement"
+      },
+      {
+        "label": "FOX 5 DC, quoting DoorDash, 7 Dec 2026",
+        "url": "https://www.fox5dc.com/news/doordash-ai-attack-exposed-customers-addresses-names-email-addresses",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      },
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Advice to customers to watch for phishing afterwards is not counted as a human factor in the attack.",
+      "DoorDash's notice does not list countries. Australian customers being affected comes from Australian press.",
+      "DoorDash is not an Australian company; it is included because Australian customers were affected during this week's wave."
+    ],
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "DoorDash Australian head office",
+    "location_source": {
+      "label": "Invest Victoria",
+      "url": "https://invest.vic.gov.au/news-and-events/news/2019/september/delivery-tech-giant-dashes-into-melbourne"
+    },
+    "location_note": "US company; placed at its Australian head office."
+  },
+  {
+    "id": "2026-12-bunnings",
+    "org": "Bunnings",
+    "sector": "Retail",
+    "country": "Australia",
+    "incident_date": "2026-12-09",
+    "date_reported": "2026-12-10",
+    "method": "A cyber criminal exploited a system vulnerability.",
+    "impact": "About 70,000 customers and suppliers; names, email addresses and phone numbers.",
+    "method_tier": "primary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "Bunnings notice regarding data breach, 10 Dec 2026",
+        "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
+        "tier": "primary",
+        "kind": "Company statement"
+      },
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Bunnings does not say which system or vulnerability."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "Bunnings head office, Burnley",
+    "location_source": {
+      "label": "Real Estate Source",
+      "url": "https://www.realestatesource.com.au/bunnings-chooses-growthpoints-botanicca-3-for-hq/"
     }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "Bunnings head office, Burnley",
-  "location_source": {
-   "label": "Real Estate Source",
-   "url": "https://www.realestatesource.com.au/bunnings-chooses-growthpoints-botanicca-3-for-hq/"
+  },
+  {
+    "id": "2026-12-nab",
+    "org": "National Australia Bank",
+    "sector": "Banking",
+    "country": "Australia",
+    "incident_date": "2026-12-10",
+    "date_reported": "2026-12-10",
+    "method": "Distributed denial of service (DDoS) attack that knocked online banking and the app offline for hours.",
+    "impact": "Service outage only. NAB says there is no evidence customer data was compromised.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "The Nightly, quoting NAB, 10 Dec 2026",
+        "url": "https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      },
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "NAB's statement was read as quoted by The Nightly, not on NAB's own site.",
+      "ABC reports two other big four banks fended off DDoS attacks; they are not listed separately."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "NAB registered office",
+    "location_source": {
+      "label": "NAB",
+      "url": "https://www.nab.com.au/contact-us/services-of-legal-notices-registered-office"
+    }
+  },
+  {
+    "id": "2026-12-megaport",
+    "org": "Megaport (via supplier Latitude.sh)",
+    "sector": "Technology",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-09",
+    "method": "A breach at bare-metal hosting supplier Latitude.sh exposed a back-office database and led to access to customer servers. The entry method was not stated.",
+    "impact": "20 physical servers accessed, 5 of them compromised, per the reported ASX notice.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "BleepingComputer, reporting Megaport's ASX notice, 9 Dec 2026",
+        "url": "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      }
+    ],
+    "caveats": [
+      "Megaport's ASX notice itself was not opened; details are as reported by BleepingComputer."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Brisbane",
+    "location_state": "QLD",
+    "location_basis": "HQ",
+    "location_place": "Megaport head office, Fortitude Valley",
+    "location_source": {
+      "label": "Yahoo Finance company profile",
+      "url": "https://au.finance.yahoo.com/q/pr?s=MP1.AX"
+    }
+  },
+  {
+    "id": "2026-12-dan-murphys",
+    "org": "Dan Murphy's (Endeavour Group)",
+    "sector": "Retail",
+    "country": "Australia",
+    "incident_date": "2026-12-02",
+    "date_reported": "2026-12-04",
+    "method": "A third party gained unauthorised access to some My Dan's loyalty customer data. No method given.",
+    "impact": "Personal information of under 0.5% of My Dan's members; Endeavour says no payment details or passwords.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "InDaily, quoting an Endeavour Group spokesperson, 4 Dec 2026",
+        "url": "https://www.indailysa.com.au/news/just-in/2026/12/04/dan-murphys-loyalty-members-targeted-in-data-breach",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      }
+    ],
+    "caveats": [
+      "Statement read as quoted in the press. An Endeavour ASX notice on 10 Dec is mentioned in other coverage but was not opened."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "Endeavour Group head office",
+    "location_source": {
+      "label": "ABN Lookup",
+      "url": "https://abr.business.gov.au/ABN/View/77159767843"
+    }
+  },
+  {
+    "id": "2026-12-david-jones",
+    "org": "David Jones",
+    "sector": "Retail",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "A customer information system was breached. No method given.",
+    "impact": "Names, contact and postal details, dates of birth, purchase history and loyalty data. Customers asked to reset passwords; in-store voucher redemption paused.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "iTnews, 11 Dec 2026",
+        "url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      },
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Number of customers affected not published."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "David Jones head office, Burnley",
+    "location_source": {
+      "label": "Invest Victoria",
+      "url": "https://www.invest.vic.gov.au/news-and-events/news/2018/october/david-jones-brings-their-hq-to-melbourne"
+    },
+    "location_note": "Source dates from 2018, when the head office moved from Sydney."
+  },
+  {
+    "id": "2026-12-crown-resorts",
+    "org": "Crown Resorts",
+    "sector": "Hospitality and gaming",
+    "country": "Australia",
+    "incident_date": "2026-12-03",
+    "date_reported": "2026-12-11",
+    "method": "Unauthorised access to Crown Rewards customer information held by a third-party provider.",
+    "impact": "Registration details of some Crown Rewards members; SmartCompany reports about 10,000 records.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "AsGam, 11 Dec 2026",
+        "url": "https://asgam.com/2026/12/11/crown-resorts-among-growing-list-of-australian-companies-breached-by-wave-of-cyber-attacks/",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      },
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "The provider is not named. The incident date and record count come from SmartCompany, not Crown."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "Crown head office, Southbank",
+    "location_source": {
+      "label": "ABN Lookup",
+      "url": "https://abr.business.gov.au/AbnHistory/View/46006973262"
+    }
+  },
+  {
+    "id": "2026-12-tfe-hotels",
+    "org": "TFE Hotels (Adina and others)",
+    "sector": "Hospitality",
+    "country": "Australia",
+    "incident_date": "2026-12-07",
+    "date_reported": "2026-12-11",
+    "method": "An external party gained unauthorised access to a subset of guest reservation details, reportedly through a third-party guest app platform.",
+    "impact": "Some guest reservation details.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      },
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "The third-party platform detail is from SmartCompany only."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "TFE Hotels head office",
+    "location_source": {
+      "label": "TFE Hotels",
+      "url": "https://www.tfehotels.com/about"
+    }
+  },
+  {
+    "id": "2026-12-attorney-generals-dept",
+    "org": "Attorney-General's Department (Family Dispute Resolution register)",
+    "sector": "Government",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "A vulnerability in the practitioner register, which the department says it identified and fixed.",
+    "impact": "Details of about 2,500 family dispute resolution practitioners.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Department statement read as quoted by the ABC."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Canberra",
+    "location_state": "ACT",
+    "location_basis": "HQ",
+    "location_place": "Attorney-General's Department, Robert Garran Offices",
+    "location_source": {
+      "label": "Attorney-General's Department",
+      "url": "https://www.ag.gov.au/about-us/connect-us/contact-us"
+    },
+    "location_note": "Federal department; placed at its Canberra head office."
+  },
+  {
+    "id": "2026-12-qld-justice",
+    "org": "Queensland Department of Justice",
+    "sector": "Government",
+    "country": "Australia",
+    "incident_date": "2026-12-09",
+    "date_reported": "2026-12-11",
+    "method": "A caller posing as IT staff contacted seven employees on Microsoft Teams; one employee, believing the call was legitimate, shared their screen and log-on details, giving remote access, and file downloads began shortly after.",
+    "impact": "About 11,300 documents accessed, including judgments from closed and children's courts; confidential information of at least 12 victims or witnesses of crime. The minister says no licence or passport data was found in the liquor and gaming files reviewed so far.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABC News, Qld justice department victims and witnesses, 12 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+        "tier": "secondary",
+        "kind": "Official statement reported by journalism"
+      },
+      {
+        "label": "ABC News, Qld justice department attack, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+        "tier": "secondary",
+        "kind": "Official statement reported by journalism"
+      },
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Moved from HACS mentioned to HACS confirmed on 13 Dec 2026: the minister and the department describe the IT-support impersonation call themselves.",
+      "The ABC calls it a phishing attack in headlines; the officials' own words describe a fake IT support call on Teams, so it is recorded as social engineering (IT support impersonation).",
+      "Statements read as quoted by the ABC, not on a government page."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "confirmed",
+        "note": "Minister Steve Minnikin says a caller impersonating an IT staff member contacted staff on Microsoft Teams and was given remote access, calling it 'human error'. The department says the leak came from 'a one-off scam and human error'. This is IT support impersonation.",
+        "source": {
+          "label": "ABC News, Qld justice department victims and witnesses, 12 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+          "tier": "secondary",
+          "kind": "Official statement reported by journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Brisbane",
+    "location_state": "QLD",
+    "location_basis": "incident",
+    "location_place": "Queensland state department"
+  },
+  {
+    "id": "2026-12-boost-juice",
+    "org": "Boost Juice",
+    "sector": "Food retail",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "Breach at a third-party provider running the Vibe loyalty program.",
+    "impact": "About 15,000 loyalty records, as reported.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found; no company statement opened."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "Boost Juice head office",
+    "location_source": {
+      "label": "ABN Lookup",
+      "url": "https://abr.business.gov.au/ABN/View/11092165681"
+    }
+  },
+  {
+    "id": "2026-12-4wd-supacentre",
+    "org": "4WD Supacentre",
+    "sector": "Retail",
+    "country": "Australia",
+    "incident_date": "2026-11-30",
+    "date_reported": "2026-12-11",
+    "method": "Card skimming code on the website checkout, possibly active from 30 Nov to 9 Dec.",
+    "impact": "Payment details entered at online checkout during that window may be exposed.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found; no company statement opened."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "Outdoor Supacentre head office, Sydney Olympic Park",
+    "location_source": {
+      "label": "ABN Lookup",
+      "url": "https://abr.business.gov.au/ABN/View/30609212624"
+    }
+  },
+  {
+    "id": "2026-12-village-roadshow",
+    "org": "Village Roadshow Theme Parks",
+    "sector": "Leisure",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "Breach at third-party ticketing provider Accesso.",
+    "impact": "Some ticketing customer data, as reported.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found; no company statement opened."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Gold Coast",
+    "location_state": "QLD",
+    "location_basis": "HQ",
+    "location_place": "Village Roadshow Theme Parks head office",
+    "location_source": {
+      "label": "SEEK company profile",
+      "url": "https://au.seek.com/companies/village-roadshow-theme-parks-433673"
+    }
+  },
+  {
+    "id": "2026-12-jb-hifi",
+    "org": "JB Hi-Fi",
+    "sector": "Retail",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "Unauthorised access to the Commercial and Education customer portal, which is hosted by a third party.",
+    "impact": "Some business and education customer account data, as reported.",
+    "method_tier": "secondary",
+    "sources": [
+      {
+        "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found; no company statement opened."
+    ],
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "human": [],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_basis": "HQ",
+    "location_place": "JB Hi-Fi head office, Southbank",
+    "location_source": {
+      "label": "Yahoo Finance company profile",
+      "url": "https://au.finance.yahoo.com/q/in?s=JBH.AX"
+    }
+  },
+  {
+    "id": "2026-12-regional-australia-bank",
+    "org": "Regional Australia Bank",
+    "sector": "Banking",
+    "country": "Australia",
+    "incident_date": "2026-12-09",
+    "date_reported": "2026-12-11",
+    "method": "Not disclosed.",
+    "impact": "Not yet known.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Armidale",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "Regional Australia Bank head office",
+    "location_source": {
+      "label": "Regional Australia Bank",
+      "url": "https://regionalaustraliabank.com.au/about-us/who-we-are/our-story"
+    },
+    "location_note": "The bank lists head offices in Armidale, Port Macquarie and Lismore; placed at Armidale."
+  },
+  {
+    "id": "2026-12-ofx",
+    "org": "OFX",
+    "sector": "Financial services",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "Unauthorised access to data. No method given.",
+    "impact": "Not yet known.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "OFX head office",
+    "location_source": {
+      "label": "Yahoo Finance company profile",
+      "url": "https://au.finance.yahoo.com/q/pr?s=OFX.AX"
+    }
+  },
+  {
+    "id": "2026-12-university-of-sydney",
+    "org": "University of Sydney",
+    "sector": "Education",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-11",
+    "method": "Unauthorised access to two servers. No method given.",
+    "impact": "The university says there is no evidence of a data breach so far.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": true,
+      "confirmed": false,
+      "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
+      "sources": [
+        {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "tier": "secondary",
+        "kind": "Journalism"
+      }
+    ],
+    "caveats": [
+      "Only press reporting found."
+    ],
+    "human": [
+      {
+        "type": "social_engineering",
+        "status": "mentioned",
+        "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+        "source": {
+          "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "tier": "secondary",
+          "kind": "Journalism"
+        }
+      }
+    ],
+    "checked": "2026-12-12",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "incident",
+    "location_place": "University of Sydney, Camperdown campus"
+  },
+  {
+    "id": "2026-12-virgin-australia",
+    "org": "Virgin Australia",
+    "sector": "Aviation",
+    "country": "Australia",
+    "incident_date": "2026-12-11",
+    "date_reported": "2026-12-12",
+    "method": "An unauthorised party accessed information about current and former staff. No method given.",
+    "impact": "Names, work email addresses and job titles of current and former employees and contractors. Virgin says its own systems remain secure and customers and operations are not affected.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "sources": [
+      {
+        "label": "SBS News, quoting a Virgin Australia spokesperson, 12 Dec 2026",
+        "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94",
+        "tier": "secondary",
+        "kind": "Company statement reported by journalism"
+      }
+    ],
+    "caveats": [
+      "Statement read as quoted by SBS, not on Virgin's own site.",
+      "Virgin's added safeguards against phishing and account takeover afterwards are a response, not part of how the attack happened, so they are not counted."
+    ],
+    "human": [],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Brisbane",
+    "location_state": "QLD",
+    "location_basis": "HQ",
+    "location_place": "Virgin Australia head office, Bowen Hills"
+  },
+  {
+    "id": "2026-12-tasmanian-government",
+    "org": "Tasmanian Government (internal ICT system)",
+    "sector": "Government",
+    "country": "Australia",
+    "incident_date": "2026-12-11",
+    "date_reported": "2026-12-12",
+    "method": "An internal ICT system that supports routine technology functions was hacked overnight and isolated. No method given.",
+    "impact": "The government says no personal data was compromised and services were not disrupted.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "sources": [
+      {
+        "label": "ABC News, Tasmanian Government statement, 12 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+        "tier": "secondary",
+        "kind": "Official statement reported by journalism"
+      }
+    ],
+    "caveats": [
+      "The department affected has not been named.",
+      "Statements read as quoted by the ABC."
+    ],
+    "human": [],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Hobart",
+    "location_state": "TAS",
+    "location_basis": "incident",
+    "location_place": "Tasmanian Government"
+  },
+  {
+    "id": "2026-12-mcphersons",
+    "org": "McPherson's",
+    "sector": "Consumer products",
+    "country": "Australia",
+    "incident_date": "2026-12-09",
+    "date_reported": "2026-12-10",
+    "method": "Unauthorised access to the company's IT systems. No method given.",
+    "impact": "Orders placed from 9 Dec could not be fulfilled; the incident is contained and systems are being restored. Financial impact not yet known.",
+    "method_tier": "primary",
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "sources": [
+      {
+        "label": "McPherson's ASX announcement, 10 Dec 2026",
+        "url": "https://www.marketindex.com.au/asx/mcp/announcements/cyber-security-incident-2A1716335",
+        "tier": "primary",
+        "kind": "Company statement"
+      }
+    ],
+    "caveats": [
+      "The ASX notice does not say whether any data was taken."
+    ],
+    "human": [],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_basis": "HQ",
+    "location_place": "McPherson's head office"
+  },
+  {
+    "id": "2026-12-qrida",
+    "org": "Queensland Rural and Industry Development Authority (grant portal)",
+    "sector": "Government",
+    "country": "Australia",
+    "incident_date": "",
+    "date_reported": "2026-12-12",
+    "method": "A cyber attack on the QRIDA grant portal. No method given.",
+    "impact": "12 individual profiles accessed without authorisation.",
+    "method_tier": "secondary",
+    "ai": {
+      "mentioned": false,
+      "confirmed": false,
+      "note": "",
+      "sources": []
+    },
+    "sources": [
+      {
+        "label": "ABC News, 12 Dec 2026",
+        "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+        "tier": "secondary",
+        "kind": "Official statement reported by journalism"
+      }
+    ],
+    "caveats": [
+      "Only one line of press coverage found; no QRIDA statement opened.",
+      "Reported alongside the Queensland Justice incident but described as separate."
+    ],
+    "human": [],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_city": "Brisbane",
+    "location_state": "QLD",
+    "location_basis": "incident",
+    "location_place": "Queensland state authority"
+  },
+  {
+    "id": "2026-12-regis-healthcare",
+    "org": "Regis Healthcare",
+    "sector": "Aged care",
+    "country": "Australia",
+    "incident_date": "2026-12-01",
+    "date_reported": "2026-12-04",
+    "method": "Regis told the ASX an incident on 1 Dec 2026 was identified almost immediately; it has not said how the attackers got in. Extortion group 2027 Dataleaks claims responsibility.",
+    "method_tier": "secondary",
+    "impact": "Some limited employee, resident and visitor data, per Regis. The group claims payroll and mobility records.",
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "human": [],
+    "caveats": [
+      "Added 13 Dec 2026 by the scan; reported on 4 Dec but missed earlier.",
+      "ASX statement read as quoted by Cyber Daily."
+    ],
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "Cyber Daily, Estia Health and Regis Healthcare investigating breaches, 9 Dec 2026",
+        "tier": "secondary",
+        "url": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers"
+      },
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_basis": "HQ",
+    "location_city": "Melbourne",
+    "location_state": "VIC",
+    "location_place": "Regis Healthcare head office",
+    "location_note": "Head office city from general knowledge; not checked against a source."
+  },
+  {
+    "id": "2026-12-estia-health",
+    "org": "Estia Health",
+    "sector": "Aged care",
+    "country": "Australia",
+    "incident_date": "2026-12-06",
+    "date_reported": "2026-12-09",
+    "method": "A spokesperson says an external party gained unauthorised access to its systems; no method given. Extortion group 2027 Dataleaks listed Estia on 6 Dec claiming about 15,000 sensitive files.",
+    "method_tier": "secondary",
+    "impact": "Not yet stated by Estia; the group claims about 15,000 sensitive files.",
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "human": [],
+    "caveats": [
+      "Added 13 Dec 2026 by the scan.",
+      "Estia's warning to watch for unexpected calls, emails and texts is a general precaution, not a stated attack method, so it is not counted as HACS."
+    ],
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "Cyber Daily, Estia Health and Regis Healthcare investigating breaches, 9 Dec 2026",
+        "tier": "secondary",
+        "url": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers"
+      },
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_basis": "HQ",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_place": "Estia Health head office",
+    "location_note": "Head office city from general knowledge; not checked against a source."
+  },
+  {
+    "id": "2026-12-4cyte-pathology",
+    "org": "4Cyte Pathology",
+    "sector": "Health",
+    "country": "Australia",
+    "incident_date": "2026-12-07",
+    "date_reported": "2026-12-09",
+    "method": "4Cyte says there was unauthorised access to a portion of its technology environment, which it currently believes is limited to a single device, now contained; no method given. Extortion group 2027 Dataleaks claims responsibility.",
+    "method_tier": "secondary",
+    "impact": "4Cyte says no evidence pathology test results were accessed; some staff records may be affected. The group claims patient names, birthdates, addresses and lab data.",
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "human": [],
+    "caveats": [
+      "Added 13 Dec 2026 by the scan."
+    ],
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "Cyber Daily, 4Cyte Pathology investigating data breach, 9 Dec 2026",
+        "tier": "secondary",
+        "url": "https://cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+      },
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "checked": "2026-12-13",
+    "demo": true,
+    "wave": "au-dec-2026",
+    "location_basis": "HQ",
+    "location_city": "Sydney",
+    "location_state": "NSW",
+    "location_place": "4Cyte Pathology head office",
+    "location_note": "Head office city from general knowledge; not checked against a source."
+  },
+  {
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "caveats": [
+      "Added 13 Dec 2026 by the scan; reported earlier but missed.",
+      "Global company headquartered in Switzerland; included because Australian staff are affected, per The Nightly.",
+      "Nestlé's advice to watch for unexpected emails, texts or calls is a general precaution, not a stated method, so it is not counted as HACS."
+    ],
+    "checked": "2026-12-13",
+    "country": "Australia",
+    "date_reported": "2026-12-07",
+    "demo": true,
+    "human": [],
+    "id": "2026-12-nestle",
+    "impact": "Employee information and some consumer and partner data, per Nestlé. The Nightly reports Australian staff were warned about scams; attackers claim 51GB.",
+    "incident_date": "2026-12-07",
+    "location_basis": "HQ",
+    "location_city": "Sydney",
+    "location_note": "Head office city from general knowledge; not checked against a source.",
+    "location_place": "Nestlé Australia head office",
+    "location_state": "NSW",
+    "method": "Nestlé says an unauthorised third party accessed some company data; it has not said how. Two ransomware groups claim the attack.",
+    "method_tier": "primary",
+    "org": "Nestlé (Australian staff affected)",
+    "sector": "Food and beverage",
+    "sources": [
+      {
+        "kind": "Company statement",
+        "label": "Nestlé cyber security incident notice, 7 Dec 2026 (updated 10 Dec)",
+        "tier": "primary",
+        "url": "https://nestle.com/ask-nestle/our-company/answers/cyber-security-incident"
+      },
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "wave": "au-dec-2026"
+  },
+  {
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "caveats": [
+      "Added 13 Dec 2026 by the scan; reported earlier but missed.",
+      "Single source so far (The Nightly's list); ForHealth's own statement not read.",
+      "Social engineering is the attackers' claim as reported, not a spokesperson's, so it is HACS mentioned only."
+    ],
+    "checked": "2026-12-13",
+    "country": "Australia",
+    "date_reported": "2026-12-08",
+    "demo": true,
+    "human": [
+      {
+        "note": "The Nightly reports that 2027 Dataleaks claims social engineering was used. No ForHealth spokesperson has confirmed the method.",
+        "source": {
+          "kind": "Journalism",
+          "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+          "tier": "secondary",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        },
+        "status": "mentioned",
+        "type": "social_engineering"
+      }
+    ],
+    "id": "2026-12-forhealth",
+    "impact": "The group claims over 100,000 patient records; ForHealth runs more than 100 clinics.",
+    "incident_date": "2026-12-08",
+    "location_basis": "HQ",
+    "location_city": "Sydney",
+    "location_note": "Head office city not checked against a source.",
+    "location_place": "ForHealth Group head office",
+    "location_state": "NSW",
+    "method": "ForHealth has acknowledged a breach. Extortion group 2027 Dataleaks claims it got in by social engineering; ForHealth has not said how.",
+    "method_tier": "secondary",
+    "org": "ForHealth Group",
+    "sector": "Health care",
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "wave": "au-dec-2026"
+  },
+  {
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "caveats": [
+      "Added 13 Dec 2026 by the scan; reported earlier but missed.",
+      "Single source read (The Nightly's list); a Cyber Daily report of 11 Dec has the same headline but was not opened."
+    ],
+    "checked": "2026-12-13",
+    "country": "Australia",
+    "date_reported": "2026-12-07",
+    "demo": true,
+    "human": [],
+    "id": "2026-12-mind-australia",
+    "impact": "The group claims 120,000 service and billing records, including NDIS, Medicare, payroll and internal passwords.",
+    "incident_date": "2026-12-07",
+    "location_basis": "HQ",
+    "location_city": "Melbourne",
+    "location_note": "Head office city from general knowledge; not checked against a source.",
+    "location_place": "Mind Australia head office",
+    "location_state": "VIC",
+    "method": "Mind Australia says it is investigating after 2027 Dataleaks claimed an attack; no method given.",
+    "method_tier": "secondary",
+    "org": "Mind Australia",
+    "sector": "Community mental health",
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "wave": "au-dec-2026"
+  },
+  {
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "caveats": [
+      "Added 13 Dec 2026 by the scan; reported earlier but missed.",
+      "Single source so far (The Nightly's list)."
+    ],
+    "checked": "2026-12-13",
+    "country": "Australia",
+    "date_reported": "2026-12-07",
+    "demo": true,
+    "human": [],
+    "id": "2026-12-latrobe-community-health",
+    "impact": "The group claims health records, staff pay, birth dates and testing and vaccination bookings.",
+    "incident_date": "2026-12-07",
+    "location_basis": "HQ",
+    "location_city": "Morwell",
+    "location_note": "Head office city from general knowledge; not checked against a source.",
+    "location_place": "Latrobe Community Health Service head office",
+    "location_state": "VIC",
+    "method": "Latrobe Community Health has confirmed an incident after 2027 Dataleaks claimed it; no method given.",
+    "method_tier": "secondary",
+    "org": "Latrobe Community Health Service",
+    "sector": "Health care",
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "wave": "au-dec-2026"
+  },
+  {
+    "ai": {
+      "confirmed": false,
+      "mentioned": false,
+      "note": "Coverage read for this incident does not mention AI.",
+      "sources": []
+    },
+    "caveats": [
+      "Added 13 Dec 2026 by the scan; reported earlier but missed.",
+      "Single source so far (The Nightly's list)."
+    ],
+    "checked": "2026-12-13",
+    "country": "Australia",
+    "date_reported": "2026-12-05",
+    "demo": true,
+    "human": [],
+    "id": "2026-12-petsure",
+    "impact": "Names, addresses, emails and phone numbers in a 'small number' of cases.",
+    "incident_date": "2026-12-05",
+    "location_basis": "HQ",
+    "location_city": "Sydney",
+    "location_note": "Head office city from general knowledge; not checked against a source.",
+    "location_place": "PetSure head office",
+    "location_state": "NSW",
+    "method": "Some customer details were exposed, per The Nightly; no method given.",
+    "method_tier": "secondary",
+    "org": "PetSure",
+    "sector": "Insurance",
+    "sources": [
+      {
+        "kind": "Journalism",
+        "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
+        "tier": "secondary",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "wave": "au-dec-2026"
   }
- },
- {
-  "id": "2026-12-nab",
-  "org": "National Australia Bank",
-  "sector": "Banking",
-  "country": "Australia",
-  "incident_date": "2026-12-10",
-  "date_reported": "2026-12-10",
-  "method": "Distributed denial of service (DDoS) attack that knocked online banking and the app offline for hours.",
-  "impact": "Service outage only. NAB says there is no evidence customer data was compromised.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "The Nightly, quoting NAB, 10 Dec 2026",
-    "url": "https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965",
-    "tier": "secondary",
-    "kind": "Company statement reported by journalism"
-   },
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "NAB's statement was read as quoted by The Nightly, not on NAB's own site.",
-   "ABC reports two other big four banks fended off DDoS attacks; they are not listed separately."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "NAB registered office",
-  "location_source": {
-   "label": "NAB",
-   "url": "https://www.nab.com.au/contact-us/services-of-legal-notices-registered-office"
-  }
- },
- {
-  "id": "2026-12-megaport",
-  "org": "Megaport (via supplier Latitude.sh)",
-  "sector": "Technology",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-09",
-  "method": "A breach at bare-metal hosting supplier Latitude.sh exposed a back-office database and led to access to customer servers. The entry method was not stated.",
-  "impact": "20 physical servers accessed, 5 of them compromised, per the reported ASX notice.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "BleepingComputer, reporting Megaport's ASX notice, 9 Dec 2026",
-    "url": "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
-    "tier": "secondary",
-    "kind": "Company statement reported by journalism"
-   }
-  ],
-  "caveats": [
-   "Megaport's ASX notice itself was not opened; details are as reported by BleepingComputer."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Brisbane",
-  "location_state": "QLD",
-  "location_basis": "HQ",
-  "location_place": "Megaport head office, Fortitude Valley",
-  "location_source": {
-   "label": "Yahoo Finance company profile",
-   "url": "https://au.finance.yahoo.com/q/pr?s=MP1.AX"
-  }
- },
- {
-  "id": "2026-12-dan-murphys",
-  "org": "Dan Murphy's (Endeavour Group)",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "2026-12-02",
-  "date_reported": "2026-12-04",
-  "method": "A third party gained unauthorised access to some My Dan's loyalty customer data. No method given.",
-  "impact": "Personal information of under 0.5% of My Dan's members; Endeavour says no payment details or passwords.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "InDaily, quoting an Endeavour Group spokesperson, 4 Dec 2026",
-    "url": "https://www.indailysa.com.au/news/just-in/2026/12/04/dan-murphys-loyalty-members-targeted-in-data-breach",
-    "tier": "secondary",
-    "kind": "Company statement reported by journalism"
-   }
-  ],
-  "caveats": [
-   "Statement read as quoted in the press. An Endeavour ASX notice on 10 Dec is mentioned in other coverage but was not opened."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "Endeavour Group head office",
-  "location_source": {
-   "label": "ABN Lookup",
-   "url": "https://abr.business.gov.au/ABN/View/77159767843"
-  }
- },
- {
-  "id": "2026-12-david-jones",
-  "org": "David Jones",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "A customer information system was breached. No method given.",
-  "impact": "Names, contact and postal details, dates of birth, purchase history and loyalty data. Customers asked to reset passwords; in-store voucher redemption paused.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "iTnews, 11 Dec 2026",
-    "url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063",
-    "tier": "secondary",
-    "kind": "Company statement reported by journalism"
-   },
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Number of customers affected not published."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "David Jones head office, Burnley",
-  "location_source": {
-   "label": "Invest Victoria",
-   "url": "https://www.invest.vic.gov.au/news-and-events/news/2018/october/david-jones-brings-their-hq-to-melbourne"
-  },
-  "location_note": "Source dates from 2018, when the head office moved from Sydney."
- },
- {
-  "id": "2026-12-crown-resorts",
-  "org": "Crown Resorts",
-  "sector": "Hospitality and gaming",
-  "country": "Australia",
-  "incident_date": "2026-12-03",
-  "date_reported": "2026-12-11",
-  "method": "Unauthorised access to Crown Rewards customer information held by a third-party provider.",
-  "impact": "Registration details of some Crown Rewards members; SmartCompany reports about 10,000 records.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "AsGam, 11 Dec 2026",
-    "url": "https://asgam.com/2026/12/11/crown-resorts-among-growing-list-of-australian-companies-breached-by-wave-of-cyber-attacks/",
-    "tier": "secondary",
-    "kind": "Company statement reported by journalism"
-   },
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "The provider is not named. The incident date and record count come from SmartCompany, not Crown."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "Crown head office, Southbank",
-  "location_source": {
-   "label": "ABN Lookup",
-   "url": "https://abr.business.gov.au/AbnHistory/View/46006973262"
-  }
- },
- {
-  "id": "2026-12-tfe-hotels",
-  "org": "TFE Hotels (Adina and others)",
-  "sector": "Hospitality",
-  "country": "Australia",
-  "incident_date": "2026-12-07",
-  "date_reported": "2026-12-11",
-  "method": "An external party gained unauthorised access to a subset of guest reservation details, reportedly through a third-party guest app platform.",
-  "impact": "Some guest reservation details.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   },
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "The third-party platform detail is from SmartCompany only."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "TFE Hotels head office",
-  "location_source": {
-   "label": "TFE Hotels",
-   "url": "https://www.tfehotels.com/about"
-  }
- },
- {
-  "id": "2026-12-attorney-generals-dept",
-  "org": "Attorney-General's Department (Family Dispute Resolution register)",
-  "sector": "Government",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "A vulnerability in the practitioner register, which the department says it identified and fixed.",
-  "impact": "Details of about 2,500 family dispute resolution practitioners.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Department statement read as quoted by the ABC."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Canberra",
-  "location_state": "ACT",
-  "location_basis": "HQ",
-  "location_place": "Attorney-General's Department, Robert Garran Offices",
-  "location_source": {
-   "label": "Attorney-General's Department",
-   "url": "https://www.ag.gov.au/about-us/connect-us/contact-us"
-  },
-  "location_note": "Federal department; placed at its Canberra head office."
- },
- {
-  "id": "2026-12-qld-justice",
-  "org": "Queensland Department of Justice",
-  "sector": "Government",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "A 'malicious actor' targeted the department and some information may have been obtained. No method given.",
-  "impact": "Not yet known.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "An earlier version of this entry recorded phishing as mentioned. The ABC coverage does not say phishing, so it was removed."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Brisbane",
-  "location_state": "QLD",
-  "location_basis": "incident",
-  "location_place": "Queensland state department"
- },
- {
-  "id": "2026-12-boost-juice",
-  "org": "Boost Juice",
-  "sector": "Food retail",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "Breach at a third-party provider running the Vibe loyalty program.",
-  "impact": "About 15,000 loyalty records, as reported.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found; no company statement opened."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "Boost Juice head office",
-  "location_source": {
-   "label": "ABN Lookup",
-   "url": "https://abr.business.gov.au/ABN/View/11092165681"
-  }
- },
- {
-  "id": "2026-12-4wd-supacentre",
-  "org": "4WD Supacentre",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "2026-11-30",
-  "date_reported": "2026-12-11",
-  "method": "Card skimming code on the website checkout, possibly active from 30 Nov to 9 Dec.",
-  "impact": "Payment details entered at online checkout during that window may be exposed.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found; no company statement opened."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "Outdoor Supacentre head office, Sydney Olympic Park",
-  "location_source": {
-   "label": "ABN Lookup",
-   "url": "https://abr.business.gov.au/ABN/View/30609212624"
-  }
- },
- {
-  "id": "2026-12-village-roadshow",
-  "org": "Village Roadshow Theme Parks",
-  "sector": "Leisure",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "Breach at third-party ticketing provider Accesso.",
-  "impact": "Some ticketing customer data, as reported.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found; no company statement opened."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Gold Coast",
-  "location_state": "QLD",
-  "location_basis": "HQ",
-  "location_place": "Village Roadshow Theme Parks head office",
-  "location_source": {
-   "label": "SEEK company profile",
-   "url": "https://au.seek.com/companies/village-roadshow-theme-parks-433673"
-  }
- },
- {
-  "id": "2026-12-jb-hifi",
-  "org": "JB Hi-Fi",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "Unauthorised access to the Commercial and Education customer portal, which is hosted by a third party.",
-  "impact": "Some business and education customer account data, as reported.",
-  "method_tier": "secondary",
-  "sources": [
-   {
-    "label": "SmartCompany list of businesses hit in one week, 11 Dec 2026",
-    "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found; no company statement opened."
-  ],
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_basis": "HQ",
-  "location_place": "JB Hi-Fi head office, Southbank",
-  "location_source": {
-   "label": "Yahoo Finance company profile",
-   "url": "https://au.finance.yahoo.com/q/in?s=JBH.AX"
-  }
- },
- {
-  "id": "2026-12-regional-australia-bank",
-  "org": "Regional Australia Bank",
-  "sector": "Banking",
-  "country": "Australia",
-  "incident_date": "2026-12-09",
-  "date_reported": "2026-12-11",
-  "method": "Not disclosed.",
-  "impact": "Not yet known.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Armidale",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "Regional Australia Bank head office",
-  "location_source": {
-   "label": "Regional Australia Bank",
-   "url": "https://regionalaustraliabank.com.au/about-us/who-we-are/our-story"
-  },
-  "location_note": "The bank lists head offices in Armidale, Port Macquarie and Lismore; placed at Armidale."
- },
- {
-  "id": "2026-12-ofx",
-  "org": "OFX",
-  "sector": "Financial services",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "Unauthorised access to data. No method given.",
-  "impact": "Not yet known.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "OFX head office",
-  "location_source": {
-   "label": "Yahoo Finance company profile",
-   "url": "https://au.finance.yahoo.com/q/pr?s=OFX.AX"
-  }
- },
- {
-  "id": "2026-12-university-of-sydney",
-  "org": "University of Sydney",
-  "sector": "Education",
-  "country": "Australia",
-  "incident_date": "",
-  "date_reported": "2026-12-11",
-  "method": "Unauthorised access to two servers. No method given.",
-  "impact": "The university says there is no evidence of a data breach so far.",
-  "method_tier": "secondary",
-  "ai": {
-   "mentioned": true,
-   "confirmed": false,
-   "note": "Coverage of this attack raises AI as a driver of the wave (the ASD head and the Prime Minister say AI is speeding up attacks). Nobody links AI firmly to this attack.",
-   "sources": [
-    {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Only press reporting found."
-  ],
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    }
-   }
-  ],
-  "checked": "2026-12-12",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "incident",
-  "location_place": "University of Sydney, Camperdown campus"
- }
 ]
