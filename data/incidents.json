@@ -1901,5 +1901,106 @@
     "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
    }
   ]
+ },
+ {
+  "id": "2026-12-afg",
+  "org": "Australian Finance Group (AFG)",
+  "sector": "Financial services (mortgage broking)",
+  "country": "Australia",
+  "incident_date": "2026-12-11",
+  "date_reported": "2026-12-11",
+  "method": "Two separate events. On 11 Dec, data of 13 brokers was accessed through online forms on two ancillary broker websites, which were taken offline. On 12 Dec, AFG detected 'suspicious activity' on its BrokerEngine loan platform and took it offline. No method given for either.",
+  "impact": "13 brokers' data accessed (AFG says no customer data). BrokerEngine offline, expected through the week of 14 Dec; AFG says no evidence so far that broker or customer personal data was taken from it.",
+  "method_tier": "secondary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 14 Dec 2026 by the scan.",
+   "The 11 Dec websites event and the 12 Dec BrokerEngine event are logged together; AFG hasn't said whether they are linked.",
+   "AFG's advice to watch for phishing afterwards is advice, not part of how the attack happened, so it is not counted.",
+   "AFG's ASX announcement was not opened directly; details come from press reports of it."
+  ],
+  "checked": "2026-12-14",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Perth",
+  "location_state": "WA",
+  "location_place": "AFG head office",
+  "location_lat": -31.95,
+  "location_lon": 115.86,
+  "location_note": "Mapped to Perth as AFG's home city, not checked against a source.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Broker Daily, AFG confirms broker data accessed in cyber breach, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach"
+   },
+   {
+    "kind": "Journalism",
+    "label": "Grafa, AFG contains BrokerEngine cyber incident, 13 Dec 2026",
+    "tier": "secondary",
+    "url": "https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident"
+   },
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany live update on cyber incidents, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-origin-1bill",
+  "org": "Origin Energy (1Bill subsidiary)",
+  "sector": "Energy",
+  "country": "Australia",
+  "incident_date": "2026-12-13",
+  "date_reported": "2026-12-13",
+  "method": "Unauthorised access to 1Bill's customer systems, found through Origin's own security testing. No method given.",
+  "impact": "1Bill systems and website taken offline as a precaution. Extent of access and any customer data affected still under investigation.",
+  "method_tier": "secondary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 14 Dec 2026 by the scan.",
+   "Origin's own statement was not opened directly; details come from press reports. Origin says it has notified the ACSC and will engage the OAIC.",
+   "Incident date approximate: first reported 13 Dec."
+  ],
+  "checked": "2026-12-14",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "Origin Energy head office",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as Origin's home city, not checked against a source.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany live update on cyber incidents, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+   },
+   {
+    "kind": "Journalism",
+    "label": "Market Index, ASX 200 live, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-monday-14th-december"
+   }
+  ]
  }
 ]
