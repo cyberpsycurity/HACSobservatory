@@ -1860,5 +1860,46 @@
     "url": "https://www.triplewhale.com/blog/security-incident-update"
    }
   ]
+ },
+ {
+  "id": "2026-12-yurika",
+  "org": "Yurika (Energy Queensland subsidiary)",
+  "sector": "Energy",
+  "country": "Australia",
+  "date_reported": "2026-12-12",
+  "incident_date": "2026-12-12",
+  "method": "A platform used to check home energy meters was taken offline after 'unauthorised access' by a third party. No method given.",
+  "method_tier": "secondary",
+  "impact": "Meter-checking platform taken offline. No data impact reported.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 13 Dec 2026 by the scan; reported 12 Dec but missed.",
+   "Single source so far: ABC News, with the Queensland minister saying he was aware of the incident. No Yurika or Energy Queensland statement found.",
+   "Reported alongside the Queensland Justice incident but with no stated link to it."
+  ],
+  "checked": "2026-12-13",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_lat": -27.47,
+  "location_lon": 153.03,
+  "location_place": "Energy Queensland head office",
+  "location_note": "Mapped to Brisbane as Energy Queensland's home city, not checked against a source.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "ABC News, Qld justice department victims and witnesses, 12 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+   }
+  ]
  }
 ]
