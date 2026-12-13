@@ -88,7 +88,9 @@
   "location_source": {
    "label": "Yahoo Finance company profile",
    "url": "https://au.finance.yahoo.com/q/pr?s=WOW.AX"
-  }
+  },
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-australia-post",
@@ -161,7 +163,9 @@
   "location_source": {
    "label": "Commercial Real Estate",
    "url": "https://commercialrealestate.com.au/news/welcome-to-australia-posts-hq-just-dont-call-it-the-hq-1339706"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-monash-ivf",
@@ -220,7 +224,9 @@
   "location_source": {
    "label": "Yahoo Finance company profile",
    "url": "https://au.finance.yahoo.com/q/pr?s=MVF.AX"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-doordash",
@@ -288,7 +294,9 @@
    "label": "Invest Victoria",
    "url": "https://invest.vic.gov.au/news-and-events/news/2019/september/delivery-tech-giant-dashes-into-melbourne"
   },
-  "location_note": "US company; placed at its Australian head office."
+  "location_note": "US company; placed at its Australian head office.",
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-bunnings",
@@ -353,7 +361,9 @@
   "location_source": {
    "label": "Real Estate Source",
    "url": "https://www.realestatesource.com.au/bunnings-chooses-growthpoints-botanicca-3-for-hq/"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-nab",
@@ -419,7 +429,9 @@
   "location_source": {
    "label": "NAB",
    "url": "https://www.nab.com.au/contact-us/services-of-legal-notices-registered-office"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-megaport",
@@ -459,7 +471,9 @@
   "location_source": {
    "label": "Yahoo Finance company profile",
    "url": "https://au.finance.yahoo.com/q/pr?s=MP1.AX"
-  }
+  },
+  "location_lat": -27.47,
+  "location_lon": 153.03
  },
  {
   "id": "2026-12-dan-murphys",
@@ -499,7 +513,9 @@
   "location_source": {
    "label": "ABN Lookup",
    "url": "https://abr.business.gov.au/ABN/View/77159767843"
-  }
+  },
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-david-jones",
@@ -565,7 +581,9 @@
    "label": "Invest Victoria",
    "url": "https://www.invest.vic.gov.au/news-and-events/news/2018/october/david-jones-brings-their-hq-to-melbourne"
   },
-  "location_note": "Source dates from 2018, when the head office moved from Sydney."
+  "location_note": "Source dates from 2018, when the head office moved from Sydney.",
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-crown-resorts",
@@ -611,7 +629,9 @@
   "location_source": {
    "label": "ABN Lookup",
    "url": "https://abr.business.gov.au/AbnHistory/View/46006973262"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-tfe-hotels",
@@ -676,7 +696,9 @@
   "location_source": {
    "label": "TFE Hotels",
    "url": "https://www.tfehotels.com/about"
-  }
+  },
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-attorney-generals-dept",
@@ -736,7 +758,9 @@
    "label": "Attorney-General's Department",
    "url": "https://www.ag.gov.au/about-us/connect-us/contact-us"
   },
-  "location_note": "Federal department; placed at its Canberra head office."
+  "location_note": "Federal department; placed at its Canberra head office.",
+  "location_lat": -35.28,
+  "location_lon": 149.13
  },
  {
   "id": "2026-12-qld-justice",
@@ -811,7 +835,9 @@
   "location_city": "Brisbane",
   "location_state": "QLD",
   "location_basis": "incident",
-  "location_place": "Queensland state department"
+  "location_place": "Queensland state department",
+  "location_lat": -27.47,
+  "location_lon": 153.03
  },
  {
   "id": "2026-12-boost-juice",
@@ -851,7 +877,9 @@
   "location_source": {
    "label": "ABN Lookup",
    "url": "https://abr.business.gov.au/ABN/View/11092165681"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-4wd-supacentre",
@@ -891,7 +919,9 @@
   "location_source": {
    "label": "ABN Lookup",
    "url": "https://abr.business.gov.au/ABN/View/30609212624"
-  }
+  },
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-village-roadshow",
@@ -931,7 +961,9 @@
   "location_source": {
    "label": "SEEK company profile",
    "url": "https://au.seek.com/companies/village-roadshow-theme-parks-433673"
-  }
+  },
+  "location_lat": -28.02,
+  "location_lon": 153.4
  },
  {
   "id": "2026-12-jb-hifi",
@@ -971,7 +1003,9 @@
   "location_source": {
    "label": "Yahoo Finance company profile",
    "url": "https://au.finance.yahoo.com/q/in?s=JBH.AX"
-  }
+  },
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-regional-australia-bank",
@@ -1031,7 +1065,9 @@
    "label": "Regional Australia Bank",
    "url": "https://regionalaustraliabank.com.au/about-us/who-we-are/our-story"
   },
-  "location_note": "The bank lists head offices in Armidale, Port Macquarie and Lismore; placed at Armidale."
+  "location_note": "The bank lists head offices in Armidale, Port Macquarie and Lismore; placed at Armidale.",
+  "location_lat": -30.51,
+  "location_lon": 151.67
  },
  {
   "id": "2026-12-ofx",
@@ -1090,7 +1126,9 @@
   "location_source": {
    "label": "Yahoo Finance company profile",
    "url": "https://au.finance.yahoo.com/q/pr?s=OFX.AX"
-  }
+  },
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-university-of-sydney",
@@ -1145,7 +1183,9 @@
   "location_city": "Sydney",
   "location_state": "NSW",
   "location_basis": "incident",
-  "location_place": "University of Sydney, Camperdown campus"
+  "location_place": "University of Sydney, Camperdown campus",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-virgin-australia",
@@ -1182,7 +1222,9 @@
   "location_city": "Brisbane",
   "location_state": "QLD",
   "location_basis": "HQ",
-  "location_place": "Virgin Australia head office, Bowen Hills"
+  "location_place": "Virgin Australia head office, Bowen Hills",
+  "location_lat": -27.47,
+  "location_lon": 153.03
  },
  {
   "id": "2026-12-tasmanian-government",
@@ -1219,7 +1261,9 @@
   "location_city": "Hobart",
   "location_state": "TAS",
   "location_basis": "incident",
-  "location_place": "Tasmanian Government"
+  "location_place": "Tasmanian Government",
+  "location_lat": -42.88,
+  "location_lon": 147.33
  },
  {
   "id": "2026-12-mcphersons",
@@ -1255,7 +1299,9 @@
   "location_city": "Sydney",
   "location_state": "NSW",
   "location_basis": "HQ",
-  "location_place": "McPherson's head office"
+  "location_place": "McPherson's head office",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-qrida",
@@ -1292,7 +1338,9 @@
   "location_city": "Brisbane",
   "location_state": "QLD",
   "location_basis": "incident",
-  "location_place": "Queensland state authority"
+  "location_place": "Queensland state authority",
+  "location_lat": -27.47,
+  "location_lon": 153.03
  },
  {
   "id": "2026-12-regis-healthcare",
@@ -1336,7 +1384,9 @@
   "location_city": "Melbourne",
   "location_state": "VIC",
   "location_place": "Regis Healthcare head office",
-  "location_note": "Head office city from general knowledge; not checked against a source."
+  "location_note": "Head office city from general knowledge; not checked against a source.",
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "id": "2026-12-estia-health",
@@ -1380,7 +1430,9 @@
   "location_city": "Sydney",
   "location_state": "NSW",
   "location_place": "Estia Health head office",
-  "location_note": "Head office city from general knowledge; not checked against a source."
+  "location_note": "Head office city from general knowledge; not checked against a source.",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-4cyte-pathology",
@@ -1423,7 +1475,9 @@
   "location_city": "Sydney",
   "location_state": "NSW",
   "location_place": "4Cyte Pathology head office",
-  "location_note": "Head office city from general knowledge; not checked against a source."
+  "location_note": "Head office city from general knowledge; not checked against a source.",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "ai": {
@@ -1468,7 +1522,9 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "ai": {
@@ -1519,7 +1575,9 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "ai": {
@@ -1557,7 +1615,9 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_lat": -37.81,
+  "location_lon": 144.96
  },
  {
   "ai": {
@@ -1595,7 +1655,9 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_lat": -38.23,
+  "location_lon": 146.4
  },
  {
   "ai": {
@@ -1633,7 +1695,9 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "location_lat": -33.87,
+  "location_lon": 151.21
  },
  {
   "id": "2026-12-james-cook-university",
@@ -1686,7 +1750,9 @@
   "location_state": "QLD",
   "location_basis": "HQ",
   "location_place": "James Cook University main campus",
-  "location_note": "Data affected sits on Singapore systems; mapped to the main campus city, not checked against a source."
+  "location_note": "Data affected sits on Singapore systems; mapped to the main campus city, not checked against a source.",
+  "location_lat": -19.26,
+  "location_lon": 146.82
  },
  {
   "id": "2026-12-qld-parliament-website",
@@ -1730,6 +1796,8 @@
   "location_city": "Brisbane",
   "location_state": "QLD",
   "location_basis": "incident",
-  "location_place": "Queensland Parliament"
+  "location_place": "Queensland Parliament",
+  "location_lat": -27.47,
+  "location_lon": 153.03
  }
 ]
