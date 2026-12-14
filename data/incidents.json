@@ -2099,5 +2099,53 @@
     "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862"
    }
   ]
+ },
+ {
+  "id": "2026-12-cabrini-health",
+  "org": "Cabrini Health",
+  "sector": "Health",
+  "country": "Australia",
+  "incident_date": "2026-12-03",
+  "date_reported": "2026-12-03",
+  "method": "Unauthorised access to a single staff account belonging to a member of its administrative team, per Cabrini. It has not said how the account was accessed.",
+  "method_tier": "primary",
+  "impact": "Mainly administrative and business information, with some limited patient information, per Cabrini. No impact on clinical systems or patient care. Affected people are being alerted by SMS.",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "Cabrini's statements read for this incident do not mention AI.",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 14 Dec 2026 by the scan; detected and first reported on 3 Dec, missed earlier.",
+   "A single compromised staff account is consistent with phishing, but Cabrini has not said so, so no human factor is recorded.",
+   "Cabrini's warning to watch for unusual emails or calls claiming to be from it is advice after the event, not counted as a HACS mention.",
+   "Cabrini says it is reviewing online references by a third party to the incident."
+  ],
+  "checked": "2026-12-14",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Malvern",
+  "location_state": "VIC",
+  "location_place": "Cabrini Health, Malvern, Melbourne",
+  "location_lat": -37.86,
+  "location_lon": 145.03,
+  "location_note": "Mapped to Malvern, Cabrini's main hospital and head office suburb, from general knowledge; not checked against a source.",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Cabrini Health, update on cyber security incident, 8 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.cabrini.com.au/update-on-cyber-security-incident/"
+   },
+   {
+    "kind": "Official statement",
+    "label": "Cabrini Health, update on cyber security incident, 9 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
+   }
+  ]
  }
 ]
