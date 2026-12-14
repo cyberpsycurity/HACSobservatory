@@ -175,7 +175,7 @@
   "incident_date": "2026-12-01",
   "date_reported": "2026-12-04",
   "method": "A successful social engineering attempt gave access to clinical auditing files. A separate route through information submitted via website enquiries was also used.",
-  "impact": "Health and treatment information, government ID numbers for some patients, and bank details for 53 patients. No evidence of publication so far.",
+  "impact": "Health and treatment information, government ID numbers for some patients, and bank details for 53 patients. After Monash IVF refused a ransom demand, the hackers published patient data around 13 Dec, despite an NSW Supreme Court interim injunction. The attackers claim over 18,000 people affected; the company has not confirmed that figure.",
   "method_tier": "primary",
   "human": [
    {
@@ -202,11 +202,18 @@
     "url": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany live update on cyber incidents, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
    }
   ],
   "caveats": [
    "The ASX update does not say who was deceived or how (phone, email or other), so phishing, vishing and help desk compromise are not recorded.",
-   "iTnews calls the second route a website vulnerability; the company's own words are 'a separate website pathway'."
+   "iTnews calls the second route a website vulnerability; the company's own words are 'a separate website pathway'.",
+   "14 Dec 2026: impact updated by the scan after reports that patient data was published; publication details come from SmartCompany, not a company statement."
   ],
   "ai": {
    "mentioned": false,
@@ -214,7 +221,7 @@
    "note": "",
    "sources": []
   },
-  "checked": "2026-12-12",
+  "checked": "2026-12-14",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Melbourne",
