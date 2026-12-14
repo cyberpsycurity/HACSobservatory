@@ -126,8 +126,9 @@ Requested 12 Dec 2026: place local incidents where they hit, and national organi
 
 ## Picks: "Who wins? AI vs HACS"
 
-Friends back the side they think will win. The page shows only how many back each side: no names
-and no stakes. The counts are updated by hand when the site owner gets them.
+Friends back the side they think will win. This section is hidden on the public site for now; to
+show it, remove `hidden` from the `picks` section in `index.html`. It shows only how many back each
+side: no names and no stakes. The counts are updated by hand when the site owner gets them.
 
 The file is `data/picks.json`.
 
@@ -147,7 +148,8 @@ A scheduled scan runs every hour at 7 minutes past, from 8:07 AM to 9:07 PM Adel
 paused overnight. It looks for newly reported
 Australian incidents and new statements about ones already listed, checks primary sources,
 codes them under the rules above and commits the changes to `data/incidents.json`. To hide a
-row without losing it, remove it from the file; the commit history keeps the old version.
+row without losing it, set `"status": "withdrawn"` on it. The row stays in the file and the
+page skips it.
 
 `build/au.py` rebuilds the 20 rows of 12 December 2026 and `build/seed.py` holds the earlier
 global set that was dropped. Both are records of the build, not something the scan runs.

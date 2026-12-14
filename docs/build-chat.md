@@ -5,8 +5,11 @@ between the project lead and Claude (an AI assistant). Times are Adelaide time (
 
 It is copied as written. Left out: the app's automatic notices (welcome message, "routed to a
 thread", "saved files", progress checklists) and notes passed between Claude sessions behind the
-scenes. Links to claude.ai pages point to the private first version of the page and won't open
-for other people.
+scenes. Links to the private Claude page have been removed.
+
+This chat covers only the first evening. Later changes, such as the GitHub site, the map and
+Yodeller mode, came after it. The scan it calls daily now runs every hour, from 8:07 AM to
+9:07 PM Adelaide time.
 
 ## Main conversation
 
@@ -25,7 +28,7 @@ We can move it to GitHub Pages later if you want a permanent public site. Which 
 Got your note from the main chat. I'm building the demo as a Claude page now, seeded with recent incidents, and I'll send you the link to share once it's ready.
 
 **Claude, 8:48 PM**
-The demo is ready: [HACS Observatory](https://claude.ai/artifact/W2H97DK4EcLARVzZcRLkWa) holds 16 incidents from 2025 to October 2026, checked against primary sources where they exist.
+The demo is ready: HACS Observatory holds 16 incidents from 2025 to October 2026, checked against primary sources where they exist.
 
 It's private for now. You can share it from the page's Share menu. People who open a public link without signing in see a snapshot rather than the live data, so the daily scan will need to update both.
 
@@ -36,19 +39,19 @@ A few incidents rest on weaker sourcing, and each one is flagged in its notes:
 - **South Korea:** AI is only suspected, so it's marked as mentioned.
 - **Jaguar Land Rover and Qantas:** neither has said how the attackers got in, so their human factors are marked as mentioned only.
 
-Should I set up the daily scan now? ~~I'd run it each morning at 7:30 so new incidents are in before your 8 AM brief.~~ [Edit: that's inside your quiet hours. I'd run it each morning at 8:30 instead.]
+Should I set up the daily scan now?
 
 **Andrew, 8:49 PM**
 7:30 is fine and can it focus on just this “flood” of cyber reports in Australia over the last week
 
 **Claude, 8:50 PM**
-Done. The daily scan now runs at about 7:30 each morning and looks only at Australian incidents. It posts here only when it adds or changes something.
+Done. The daily scan now runs at about 7:30 each morning and looks only at Australian incidents. It posts here only when it adds or changes something. [Note added later: the scan now runs every hour, from 8:07 AM to 9:07 PM Adelaide time.]
 
 **Claude, 8:50 PM**
 I'm also refocusing the demo on Australian incidents reported over the past week. The earlier global incidents stay on the page but move out of the way. I'll tell you how many it finds once it's done.
 
 **Claude, 8:57 PM**
-The page now opens on 20 Australian incidents reported between 4 and 11 Dec: [HACS Observatory](https://claude.ai/artifact/W2H97DK4EcLARVzZcRLkWa).
+The page now opens on 20 Australian incidents reported between 4 and 11 Dec: HACS Observatory.
 
 Only a few are confirmed by the organisation itself:
 - **Monash IVF:** social engineering, confirmed in its ASX update.
@@ -120,7 +123,7 @@ Scrolling down to the details is fine but the very top of the main page needs to
 I'm redoing the top as one election-style bar. AI is red from the left and HACS is blue from the right. The dark shade is confirmed, the light shade is mentioned, and the numbers are big.
 
 **Claude, 9:13 PM**
-The new top is live on the [HACS Observatory](https://claude.ai/artifact/W2H97DK4EcLARVzZcRLkWa) page. AI fills from the left in red and HACS from the right in blue, with dark for confirmed and light for mentioned. The big numbers sit above each side. I couldn't preview it on screen, so tell me if anything looks off.
+The new top is live on the HACS Observatory page. AI fills from the left in red and HACS from the right in blue, with dark for confirmed and light for mentioned. The big numbers sit above each side. I couldn't preview it on screen, so tell me if anything looks off.
 
 **Andrew, 9:14 PM**
 Looks great, rather than crossing the finish line at 20 let’s see what 67 looks like
@@ -169,7 +172,7 @@ GitHub's connected, thanks. I'm setting up the repo now as hacs-observatory, kep
 Claude's reports from the thread where the page was built, in order.
 
 **Claude, 8:48 PM**
-The HACS Observatory demo is published as a private page with 16 incidents, ready for you to share: [HACS Observatory](https://claude.ai/artifact/W2H97DK4EcLARVzZcRLkWa)
+The HACS Observatory demo is published as a private page with 16 incidents, ready for you to share: HACS Observatory
 
 The incidents run from 2025 to October 2026, and I checked each one against primary sources where they exist. The page explains the mentioned versus confirmed rule and shows summary figures and a chart. The table can be filtered and sorted, and each incident opens to show its sources and notes. Neither you nor your employer is named on it. I couldn't check how it looks on screen from here.
 
@@ -183,7 +186,7 @@ A few things I couldn't fully verify, each flagged in that incident's notes:
 People who open a public link without signing in to Claude see a snapshot file, not the live data. That means a daily scan needs to update both. I've written out how to add incidents for that scan, and it isn't set up yet.
 
 **Claude, 8:57 PM**
-I added 20 Australian incidents reported from 4 to 11 Dec. The [HACS Observatory](https://claude.ai/artifact/W2H97DK4EcLARVzZcRLkWa) page now opens on "Australia, since 4 Dec".
+I added 20 Australian incidents reported from 4 to 11 Dec. The HACS Observatory page now opens on "Australia, since 4 Dec".
 
 **What's confirmed:**
 - **Monash IVF:** its ASX update confirms social engineering.

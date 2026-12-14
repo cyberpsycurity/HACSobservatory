@@ -28,7 +28,7 @@ The full rules are in [METHOD.md](METHOD.md).
 
 ## How to read the page
 
-- **The bar at the top:** AI fills in red from the left and the human factor in blue from the
+- **The bar at the top:** the human factor fills in blue from the left and AI in red from the
   right. Dark shades are confirmed, light shades are mentioned only. The bar spans twice the
   number of incidents, so each side reaches the middle line when every incident counts, and the
   bar grows as incidents are added.

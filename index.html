@@ -252,14 +252,14 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
  </div>
 </section>
 
-<section class="band" id="picks">
+<section class="band" id="picks" hidden>
  <div class="wrap">
   <h2>Who wins? AI vs HACS</h2>
   <p class="sub note" style="margin:0">The winner is the side with more confirmed incidents at 11:59 PM on 31 December 2026, Adelaide time, with ties broken by mentions. Until then this shows who is ahead.</p>
   <p class="score" id="pkScore" aria-live="polite"></p>
   <div class="pk">
-   <div class="col ai"><h3>AI backers <span id="pkBadgeAI"></span></h3><div class="ct" id="pkCtAI"></div></div>
    <div class="col hacs"><h3>HACS backers <span id="pkBadgeHACS"></span></h3><div class="ct" id="pkCtHACS"></div></div>
+   <div class="col ai"><h3>AI backers <span id="pkBadgeAI"></span></h3><div class="ct" id="pkCtAI"></div></div>
   </div>
  </div>
 </section>
@@ -273,6 +273,7 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
 <footer>
  <div class="wrap">
   <p>This is a demonstration. Each incident was checked against the sources linked in its detail view on the date shown there. Organisations' own accounts can be incomplete, and many of these attacks are still being investigated.</p>
+  <p>The method, coding rules and data are on <a href="https://github.com/cyberpsycurity/HACSobservatory">GitHub</a>.</p>
   <p id="updated"></p>
  </div>
 </footer>
@@ -443,7 +444,7 @@ function drawPicks(){
  if(!$("pkScore"))return;
  const st=standing(),badge=st.over?"Winner":"Currently winning";
  $("pkScore").innerHTML=st.lead?`${st.over?"Final":"Right now"}: <b>${st.lead}</b> ${st.over?"wins":"is ahead"}, ${st.byMentions?`level on confirmed (${st.ac} each), ahead on mentions ${Math.max(st.am,st.hm)} to ${Math.min(st.am,st.hm)}`:`${Math.max(st.ac,st.hc)} confirmed to ${Math.min(st.ac,st.hc)}`}.`:`${st.over?"Final":"Right now"}: <b>level</b>, ${st.ac} confirmed and ${st.am} mentioned each.`;
- for(const side of ["AI","HACS"]){
+ for(const side of ["HACS","AI"]){
   const c=Math.max(0,Math.floor(+picks[side]||0));
   $("pkBadge"+side).innerHTML=st.lead===side?`<span class="badge">${badge}</span>`:"";
   $("pkCt"+side).innerHTML=`<span class="num">${c}</span> backer${c===1?"":"s"}`;
@@ -502,20 +503,20 @@ function mountain(n,am,ac,hm,hc){
   const out=(s<0?x:600-x)>=130,o=out?s:-s,an=o<0?"end":"start";
   return `<g class="clb" data-x="${x}" data-y="${y}" style="transform:translate(${tx}px,${ty}px)"><g class="${animate?"bob":""}"><g transform="scale(${-s},1) rotate(-14)">${hiker(col,dark)}</g></g>
   <text x="${o*16}" y="-44" text-anchor="${an}" font-size="17" font-weight="700" fill="${dark}">${lab}</text><text x="${o*16}" y="-25" text-anchor="${an}" font-size="15" fill="#3a4a5e">${v} mentioned</text></g>`};
- return `<svg class="mtn${animate?" pre":""}" viewBox="0 0 600 360" role="img" aria-label="Mountain race out of ${n} attacks. AI has climbed to ${am} mentioned, ${ac} confirmed. Human factor has climbed to ${hm} mentioned, ${hc} confirmed. ${lead}.">
+ return `<svg class="mtn${animate?" pre":""}" viewBox="0 0 600 360" role="img" aria-label="Mountain race out of ${n} attacks. Human factor has climbed to ${hm} mentioned, ${hc} confirmed. AI has climbed to ${am} mentioned, ${ac} confirmed. ${lead}.">
  <defs><linearGradient id="mrock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e3"/><stop offset="1" stop-color="#e9eef4"/></linearGradient></defs>
  <path d="M${ML-30} ${MB} L${MX} ${MS} L${MR+30} ${MB} Z" fill="url(#mrock)"/>
  <path d="M${MX} ${MS} L${MX-34} ${MS+36} L${MX-14} ${MS+30} L${MX} ${MS+42} L${MX+16} ${MS+29} L${MX+34} ${MS+36} Z" fill="#fff"/>
  <path d="M${MX} ${MS+60} L${MX-40} ${MB} M${MX} ${MS+60} L${MX+46} ${MB}" stroke="#d6dee8" stroke-width="2" fill="none"/>
- <path d="M${ML} ${MB} L${MX} ${MS}" stroke="#f2a3b1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
- <path d="M${MR} ${MB} L${MX} ${MS}" stroke="#a9c0ff" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+ <path d="M${ML} ${MB} L${MX} ${MS}" stroke="#a9c0ff" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+ <path d="M${MR} ${MB} L${MX} ${MS}" stroke="#f2a3b1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
  <path d="M${ML-40} ${MB} H${MR+40}" stroke="#9aa8b8" stroke-width="2"/>
  ${ticks}
  <path d="M${MX} ${MS} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${MX} ${MS-30} l22 7 l-22 7 Z" fill="#0b1b2e"/>
  <text x="${MX+28}" y="${MS-14}" font-size="15" fill="#3a4a5e">Summit: all ${n}</text>
  <text x="${MX}" y="${MB+24}" text-anchor="middle" font-size="18" font-weight="700" fill="#0b1b2e">${lead}</text>
- ${flag(-1,ca,ac,"#b3122e")}${flag(1,ch,hc,"#1d47c8")}
- ${climber(-1,fa,am,"#e0465f","#b3122e","AI")}${climber(1,fh,hm,"#4f74e6","#1d47c8","Human factor")}
+ ${flag(-1,ch,hc,"#1d47c8")}${flag(1,ca,ac,"#b3122e")}
+ ${climber(-1,fh,hm,"#4f74e6","#1d47c8","Human factor")}${climber(1,fa,am,"#e0465f","#b3122e","AI")}
  </svg>
  <div class="ekey"><span class="note">Each climber has reached the number of attacks where coverage mentions it. The dark flag marks how many are confirmed by the organisation or an official. The summit is all ${n} attacks, and the mountain grows as attacks are added.</span></div>`;
 }
