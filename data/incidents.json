@@ -2147,5 +2147,46 @@
     "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
    }
   ]
+ },
+ {
+  "id": "2026-12-workforce-health-assessors",
+  "org": "Workforce Health Assessors (WHA)",
+  "sector": "Health",
+  "country": "Australia",
+  "date_reported": "2026-12-14",
+  "incident_date": "2026-12-12",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-14",
+  "method": "An unknown person exploited a vulnerability in Metabase, a third-party data analytics platform, and copied data from a connected database, per WHA's email to clients. WHA says its CoreAssess application was not compromised.",
+  "method_tier": "secondary",
+  "impact": "Names, dates of birth, addresses and email addresses; for some people health assessment details and results, questionnaire answers, passport and driver's licence numbers (drug and alcohol testing), signatures and Medicare card numbers, per WHA's email as reported. Referral documents and pathology results not included. Reported to the OAIC and New Zealand's Privacy Commissioner.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Coverage read for this incident does not mention AI.",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 14 Dec 2026 by the scan. WHA emailed clients on Friday 12 Dec; first reported by Nine.com.au on 14 Dec.",
+   "Weak source: the Nine.com.au article could not be opened by the scan, so details come from a news repost (NewsBeep) that credits Nine. No WHA statement has been read directly. Treat as unverified until a primary or direct news source is read.",
+   "The incident_date is the date WHA emailed clients, not the date of the intrusion, which has not been given."
+  ],
+  "sources": [
+   {
+    "kind": "Journalism (repost of Nine.com.au)",
+    "label": "NewsBeep, repost of Nine.com.au report on Workforce Health Assessors cyber attack, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.newsbeep.com/au/998267/"
+   }
+  ],
+  "location_basis": "HQ",
+  "location_city": "Hobart",
+  "location_state": "TAS",
+  "location_place": "Workforce Health Assessors, Hobart",
+  "location_lat": -42.88,
+  "location_lon": 147.33,
+  "location_note": "Mapped to Hobart from WHA's international contact number (+61 3 62xx), not from a stated head office address. Not checked against a source."
  }
 ]
