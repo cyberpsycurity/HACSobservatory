@@ -327,7 +327,7 @@
   "incident_date": "2026-12-09",
   "date_reported": "2026-12-10",
   "method": "A cyber criminal exploited a system vulnerability.",
-  "impact": "About 70,000 customers and suppliers; names, email addresses and phone numbers.",
+  "impact": "About 70,000 customers and suppliers; names, email addresses and phone numbers. On 14 Dec Bunnings said it had found further unauthorised access to customer information on its online ordering platforms in Australia and New Zealand: names, addresses, emails, phone numbers and order details. It says no dates of birth, passwords or card details were accessed, and the number of customers is not yet known.",
   "method_tier": "primary",
   "ai": {
    "mentioned": true,
@@ -354,10 +354,17 @@
     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "kind": "Company statement reported by journalism",
+    "label": "Reuters via Yahoo News, Australia's Wesfarmers flags further customer data breach at Bunnings, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yahoo.com/news/articles/australias-wesfarmers-flags-further-customer-031137109.html"
    }
   ],
   "caveats": [
-   "Bunnings does not say which system or vulnerability."
+   "Bunnings does not say which system or vulnerability.",
+   "Updated 14 Dec 2026 by the scan: Bunnings disclosed a further incident of unauthorised access on its online ordering platforms. No method given, and no AI or human-factor link stated."
   ],
   "human": [
    {
@@ -372,7 +379,7 @@
     }
    }
   ],
-  "checked": "2026-12-12",
+  "checked": "2026-12-14",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Melbourne",
