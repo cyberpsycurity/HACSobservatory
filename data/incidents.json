@@ -7,7 +7,7 @@
   "incident_date": "2026-12-04",
   "date_reported": "2026-12-04",
   "method": "Criminal access to a customer database, followed days later by a further attack across additional systems. How the attackers got in has not been disclosed.",
-  "impact": "A database of about 14 million customer records (names, contact details, dates of birth, rewards numbers) was accessed. Online shopping for Woolworths, BIG W and Milkrun was switched off after the second attack.",
+  "impact": "A database of about 14 million customer records (names, contact details, dates of birth, rewards numbers) was accessed. Online shopping for Woolworths, BIG W and Milkrun was switched off after the second attack. On 14 Dec Woolworths told the ASX the incidents had cost about $180 million in sales from 8 to 13 Dec, with online shopping still closed and store and distribution operations disrupted.",
   "method_tier": "primary",
   "ai": {
    "mentioned": true,
@@ -58,12 +58,19 @@
     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ABC News markets live blog, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
    }
   ],
   "caveats": [
    "Woolworths' own pages give no method. The 14 million figure is the size of the database as reported from its ASX notice; how many records were actually taken is still being assessed.",
    "A forum seller calling itself KrimCo claimed the attack and offered the data for sale. That claim is unverified.",
-   "Commentary about outsourced IT or a Microsoft flaw being the way in is speculation; no source connects either to this incident."
+   "Commentary about outsourced IT or a Microsoft flaw being the way in is speculation; no source connects either to this incident.",
+   "Updated 14 Dec 2026 by the scan: sales impact from Woolworths' ASX update as reported by the ABC. Still no method given."
   ],
   "human": [
    {
@@ -78,7 +85,7 @@
     }
    }
   ],
-  "checked": "2026-12-12",
+  "checked": "2026-12-14",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Sydney",
@@ -100,7 +107,7 @@
   "incident_date": "2026-12-04",
   "date_reported": "2026-12-08",
   "method": "Not disclosed. Australia Post says the incident is contained and is still investigating.",
-  "impact": "Customer names, addresses and emails, and staff personal and employment details (in some cases salary and super fund). Reported as more than 5 million customers and about 335,000 current and former staff.",
+  "impact": "Customer names, addresses and emails, and staff personal and employment details (in some cases salary and super fund). Reported as more than 5 million customers and about 335,000 current and former staff. On 14 Dec a dark web listing offered a database said to hold over 5 million customer records for sale; the ABC verified sample data.",
   "method_tier": "primary",
   "ai": {
    "mentioned": true,
@@ -133,12 +140,19 @@
     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ABC News, Australia Post data for sale on the dark web, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"
    }
   ],
   "caveats": [
    "The customer and staff numbers come from press reports, not from Australia Post's own page.",
    "An 11 Dec update says later reports were 'not a new incident'.",
-   "Australia Post's warning to watch for phishing afterwards is advice, not part of how the attack happened, so it is not counted."
+   "Australia Post's warning to watch for phishing afterwards is advice, not part of how the attack happened, so it is not counted.",
+   "Updated 14 Dec 2026 by the scan: the sale listing is by the seller calling itself KrimCo, which also offered Woolworths data. A spokesperson says Australia Post is investigating the claims with the authorities. No method given."
   ],
   "human": [
    {
@@ -153,7 +167,7 @@
     }
    }
   ],
-  "checked": "2026-12-12",
+  "checked": "2026-12-14",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Melbourne",
