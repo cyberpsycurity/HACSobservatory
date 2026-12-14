@@ -104,6 +104,13 @@ footer p{max-width:80ch}
 .ekey{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0 0;font-size:15px;color:#3a4a5e}
 .ekey span{white-space:nowrap}.ekey i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
 .ekey .note{flex-basis:100%;font-size:14px;white-space:normal}
+.baseline{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.baseline h2{margin:0;font-size:clamp(19px,2.6vw,24px)}
+.baseline .vs{margin:14px 0 8px}
+.baseline .vs .big{font-size:clamp(36px,6vw,56px)}
+.baseline .ebar{height:clamp(26px,4.5vw,38px)}
+.baseline .cmp{margin:12px 0 0;font-size:16px;color:#3a4a5e}
+.baseline .sub{margin:8px 0 0;max-width:80ch}
 .tick{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin:20px 0 0;padding:16px 20px 20px;background:#0b1b2e;color:#fff;border-radius:12px}
 .tick .lv{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#b9cde2;flex-basis:100%}
 .tick .dot{width:10px;height:10px;border-radius:50%;background:#ff5c8a;animation:tpulse 1.6s ease-out infinite}
@@ -187,6 +194,10 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   </div>
   <div id="figs" aria-live="polite"></div>
   <div class="tick" id="tick" role="timer" aria-live="off"><div class="lv"><i class="dot"></i><span id="tLab">Next check for new incidents</span></div><div class="clk" id="tClk"></div><div class="nx" id="tNx"></div><i class="pr" id="tPr"></i></div>
+  <section class="baseline" id="baseline" aria-labelledby="baselineHead">
+   <h2 id="baselineHead">Before the wave: 4 June to 3 December 2026</h2>
+   <div id="baselineFigs"><p class="sub">Loading the six months before the wave…</p></div>
+  </section>
  </div>
 </header>
 
@@ -314,7 +325,23 @@ function summary(){
   <div class="ekey"><span><i style="background:#1d47c8"></i>Human factor confirmed</span><span><i style="background:#a9c0ff"></i>Human factor mentioned</span><span><i style="background:#f2a3b1"></i>AI mentioned</span><span><i class="aic" style="background:#b3122e"></i>AI confirmed</span><span class="note">The bar spans ${2*n}: each side reaches the middle line at ${n}, the number of attacks, and the bar grows as attacks are added. Dark = confirmed by the organisation or an official. Light = mentioned in coverage only.</span></div>`;
  $("figs").innerHTML=std;
  drawYodel(n,am,ac,hm,hc);
+ drawBaseline();
 }
+
+// Six-month baseline: a fixed set coded on 14 Dec 2026, kept in its own file. Same rules and scale as the live bar.
+let base=null;
+function drawBaseline(){
+ const el=$("baselineFigs");if(!el||!base)return;
+ const rows=base,n=rows.length,cnt=(f,l)=>rows.filter(i=>f(i)===l).length;
+ const ac=cnt(aiLevel,"confirmed"),am=n-cnt(aiLevel,"none"),hc=cnt(hfLevel,"confirmed"),hm=n-cnt(hfLevel,"none");
+ const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%",pc=(x,t)=>t?Math.round(x/t*100)+"%":"0%";
+ const L=data.length,lam=L-data.filter(i=>aiLevel(i)==="none").length,lhm=L-data.filter(i=>hfLevel(i)==="none").length;
+ el.innerHTML=`<div class="vs"><div class="side hacs"><span class="lab">Human factor</span><span class="big">${hm}</span><span class="sm">mentioned, <b>${hc}</b> confirmed</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${am}</span><span class="sm">mentioned, <b>${ac}</b> confirmed</span></div></div>
+  <div class="ebar" role="img" aria-label="Out of ${n} attacks reported 4 June to 3 December 2026: human factor mentioned in ${hm}, confirmed in ${hc}. AI mentioned in ${am}, confirmed in ${ac}."><div class="grp" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div><div class="grp r" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div></div>
+  <p class="cmp">Out of ${n} attacks in these six months, the human factor came up in ${pc(hm,n)} and AI in ${pc(am,n)}.${L?` Since 4 December: human factor ${pc(lhm,L)}, AI ${pc(lam,L)}.`:""}</p>
+  <p class="sub">A fixed snapshot of Australian attacks first reported in the six months before the wave, coded on 14 December 2026 with the same rules and colours as the bar above. It spans ${2*n}, twice the number of attacks. It includes only attacks that the organisation or an official confirmed had happened. Coverage was thinner before the wave, so the confirmed figures are the fairer comparison.</p>`;
+}
+fetch("data/baseline-6mo.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(Array.isArray(j)){base=j.filter(i=>i&&i.id&&i.org&&i.status!=="withdrawn");drawBaseline()}}).catch(()=>{const el=$("baselineFigs");if(el)el.innerHTML='<p class="sub">The six months before the wave could not be loaded.</p>'});
 
 function render(){
  const q=$("q").value.trim().toLowerCase(),fh=$("fHf").value,fa=$("fAi").value;

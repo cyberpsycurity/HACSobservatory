@@ -32,6 +32,10 @@ The full rules are in [METHOD.md](METHOD.md).
   right. Dark shades are confirmed, light shades are mentioned only. The bar spans twice the
   number of incidents, so each side reaches the middle line when every incident counts, and the
   bar grows as incidents are added.
+- **Before the wave:** a second, fixed bar under the first shows the same four figures for the
+  68 Australian attacks first reported from 4 June to 3 December 2026, for comparison. It uses
+  the same rules, colours and scale. Coverage was thinner then, so the confirmed figures are the
+  fairer comparison.
 - **What officials have said:** general comments by government bodies about the wave. These are
   why many incidents show AI or a human factor as mentioned.
 - **Incidents:** search, filter and sort the list. Select a row to see what happened, the
@@ -56,8 +60,9 @@ investigation, so codes can change as new statements come out.
 |---|---|
 | `index.html` | The page |
 | `data/incidents.json` | One record per incident |
+| `data/baseline-6mo.json` | The fixed six-month comparison set, 4 June to 3 December 2026 |
 | `METHOD.md` | Coding rules, sources policy and record format |
-| `build/` | Scripts that produced the first data set (records of the build) |
+| `build/` | Scripts that produced the first data set and the baseline (records of the build) |
 | `docs/build-chat.md` | The conversation in which the observatory was designed and built |
 
 ## To view it locally

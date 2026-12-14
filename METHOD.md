@@ -142,6 +142,30 @@ The page works out the result itself from the incidents: the side with more conf
 11:59 PM on 31 December 2026 (Adelaide time) wins, ties broken by mentions. Before then it shows who
 is ahead. After the deadline it counts only incidents reported up to 31 December.
 
+## Six-month baseline ("Before the wave")
+
+A fixed comparison set of Australian attacks first reported from 4 June to 3 December 2026, the six
+months before the wave. It is coded once, on 14 December 2026, under the same rules as the live data,
+and kept in its own file, `data/baseline-6mo.json`, with `"wave": "au-baseline-jun-dec-2026"`. The
+scan does not change it. The page draws it as a second bar under the live one, on the same scale
+(twice its own number of attacks).
+
+- **Included:** the organisation or an official confirmed the attack, and it was first reported in
+  the window.
+- **Left out:** claims with no confirmation, attacks first reported earlier, regulator penalties for
+  old attacks, misdelivery or procedural errors, overseas firms with no confirmed Australian impact,
+  and attacks already in the live data.
+- **Judgement calls:** UWA (credential misuse confirmed: credentials exposed online by UWA's own
+  error), Northern Sydney LHD (insider confirmed), RMS Cloud (phishing confirmed: stolen booking
+  details used in messages to guests), Bookeasy (phishing mentioned only), Tixel (AI confirmed on
+  the word of its breached analytics provider) and Kinatico (AI confirmed from a news summary of its
+  statement; the company notice itself was not read).
+- **Likely gaps:** several news sites block automated reading, and small organisations that never
+  confirmed an attack are left out by design, so the true count is higher. Coverage before the wave
+  was thinner and less focused on AI, so "mentioned" figures are not fully like for like.
+
+`build/baseline/rows.py` holds the rows and `build/baseline/build_baseline.py` rebuilds the file.
+
 ## How the data is updated
 
 A scheduled scan runs every hour at 7 minutes past, from 8:07 AM to 9:07 PM Adelaide time, and is
