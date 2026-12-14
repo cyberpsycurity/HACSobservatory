@@ -2194,5 +2194,52 @@
   "location_lat": -42.88,
   "location_lon": 147.33,
   "location_note": "Mapped to Hobart from WHA's international contact number (+61 3 62xx), not from a stated head office address. Not checked against a source."
+ },
+ {
+  "id": "2026-12-acnc",
+  "org": "Australian Charities and Not-for-profits Commission (ACNC)",
+  "sector": "Government",
+  "country": "Australia",
+  "date_reported": "2026-12-14",
+  "incident_date": "2026-12-05",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-15",
+  "method": "Unauthorised access to Charity Portal login information through a third-party service provider, per the ACNC's statement. The provider is not named and no further detail of how access was gained is given.",
+  "method_tier": "secondary",
+  "impact": "Names and email addresses linked to 352 Charity Portal records, from login information covering 2 to 5 Dec. The ACNC says no other information was accessed and it found no evidence the data was copied or altered. Affected people contacted; OAIC notified.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "note": "The same SmartCompany live page reports an OpenAI executive saying AI models developed in China are likely behind attacks on Australian businesses. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (regulator statement)",
+     "label": "SmartCompany live update on cybersecurity incidents and breaches, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    }
+   ]
+  },
+  "human": [],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan. The ACNC's own notice (acnc.gov.au) could not be opened from here; details come from SmartCompany's report of the ACNC statement.",
+   "The incident_date is the last day of the login data window given (2 to 5 Dec), not a stated intrusion date."
+  ],
+  "sources": [
+   {
+    "kind": "Journalism (regulator statement)",
+    "label": "SmartCompany live update on cybersecurity incidents and breaches, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+   }
+  ],
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_place": "ACNC, Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "ACNC head office is in Melbourne."
  }
 ]
