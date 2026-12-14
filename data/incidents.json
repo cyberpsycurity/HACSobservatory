@@ -1988,16 +1988,24 @@
   "impact": "1Bill systems and website taken offline as a precaution. Extent of access and any customer data affected still under investigation.",
   "method_tier": "secondary",
   "ai": {
-   "mentioned": false,
+   "mentioned": true,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "note": "Bloomberg's article on the Origin hack says AI is lowering the barriers for hackers, but makes no link between AI and this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "Bloomberg via Yahoo Finance, Australia cyberassault escalates with Origin hack, 14 Dec 2026",
+     "tier": "secondary",
+     "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html"
+    }
+   ]
   },
   "human": [],
   "caveats": [
    "Added 14 Dec 2026 by the scan.",
    "Origin's own statement was not opened directly; details come from press reports. Origin says it has notified the ACSC and will engage the OAIC.",
-   "Incident date approximate: first reported 13 Dec."
+   "Incident date approximate: first reported 13 Dec.",
+   "14 Dec 2026: moved to AI mentioned (Bloomberg's coverage raises AI in general terms)."
   ],
   "checked": "2026-12-14",
   "demo": true,
@@ -2021,6 +2029,67 @@
     "label": "Market Index, ASX 200 live, 14 Dec 2026",
     "tier": "secondary",
     "url": "https://www.marketindex.com.au/news/asx-200-live-today-monday-14th-december"
+   },
+   {
+    "kind": "Journalism",
+    "label": "Bloomberg via Yahoo Finance, Australia cyberassault escalates with Origin hack, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-tasmania-legal-aid",
+  "org": "Tasmania Legal Aid (eLodge)",
+  "sector": "Government",
+  "country": "Australia",
+  "incident_date": "2026-12-14",
+  "date_reported": "2026-12-14",
+  "method": "Attempts to gain unauthorised access to its IT systems were detected. No method given.",
+  "impact": "The eLodge system that lawyers use to lodge legal aid applications was suspended as a precaution. The director says there is no evidence so far of a compromise or data breach.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": true,
+   "confirmed": false,
+   "note": "The ABC article says the wider wave of hacks is being fuelled by AI, but makes no link between AI and this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, Tasmania Legal Aid online service taken down, 14 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862"
+    }
+   ]
+  },
+  "human": [],
+  "caveats": [
+   "Added 14 Dec 2026 by the scan.",
+   "The minister's statement says this is separate from the earlier incident on an internal Tasmanian Government system.",
+   "The minister's warning about follow-up scams is advice after the event, not counted as a HACS mention.",
+   "Incident date approximate: first reported 14 Dec."
+  ],
+  "checked": "2026-12-14",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Hobart",
+  "location_state": "TAS",
+  "location_place": "Tasmania Legal Aid, Hobart",
+  "location_lat": -42.88,
+  "location_lon": 147.33,
+  "location_note": "Mapped to Hobart as its head office city, not checked against a source.",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Tasmanian Minister for Innovation, Science and the Digital Economy, statement, 14 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.premier.tas.gov.au/latest-news/2026/december/statement-from-the-minister-for-innovation,-science-and-the-digital-economy"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ABC News, Tasmania Legal Aid online service taken down, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862"
    }
   ]
  }
