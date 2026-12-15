@@ -2301,5 +2301,46 @@
   "location_note": "The Courier-Mail coverage says Maytronics Australia is Brisbane-based.",
   "location_lat": -27.47,
   "location_lon": 153.03
+ },
+ {
+  "id": "2026-12-arnold-thomas-becker",
+  "org": "Arnold Thomas & Becker (injury lawyers)",
+  "sector": "Legal services",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "incident_date": null,
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-15",
+  "method": "Extortion group 2027 Dataleaks listed the firm on its leak site on 6 Dec and has since published what it says are the firm's internal records. No method is given, and the firm has not commented.",
+  "method_tier": "secondary",
+  "impact": "The group's leak post claims client enquiries about workplace injury, medical negligence and institutional abuse claims, medical reports, staff directories and shared account passwords; its largest spreadsheet has over 21,000 entries. Cyber Daily reports the leak site showed over 500 downloads.",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "Coverage read for this incident does not mention AI.",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Cyber Daily, Injury lawyers Arnold Thomas & Becker hit by alleged 2027 Dataleaks cyberattack, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.cyberdaily.au/security/14586-exclusive-injury-lawyers-arnold-thomas-becker-hit-by-alleged-2027-dataleaks-cyberattack"
+   }
+  ],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan. Listed by the group on 6 Dec; first media coverage 15 Dec.",
+   "Claim only: the firm did not respond to Cyber Daily and has not confirmed an incident. Single source so far.",
+   "Stolen shared passwords are part of the claimed data, not a stated way in, so this is not counted as HACS."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_place": "Arnold Thomas & Becker, Melbourne CBD",
+  "location_note": "Cyber Daily says the firm is based in Melbourne's CBD with offices around Australia.",
+  "location_lat": -37.81,
+  "location_lon": 144.96
  }
 ]
