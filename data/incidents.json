@@ -2241,5 +2241,65 @@
   "location_lat": -37.81,
   "location_lon": 144.96,
   "location_note": "ACNC head office is in Melbourne."
+ },
+ {
+  "id": "2026-12-maytronics",
+  "org": "Maytronics Australia (Dolphin pool cleaners)",
+  "sector": "Consumer products",
+  "country": "Australia",
+  "date_reported": "2026-12-04",
+  "incident_date": null,
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-15",
+  "method": "Unauthorised access by a third party to customer-facing systems, including those behind its mobile apps, online warranty registration and customer records, per Maytronics' own notice. It does not say how access was gained.",
+  "method_tier": "primary",
+  "impact": "Customer contact details, product and registration details, Wi-Fi network names, usernames with hashed passwords and order history may have been taken; the managing director told The Courier-Mail authorised dealer data was also stolen. No card or bank details. Core business systems and pool cleaners in use not affected.",
+  "ai": {
+   "mentioned": true,
+   "confirmed": false,
+   "note": "The SmartCompany live page that reports this incident also reports an OpenAI executive saying AI models developed in China are likely behind attacks on Australian businesses. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "SmartCompany live update on cybersecurity incidents and breaches, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    }
+   ]
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Company statement",
+    "label": "Maytronics Australia: Important update regarding a recent security incident (4 Dec 2026)",
+    "tier": "primary",
+    "url": "https://www.maytronics.com.au/public-notice-dec-2026/"
+   },
+   {
+    "kind": "Journalism (company comment, Courier-Mail syndicated)",
+    "label": "Yahoo News Australia: Aussie giant's $20m blow in Woolies chaos",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/aussie-giant-20m-blow-woolies-232401517.html"
+   },
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany live update on cybersecurity incidents and breaches, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+   }
+  ],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan. Maytronics posted its notice on 4 Dec, but media coverage came on 14 to 15 Dec, so it was missed earlier.",
+   "No intrusion date is given; the notice says only that the incident was recently identified. The number of people affected is not stated.",
+   "Its customer warning about scam emails and messages is about follow-on scams, not how this breach happened, so it is not counted as HACS."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_place": "Maytronics Australia, Brisbane",
+  "location_note": "The Courier-Mail coverage says Maytronics Australia is Brisbane-based.",
+  "location_lat": -27.47,
+  "location_lon": 153.03
  }
 ]
