@@ -1616,9 +1616,9 @@
   },
   "caveats": [
    "Added 13 Dec 2026 by the scan; reported earlier but missed.",
-   "Single source read (The Nightly's list); a Cyber Daily report of 11 Dec has the same headline but was not opened."
+   "15 Dec 2026: moved from claim to confirmed access. Mind Australia's 14 Dec update, as SmartCompany reports it, confirms unauthorised access to its system; Mind's own update was not read. It says the extent of the data taken is still unclear and the group's 120,000-record figure is unconfirmed."
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "country": "Australia",
   "date_reported": "2026-12-07",
   "demo": true,
@@ -1628,10 +1628,12 @@
   "incident_date": "2026-12-07",
   "location_basis": "HQ",
   "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
   "location_note": "Head office city from general knowledge; not checked against a source.",
   "location_place": "Mind Australia head office",
   "location_state": "VIC",
-  "method": "Mind Australia says it is investigating after 2027 Dataleaks claimed an attack; no method given.",
+  "method": "Mind Australia says there was unauthorised access to its system, after 2027 Dataleaks claimed an attack. It has not said how the attacker got in.",
   "method_tier": "secondary",
   "org": "Mind Australia",
   "sector": "Community mental health",
@@ -1641,11 +1643,21 @@
     "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
     "tier": "secondary",
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   },
+   {
+    "kind": "Company statement reported by journalism",
+    "label": "Cyber Daily, Mind Australia confirms cyber investigation, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"
+   },
+   {
+    "kind": "Company statement reported by journalism",
+    "label": "SmartCompany live update on cyber incidents, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
    }
   ],
-  "wave": "au-dec-2026",
-  "location_lat": -37.81,
-  "location_lon": 144.96
+  "wave": "au-dec-2026"
  },
  {
   "ai": {
@@ -2389,5 +2401,52 @@
   "location_lon": 151.21,
   "location_place": "TeamM8 head office",
   "location_note": "Mapped to Sydney as the brand's home city, not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Coverage read for this incident does not mention AI.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 15 Dec 2026 by the scan.",
+   "The NSW Government statement was read only as republished by The National Tribune.",
+   "No date given for when the access happened or was found."
+  ],
+  "checked": "2026-12-15",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-tafe-nsw",
+  "impact": "About 1,600 staff and students: email addresses and TAFE user IDs. The minister says the information was visible but there is no evidence it was taken.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney city centre as TAFE NSW's head office city, not checked against a source.",
+  "location_place": "TAFE NSW head office",
+  "location_state": "NSW",
+  "method": "Someone got unauthorised access to limited staff and student information. TAFE NSW says it contained the incident and is investigating with Cyber Security NSW. The source of the breach is unclear.",
+  "method_tier": "primary",
+  "org": "TAFE NSW",
+  "sector": "Education",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "ABC News, cyber security incident at TAFE NSW, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+   },
+   {
+    "kind": "Government statement (republished)",
+    "label": "NSW Government, TAFE NSW cyber security update, via The National Tribune, 15 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.nationaltribune.com.au/tafe-nsw-cyber-security-update"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
