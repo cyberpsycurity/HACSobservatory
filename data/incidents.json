@@ -2342,5 +2342,52 @@
   "location_note": "Cyber Daily says the firm is based in Melbourne's CBD with offices around Australia.",
   "location_lat": -37.81,
   "location_lon": 144.96
+ },
+ {
+  "id": "2026-12-teamm8",
+  "org": "TeamM8 (via supplier Yotpo)",
+  "sector": "Fashion retail",
+  "country": "Australia",
+  "date_reported": "2026-12-14",
+  "incident_date": null,
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-15",
+  "method": "Customer data held by Yotpo, the outside platform that ran TeamM8's Club Rewards program, was copied by an unauthorised third party. TeamM8 says its own database was not compromised and it has removed Yotpo's access to its stores. Yotpo has not said how the attacker got in.",
+  "method_tier": "primary",
+  "impact": "TeamM8 says about 15% of its customers were affected: names and email addresses, and in some cases phone numbers. It says passwords and payment card details were not taken.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Coverage read for this incident does not mention AI.",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan; reported 14 Dec, missed earlier.",
+   "TeamM8's customer email not read; its details come from Gay Sydney Daily. Yotpo's own notice does not name TeamM8.",
+   "Yotpo's warning about follow-on phishing to shoppers and merchants is advice about what came after, not how the attack happened, so it is not counted as HACS."
+  ],
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Gay Sydney Daily, TeamM8 customers hit in Yotpo hack, 14 Dec 2026",
+    "tier": "secondary",
+    "url": "https://gaysydneydaily.com.au/2026/12/14/teamm8-customers-yotpo-data-breach/"
+   },
+   {
+    "kind": "Company statement",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident.md"
+   }
+  ],
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_place": "TeamM8 head office",
+  "location_note": "Mapped to Sydney as the brand's home city, not checked against a source."
  }
 ]
