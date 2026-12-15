@@ -2405,14 +2405,28 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Coverage read for this incident does not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "ABC's article says it is unclear whether the hack was AI-assisted, and AAP's same-day report says experts point to AI's role in bolstering cybercriminals. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, cyber security incident at TAFE NSW, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+    },
+    {
+     "kind": "Journalism (AAP)",
+     "label": "AAP via Yahoo News Australia, State's justice system targeted in latest cyberattacks, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
+    }
+   ]
   },
   "caveats": [
    "Added 15 Dec 2026 by the scan.",
    "The NSW Government statement was read only as republished by The National Tribune.",
-   "No date given for when the access happened or was found."
+   "No date given for when the access happened or was found.",
+   "15 Dec 2026 (7:07 PM scan): AI moved from neither to mentioned; the ABC article raises whether the hack was AI-assisted without linking it."
   ],
   "checked": "2026-12-15",
   "country": "Australia",
@@ -2537,5 +2551,113 @@
     "url": "https://www.yourlifechoices.com.au/technology/melbourne-aquarium-pass-holders-warned-after-personal-data-breach/"
    }
   ]
+ },
+ {
+  "checked": "2026-12-15",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_state": "NSW",
+  "method_tier": "secondary",
+  "id": "2026-12-nsw-police-service-provider",
+  "org": "NSW Police Force (website-linked service provider)",
+  "sector": "Government",
+  "incident_date": null,
+  "impact": "Not stated. A police spokesman says initial investigations indicate the details accessed relate to insurance matters. No count of people affected given.",
+  "method": "Alleged breach of a service provider connected to NSW Police, reachable through the NSW Police Force website. Cyber detectives were alerted on Sunday 13 Dec. No one has said how access was gained.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "note": "The same AAP article says experts have pointed to artificial intelligence's role in bolstering cybercriminals' abilities. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, police spokesman)",
+     "label": "AAP via Yahoo News Australia, State's justice system targeted in latest cyberattacks, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "kind": "Journalism (AAP, police spokesman)",
+    "label": "AAP via Yahoo News Australia, State's justice system targeted in latest cyberattacks, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ABC News, cyber security incidents hit Legal Aid NSW, TAFE and a NSW Police website, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+   }
+  ],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan.",
+   "The service provider is not named. Details come from AAP's report of a police spokesman; the news.com.au story could not be opened from here.",
+   "incident_date left empty: only the date police were alerted (13 Dec) is given."
+  ],
+  "location_place": "NSW Police Force headquarters, Sydney",
+  "location_note": "Mapped to Sydney city centre as the NSW Police head office city, not checked against a source."
+ },
+ {
+  "checked": "2026-12-15",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_state": "NSW",
+  "method_tier": "secondary",
+  "id": "2026-12-legal-aid-nsw",
+  "org": "Legal Aid NSW",
+  "sector": "Legal services",
+  "incident_date": null,
+  "impact": "Not stated. No data types or numbers given.",
+  "method": "Separate breach at Legal Aid NSW, confirmed by the NSW cybercrime squad, which says detectives are investigating with Legal Aid NSW and Cyber Security NSW. No one has said how access was gained.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "note": "The same AAP article says experts have pointed to artificial intelligence's role in bolstering cybercriminals' abilities. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, police spokesman)",
+     "label": "AAP via Yahoo News Australia, State's justice system targeted in latest cyberattacks, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "kind": "Journalism (AAP, police spokesman)",
+    "label": "AAP via Yahoo News Australia, State's justice system targeted in latest cyberattacks, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ABC News, cyber security incidents hit Legal Aid NSW, TAFE and a NSW Police website, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+   }
+  ],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan.",
+   "A headline reports the breach was declared a 'major incident'; that story could not be opened from here, so this is unverified.",
+   "Legal Aid NSW's own website showed no notice when last read."
+  ],
+  "location_place": "Legal Aid NSW head office, Sydney",
+  "location_note": "Mapped to Sydney city centre as Legal Aid NSW's head office city, not checked against a source."
  }
 ]
