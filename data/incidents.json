@@ -2878,5 +2878,169 @@
   "location_lon": 115.835,
   "location_place": "Murdoch University, Perth campus",
   "location_note": "Mapped to the university's main campus in Murdoch, Perth."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": "2026-12-08",
+  "location_basis": "HQ",
+  "method_tier": "primary",
+  "wave": "au-dec-2026",
+  "sector": "Insurance",
+  "id": "2026-12-nib-world-nomads",
+  "org": "nib Travel (World Nomads insurance service)",
+  "date_reported": "2026-12-15",
+  "impact": "First and last names, dates of birth and email addresses where supplied. nib says no banking, card, medical, travel or claims information was involved.",
+  "method": "nib says someone got unauthorised access to a web service nib Travel runs for World Nomads travel insurance plans, found on 8 Dec. The service was taken offline and the incident is contained. nib has not said how access was gained.",
+  "sources": [
+   {
+    "kind": "Company statement",
+    "label": "Insurance Business, nib data breach hits travel business it sold in September (nib media statement), 16 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.insurancebusinessmag.com/au/news/travel/nib-data-breach-hits-travel-business-it-sold-in-september-601233.aspx"
+   }
+  ],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; first reported by the AFR on 15 Dec.",
+   "World Nomads was sold to IMG effective 30 Sep 2026; nib still services the plans under a post-sale arrangement.",
+   "nib's warning to watch for suspicious emails is advice to customers, not a stated cause, so HACS is not recorded."
+  ],
+  "location_city": "Newcastle",
+  "location_state": "NSW",
+  "location_lat": -32.93,
+  "location_lon": 151.78,
+  "location_place": "nib head office, Newcastle",
+  "location_note": "Mapped to nib's home city, Newcastle NSW. Not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "secondary",
+  "wave": "au-dec-2026",
+  "sector": "Retail",
+  "id": "2026-12-kmd-brands",
+  "org": "KMD Brands (Rip Curl, Kathmandu) via Yotpo",
+  "date_reported": "2026-12-16",
+  "impact": "Customer names, email addresses and postal addresses may have been exposed. KMD Brands says passwords and payment details were not affected.",
+  "method": "Yotpo, the outside company behind KMD Brands' reviews and loyalty tools, was hit by a cyber attack. Yotpo's CEO says the incident is contained and merchants have been given lists of affected shoppers. No method given.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler and more, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+   }
+  ],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 16 Dec.",
+   "Same Yotpo incident as TeamM8 and Mr Vitamins.",
+   "KMD Brands' customer email was seen only as quoted by SmartCompany (via Bay 93.9)."
+  ],
+  "location_city": "Torquay",
+  "location_state": "VIC",
+  "location_lat": -38.33,
+  "location_lon": 144.32,
+  "location_place": "Rip Curl, Torquay",
+  "location_note": "Mapped to Rip Curl's home town, Torquay VIC; KMD Brands itself is based in New Zealand. Not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "secondary",
+  "wave": "au-dec-2026",
+  "sector": "Retail",
+  "id": "2026-12-purebaby",
+  "org": "Purebaby (via Yotpo)",
+  "date_reported": "2026-12-15",
+  "impact": "Names, email addresses, phone numbers and order details may have been exposed. No sensitive financial information, Purebaby says.",
+  "method": "Yotpo, an outside company Purebaby uses, was hit by a cyber attack and data was copied from its systems. Yotpo reportedly told Purebaby on 14 Dec. No method given.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler and more, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+   }
+  ],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8 and Mr Vitamins.",
+   "Purebaby's notice to shoppers was seen only as quoted by SmartCompany (via Nine News)."
+  ],
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "Purebaby, Melbourne",
+  "location_note": "Mapped to Melbourne. Not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "secondary",
+  "wave": "au-dec-2026",
+  "sector": "Retail",
+  "id": "2026-12-antler-australia",
+  "org": "Antler Australia (via Yotpo)",
+  "date_reported": "2026-12-16",
+  "impact": "Some Australian customers were told their names, email addresses and phone numbers were exposed.",
+  "method": "Yotpo, an outside company Antler uses, was hit by a cyber attack. No method given.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler and more, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+   }
+  ],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 16 Dec.",
+   "Same Yotpo incident as TeamM8 and Mr Vitamins.",
+   "Antler's message to customers was seen only as reported by SmartCompany."
+  ],
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_place": "Antler Australia",
+  "location_note": "Mapped to Sydney; Antler Australia's office location not found. Not checked against a source."
  }
 ]
