@@ -2495,5 +2495,47 @@
   ],
   "demo": true,
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-sea-life-melbourne",
+  "org": "SEA LIFE Melbourne Aquarium (Merlin Entertainments)",
+  "sector": "Leisure",
+  "country": "Australia",
+  "incident_date": "",
+  "date_reported": "2026-12-04",
+  "method": "Unauthorised access to a third-party booking system used for annual passes, per a Merlin spokesperson; reportedly involved identifiers used to retrieve pass records. The supplier is not named.",
+  "method_tier": "secondary",
+  "impact": "Annual pass holders' names, dates of birth, home addresses, phone numbers, emails and pass barcodes may have been accessed, and linked family members' details. Payment details and passwords not believed affected. Number affected not disclosed.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "The coverage read does not mention AI in relation to this incident.",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan; reported 4 Dec, missed earlier.",
+   "Operator became aware on 14 Nov 2026; access date not given.",
+   "Not confirmed as the accesso breach that hit SEA LIFE Sydney in November; the supplier is not named.",
+   "Warnings that the data could be used in phishing are advice after the event, not counted as a HACS mention."
+  ],
+  "checked": "2026-12-15",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "Site",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.82,
+  "location_lon": 144.96,
+  "location_place": "SEA LIFE Melbourne Aquarium",
+  "location_note": "Mapped to Melbourne city centre, where the aquarium sits.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "YourLifeChoices, Melbourne aquarium pass holders warned after personal data breach, 4 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yourlifechoices.com.au/technology/melbourne-aquarium-pass-holders-warned-after-personal-data-breach/"
+   }
+  ]
  }
 ]
