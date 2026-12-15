@@ -2838,5 +2838,45 @@
   "location_lon": 153.03,
   "location_place": "BSR Australia head office",
   "location_note": "Mapped to Brisbane as BSR Australia's home city, not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 2 Dec (missed earlier).",
+   "Murdoch says it is still waiting on Turnitin for detail on what data was involved. Its phishing warning is advice to students and staff, not the attack method."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-02",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "primary",
+  "wave": "au-dec-2026",
+  "id": "2026-12-murdoch-university",
+  "org": "Murdoch University (via Turnitin)",
+  "sector": "Education",
+  "impact": "Murdoch says some university data held by Turnitin was compromised; the type is not yet stated. Passwords were not compromised and university networks show no sign of compromise.",
+  "method": "Turnitin, the university's plagiarism-checking provider, reported unauthorised access to parts of its systems. No method given.",
+  "sources": [
+   {
+    "kind": "Official notice",
+    "label": "Murdoch University, Cybersecurity incident: Turnitin, 2 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin"
+   }
+  ],
+  "location_city": "Murdoch",
+  "location_state": "WA",
+  "location_lat": -32.067,
+  "location_lon": 115.835,
+  "location_place": "Murdoch University, Perth campus",
+  "location_note": "Mapped to the university's main campus in Murdoch, Perth."
  }
 ]
