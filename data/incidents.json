@@ -2659,5 +2659,184 @@
   ],
   "location_place": "Legal Aid NSW head office, Sydney",
   "location_note": "Mapped to Sydney city centre as Legal Aid NSW's head office city, not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 15 Dec.",
+   "The Age story could not be opened from here; its IT-impersonation claim was seen only in the story's headline and standfirst. HACS stays at mentioned until a spokesperson or official statement is read.",
+   "The other five Victorian health services in The Age's report are not named in what could be read."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [
+   {
+    "type": "social_engineering",
+    "status": "mentioned",
+    "note": "The Age reports that hackers impersonating IT staff ('social engineering') breached six Victorian health services including Austin Health. The full story could not be opened from here, so who confirmed the method is not checked; Austin Health's own notice does not say how access happened.",
+    "source": {
+     "kind": "Journalism",
+     "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+    }
+   }
+  ],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "primary",
+  "wave": "au-dec-2026",
+  "id": "2026-12-austin-health",
+  "org": "Austin Health",
+  "sector": "Health",
+  "impact": "Not yet known. Austin Health is reviewing the affected files with outside specialists to work out who was affected and what was taken. Hospital services running as normal.",
+  "method": "Austin Health confirms unauthorised access to internal information and has not said how. The Age reports that people impersonating IT staff used social engineering to get into six Victorian health services in recent weeks, Austin Health among them.",
+  "sources": [
+   {
+    "kind": "Official notice",
+    "label": "Austin Health, Cyber security incident notice, Dec 2026",
+    "tier": "primary",
+    "url": "https://www.austin.org.au/cyber-security-incident/"
+   },
+   {
+    "kind": "Journalism",
+    "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+   }
+  ],
+  "location_city": "Heidelberg",
+  "location_state": "VIC",
+  "location_lat": -37.756,
+  "location_lon": 145.059,
+  "location_place": "Austin Hospital, Heidelberg",
+  "location_note": "Mapped to the Austin Hospital campus in Heidelberg, Melbourne."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 15 Dec.",
+   "Same Yotpo incident as TeamM8."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "primary",
+  "wave": "au-dec-2026",
+  "id": "2026-12-mr-vitamins",
+  "org": "Mr Vitamins (via Yotpo)",
+  "sector": "Retail",
+  "impact": "Names, emails and phone numbers; for some customers order numbers, products ordered and possibly postal addresses. No passwords or payment details.",
+  "method": "Yotpo, the outside company that runs Mr Vitamins' product reviews, told it on 13 Dec that an unauthorised third party had accessed one of Yotpo's systems and downloaded data. Mr Vitamins' own systems were not accessed. No method given.",
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Mr Vitamins, notice to customers, updated 15 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.mrvitamins.com.au/pages/notice"
+   }
+  ],
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_place": "Australian Pure Health (Mr Vitamins)",
+  "location_note": "Mapped to Sydney; the notice gives no head office address and lists stores in NSW and Queensland. Not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 15 Dec.",
+   "Bazaarvoice dates the access to 15 to 22 Oct 2026; the notice's phishing warning is advice to customers, not the attack method."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "method_tier": "primary",
+  "wave": "au-dec-2026",
+  "id": "2026-12-bondi-sands",
+  "org": "Bondi Sands (via Bazaarvoice)",
+  "sector": "Retail",
+  "impact": "Customer names, emails, order numbers, order values and a shortened IP address. No payment details, logins or postal addresses.",
+  "method": "An unauthorised party accessed and copied customer data held by Bazaarvoice, Bondi Sands' ratings and reviews provider. No method given.",
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Bondi Sands, Bazaarvoice data breach notice, 15 Dec 2026",
+    "tier": "primary",
+    "url": "https://bondisands.com.au/pages/bazaarvoice-data-breach"
+   }
+  ],
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "Bondi Sands head office",
+  "location_note": "Mapped to Melbourne as the company's home city, not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan; reported 15 Dec.",
+   "Notice issued by BSR Australia Limited for Designer Appliances. The phishing warning is advice to customers, not the attack method."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "incident_date": "2026-10-15",
+  "location_basis": "HQ",
+  "method_tier": "primary",
+  "wave": "au-dec-2026",
+  "id": "2026-12-designer-appliances",
+  "org": "Designer Appliances (via Bazaarvoice)",
+  "sector": "Retail",
+  "impact": "First names, emails, city and state, IP addresses and purchase details. No payment, banking, password or home address details.",
+  "method": "Unauthorised access to a single Bazaarvoice cloud environment hosted in Amazon Web Services between 15 and 22 Oct 2026; Bazaarvoice found it on 24 Nov. No method given.",
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Designer Appliances, data breach information, updated 15 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.designerappliances.com.au/pages/data-breach-information"
+   }
+  ],
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_lat": -27.47,
+  "location_lon": 153.03,
+  "location_place": "BSR Australia head office",
+  "location_note": "Mapped to Brisbane as BSR Australia's home city, not checked against a source."
  }
 ]
