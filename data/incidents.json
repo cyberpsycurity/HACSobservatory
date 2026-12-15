@@ -2448,5 +2448,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-albury-wodonga-health",
+  "org": "Albury Wodonga Health",
+  "sector": "Health",
+  "country": "Australia",
+  "incident_date": "2026-12-01",
+  "date_reported": "2026-12-03",
+  "method": "Unauthorised access to internal information, detected 1 Dec 2026, per AWH. It has not said how access occurred.",
+  "method_tier": "primary",
+  "impact": "Unauthorised access to internal information; a party claiming to hold AWH data has published data online, per AWH's 11 Dec update. Nature and extent still under investigation. No impact on patient care, per AWH.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Albury Wodonga Health's notices read for this incident do not mention AI.",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 15 Dec 2026 by the scan; first reported on 3 Dec, missed earlier.",
+   "The Border Mail reports AWH has confirmed staff data was involved, but that page could not be opened, so impact is recorded from AWH's own notices only.",
+   "AWH's advice to watch for unusual contact and suspicious links is advice after the event, not counted as a HACS mention."
+  ],
+  "checked": "2026-12-15",
+  "location_basis": "HQ",
+  "location_city": "Albury",
+  "location_lat": -36.08,
+  "location_lon": 146.92,
+  "location_note": "Mapped to Albury, the health service's main hospital city, from general knowledge.",
+  "location_place": "Albury Wodonga Health, Albury",
+  "location_state": "NSW",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Albury Wodonga Health, cyber security incident notice, 3 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/"
+   },
+   {
+    "kind": "Official statement",
+    "label": "Albury Wodonga Health, cyber security incident update, 11 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+   }
+  ],
+  "demo": true,
+  "wave": "au-dec-2026"
  }
 ]
