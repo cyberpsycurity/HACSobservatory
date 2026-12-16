@@ -341,9 +341,10 @@ const fmtDate=d=>{if(!d)return "";const p=String(d).split("-");const m=["Jan","F
 
 function chip(l,types){
  const t=types&&types.length?": "+types.map(x=>esc(HF[x]||x)).join(", "):"";
- return l==="confirmed"?`<span class="chip c">Called${t}</span>`:l==="mentioned"?`<span class="chip m">Leaning${t}</span>`:'<span class="chip n">None</span>';
+ return l==="confirmed"?`<span class="chip c">Called${t}</span>`:l==="mentioned"?`<span class="chip m">Leaning</span>`:'<span class="chip n">None</span>';
 }
-const hfTypes=i=>{const l=hfLevel(i);return [...new Set(hfOf(i).filter(x=>l!=="confirmed"||x.status==="confirmed").map(x=>x.type))]};
+const hfTypes=i=>{const l=hfLevel(i);return [...new Set(hfOf(i).filter(x=>l!=="confirmed"||x.status==="confirmed").map(x=>x.label||x.type))]};
+const aiTypes=i=>i.ai&&i.ai.label?[i.ai.label]:[];
 
 function summary(){
  const n=data.length,cnt=(f,l)=>data.filter(i=>f(i)===l).length;
@@ -383,7 +384,7 @@ function render(){
  const val=i=>sortK==="ai"?RANK[aiLevel(i)]:sortK==="hf"?RANK[hfLevel(i)]:String(i[sortK]??"").toLowerCase();
  list.sort((a,b)=>{const x=val(a),y=val(b);return (x<y?-1:x>y?1:0)*sortDir});
  $("count").textContent=`Showing ${list.length} of ${data.length} incidents. Select one for what happened and the sources.`;
- $("rows").innerHTML=list.map(i=>`<tr tabindex="0" data-id="${esc(i.id)}"><td>${esc(fmtDate(i.date_reported))}</td><td><span class="org">${esc(i.org)}</span><div class="sub">${esc(i.sector)}</div></td><td>${chip(hfLevel(i),hfTypes(i))}</td><td>${chip(aiLevel(i))}</td></tr>`).join("");
+ $("rows").innerHTML=list.map(i=>`<tr tabindex="0" data-id="${esc(i.id)}"><td>${esc(fmtDate(i.date_reported))}</td><td><span class="org">${esc(i.org)}</span><div class="sub">${esc(i.sector)}</div></td><td>${chip(hfLevel(i),hfTypes(i))}</td><td>${chip(aiLevel(i),aiTypes(i))}</td></tr>`).join("");
 }
 
 function srcLink(s){if(!s)return"";const u=safeUrl(s.url);const lab=esc(s.label||u);return `${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${lab}</a>`:lab} <span class="tier">(${esc(TIER[s.tier]||s.tier||"")})</span>`}
@@ -397,9 +398,9 @@ function openDetail(id){
   <h3>What happened</h3><p>${esc(i.method)}</p>
   ${i.impact?`<h3>Impact</h3><p>${esc(i.impact)}</p>`:""}
   <h3>Human factor</h3>
-  ${h.length?h.map(x=>`<div class="hf ${x.status==="confirmed"?"":"m"}"><p>${chip(x.status,[x.type])}</p><p>${esc(x.note)}</p><p class="sub">Source: ${srcLink(x.source)}</p></div>`).join(""):"<p class=\"sub\">None in the coverage checked.</p>"}
+  ${h.length?h.map(x=>`<div class="hf ${x.status==="confirmed"?"":"m"}"><p>${chip(x.status,[x.label||x.type])}</p><p>${esc(x.note)}</p><p class="sub">Source: ${srcLink(x.source)}</p></div>`).join(""):"<p class=\"sub\">None in the coverage checked.</p>"}
   <h3>AI</h3>
-  ${aiLevel(i)==="none"?"<p class=\"sub\">None in the coverage checked.</p>":`<div class="hf ${ai.confirmed?"":"m"}"><p>${chip(aiLevel(i))}</p><p>${esc(ai.note)}</p>${(ai.sources||[]).map(s=>`<p class="sub">Source: ${srcLink(s)}</p>`).join("")}</div>`}
+  ${aiLevel(i)==="none"?"<p class=\"sub\">None in the coverage checked.</p>":`<div class="hf ${ai.confirmed?"":"m"}"><p>${chip(aiLevel(i),aiTypes(i))}</p><p>${esc(ai.note)}</p>${(ai.sources||[]).map(s=>`<p class="sub">Source: ${srcLink(s)}</p>`).join("")}</div>`}
   ${locLine(i)}
   <h3>Sources</h3><ul class="src">${(i.sources||[]).map(s=>`<li>${srcLink(s)}</li>`).join("")}</ul>
   ${(i.caveats||[]).length?`<h3>Notes</h3><ul class="cav">${i.caveats.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}

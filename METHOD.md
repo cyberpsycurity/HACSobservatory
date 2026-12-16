@@ -12,6 +12,8 @@ then dropped when the project narrowed to Australia (see `build/seed.py` and the
 
 ## The four figures
 
+In the incidents list a called entry shows its `label`, a 2 to 4 word description of the method
+(for example "Called: IT staff impersonation"); leaning entries show just "Leaning".
 On the page, confirmed is shown as **called**, and **leaning** is mentioned but not yet called
 (mentioned minus confirmed). The data and this document keep the terms confirmed and mentioned.
 

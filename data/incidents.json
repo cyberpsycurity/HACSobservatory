@@ -26,7 +26,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "described as AI-led"
   },
   "sources": [
    {
@@ -82,7 +83,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-14",
@@ -120,7 +122,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -164,7 +167,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-14",
@@ -201,7 +205,8 @@
      "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077m4zj195vw8f.pdf",
      "tier": "primary",
      "kind": "Company statement"
-    }
+    },
+    "label": "social engineering"
    }
   ],
   "sources": [
@@ -276,7 +281,8 @@
      "tier": "secondary",
      "kind": "Company statement reported by journalism"
     }
-   ]
+   ],
+   "label": "automated AI tools"
   },
   "sources": [
    {
@@ -340,7 +346,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -376,7 +383,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-14",
@@ -414,7 +422,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -444,7 +453,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -566,7 +576,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -595,7 +606,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -682,7 +694,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -711,7 +724,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -749,7 +763,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -772,7 +787,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -811,7 +827,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -854,7 +871,8 @@
      "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
      "tier": "secondary",
      "kind": "Official statement reported by journalism"
-    }
+    },
+    "label": "Teams IT impersonation"
    }
   ],
   "checked": "2026-12-13",
@@ -1056,7 +1074,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -1079,7 +1098,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -1118,7 +1138,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -1141,7 +1162,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -1179,7 +1201,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -1202,7 +1225,8 @@
      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
      "kind": "Journalism"
-    }
+    },
+    "label": "Teams IT support scam"
    }
   ],
   "checked": "2026-12-12",
@@ -1580,7 +1604,8 @@
      "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
     },
     "status": "mentioned",
-    "type": "social_engineering"
+    "type": "social_engineering",
+    "label": "claimed social engineering"
    }
   ],
   "id": "2026-12-forhealth",
@@ -1685,7 +1710,8 @@
      "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
      "tier": "secondary",
      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
-    }
+    },
+    "label": "IT staff impersonation"
    }
   ],
   "id": "2026-12-latrobe-community-health",
@@ -1779,7 +1805,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "possible AI agent"
   },
   "human": [],
   "sources": [
@@ -1834,7 +1861,8 @@
      "tier": "secondary",
      "kind": "Journalism"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "human": [],
   "sources": [
@@ -1886,7 +1914,8 @@
      "tier": "secondary",
      "url": "https://www.yourlifechoices.com.au/technology/fashion-retailer-warns-customer-data-may-have-been-exposed-in-cyber-attack/"
     }
-   ]
+   ],
+   "label": "ARTEX AI agents"
   },
   "human": [],
   "caveats": [
@@ -2036,7 +2065,8 @@
      "tier": "secondary",
      "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "human": [],
   "caveats": [
@@ -2097,7 +2127,8 @@
      "tier": "secondary",
      "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "human": [],
   "caveats": [
@@ -2250,7 +2281,8 @@
      "tier": "secondary",
      "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "human": [],
   "caveats": [
@@ -2297,7 +2329,8 @@
      "tier": "secondary",
      "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "human": [],
   "sources": [
@@ -2439,7 +2472,8 @@
      "tier": "secondary",
      "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
     }
-   ]
+   ],
+   "label": "AI assistance unclear"
   },
   "caveats": [
    "Added 15 Dec 2026 by the scan.",
@@ -2508,7 +2542,8 @@
      "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
      "tier": "secondary",
      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
-    }
+    },
+    "label": "IT staff impersonation"
    }
   ],
   "caveats": [
@@ -2620,7 +2655,8 @@
      "tier": "secondary",
      "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -2659,7 +2695,8 @@
      "label": "ABC News TV, on-screen headline 'Legal Aid NSW breach occurred after voice phishing call', 16 Dec 2026",
      "tier": "secondary",
      "url": null
-    }
+    },
+    "label": "voice phishing call"
    }
   ],
   "wave": "au-dec-2026",
@@ -2686,7 +2723,8 @@
      "tier": "secondary",
      "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
     }
-   ]
+   ],
+   "label": "general AI commentary"
   },
   "sources": [
    {
@@ -2742,7 +2780,8 @@
      "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
      "tier": "secondary",
      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
-    }
+    },
+    "label": "IT staff impersonation"
    }
   ],
   "incident_date": null,
@@ -3124,7 +3163,8 @@
      "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
      "tier": "secondary",
      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
-    }
+    },
+    "label": "IT staff impersonation"
    }
   ],
   "ai": {
@@ -3177,7 +3217,8 @@
      "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
      "tier": "secondary",
      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
-    }
+    },
+    "label": "IT staff impersonation"
    }
   ],
   "ai": {
