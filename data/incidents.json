@@ -2681,39 +2681,9 @@
   "location_note": "Mapped to Sydney city centre as the NSW Police head office city, not checked against a source."
  },
  {
-  "checked": "2026-12-16",
-  "country": "Australia",
-  "date_reported": "2026-12-15",
-  "demo": true,
-  "human": [
-   {
-    "type": "social_engineering",
-    "status": "confirmed",
-    "note": "ABC News TV's on-screen headline on 16 Dec 2026 states 'Legal Aid NSW breach occurred after voice phishing call'. A news headline ('Hackers target NSW legal aid in dupe phone call') says the same. Marked confirmed by the tracker's editor on the ABC's direct statement.",
-    "source": {
-     "kind": "Journalism (TV headline)",
-     "label": "ABC News TV, on-screen headline 'Legal Aid NSW breach occurred after voice phishing call', 16 Dec 2026",
-     "tier": "secondary",
-     "url": null
-    },
-    "label": "voice phishing call"
-   }
-  ],
-  "wave": "au-dec-2026",
-  "location_basis": "HQ",
-  "location_city": "Sydney",
-  "location_lat": -33.87,
-  "location_lon": 151.21,
-  "location_state": "NSW",
-  "method_tier": "secondary",
-  "id": "2026-12-legal-aid-nsw",
-  "org": "Legal Aid NSW",
-  "sector": "Legal services",
-  "incident_date": null,
-  "impact": "Not stated. No data types or numbers given.",
-  "method": "Separate breach at Legal Aid NSW, confirmed by the NSW cybercrime squad, which says detectives are investigating with Legal Aid NSW and Cyber Security NSW. No one has said how access was gained.",
   "ai": {
    "confirmed": false,
+   "label": "general AI commentary",
    "mentioned": true,
    "note": "The same AAP article says experts have pointed to artificial intelligence's role in bolstering cybercriminals' abilities. Nobody links AI to this incident.",
    "sources": [
@@ -2723,10 +2693,53 @@
      "tier": "secondary",
      "url": "https://au.news.yahoo.com/states-justice-system-targeted-latest-075915414.html"
     }
-   ],
-   "label": "general AI commentary"
+   ]
   },
+  "caveats": [
+   "Added 15 Dec 2026 by the scan.",
+   "Legal Aid NSW's own website showed no notice when last read.",
+   "Marked confirmed by the tracker's editor on the ABC's direct statement; on 16 Dec 2026 the ABC quoted CEO Monique Hitter describing the help desk impersonation call.",
+   "16 Dec 2026: the same ABC article quotes the NSW cybercrime squad commander saying AI is enabling attacks generally; he does not link AI to this breach, so AI stays mentioned."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [
+   {
+    "label": "impersonated IT help desk",
+    "note": "Legal Aid NSW CEO Monique Hitter told the ABC a staff member got a phishing voice call from someone posing as an ICT help desk worker and the attacker was then given remote access; she called it 'human error'. Earlier, ABC News TV's on-screen headline on 16 Dec said the breach followed a voice phishing call. Marked confirmed by the tracker's editor; now backed by the CEO's own words.",
+    "source": {
+     "kind": "Official statement reported by journalism (CEO)",
+     "label": "ABC News, AI being 'weaponised' by hackers amid spate of cyber attacks in NSW, 16 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+    },
+    "status": "confirmed",
+    "type": "social_engineering"
+   }
+  ],
+  "id": "2026-12-legal-aid-nsw",
+  "impact": "Unauthorised access to documents on Legal Aid NSW computers; the CEO could not yet say which documents. No system outages. Affected people will be contacted.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney city centre as Legal Aid NSW's head office city, not checked against a source.",
+  "location_place": "Legal Aid NSW head office, Sydney",
+  "location_state": "NSW",
+  "method": "A staff member took a voice phishing call from someone posing as an ICT help desk worker and gave the caller remote access to the system. CEO Monique Hitter confirmed unauthorised access to documents on its computers, called it 'human error', and said the access has been shut down. The NSW cybercrime squad is investigating.",
+  "method_tier": "secondary",
+  "org": "Legal Aid NSW",
+  "sector": "Legal services",
   "sources": [
+   {
+    "kind": "Official statement reported by journalism (CEO)",
+    "label": "ABC News, AI being 'weaponised' by hackers amid spate of cyber attacks in NSW, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+   },
    {
     "kind": "Journalism (AAP, police spokesman)",
     "label": "AAP via Yahoo News Australia, State's justice system targeted in latest cyberattacks, 15 Dec 2026",
@@ -2746,14 +2759,7 @@
     "url": "https://www.news24.com.au/latest/hackers-target-nsw-legal-aid-in-dupe-phone-call-as-cyber-breaches-hit-aussie-organisations/news-story/4993fcb5f6e76c938ec6667b49f5a82b"
    }
   ],
-  "caveats": [
-   "Added 15 Dec 2026 by the scan.",
-   "A headline reports the breach was declared a 'major incident'; that story could not be opened from here, so this is unverified.",
-   "Legal Aid NSW's own website showed no notice when last read.",
-   "Marked confirmed by the tracker's editor on the ABC's direct statement; the person who gave the ABC the detail is not yet identified."
-  ],
-  "location_place": "Legal Aid NSW head office, Sydney",
-  "location_note": "Mapped to Sydney city centre as Legal Aid NSW's head office city, not checked against a source."
+  "wave": "au-dec-2026"
  },
  {
   "ai": {
@@ -3252,5 +3258,75 @@
   "location_lat": -37.807,
   "location_lon": 144.975,
   "location_note": "Mapped to the hospital's Fitzroy campus."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "label": "general AI commentary",
+   "mentioned": true,
+   "note": "The same ABC article quotes the NSW cybercrime squad commander saying AI is enabling attacks generally. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, AI being 'weaponised' by hackers amid spate of cyber attacks in NSW, 16 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan.",
+   "Legal Aid Queensland's own notice (updated 15 Dec 2026) confirms only that it is investigating a cybersecurity incident.",
+   "Its site also carries a general Queensland Government warning about QR code phishing emails; it does not say that was used here.",
+   "Legal Aid NSW's CEO said it is not yet known whether the same attackers were behind both breaches.",
+   "Separate from the Queensland Department of Justice incident."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [
+   {
+    "label": "phishing call",
+    "note": "The ABC states that about 800 Legal Aid Queensland documents were accessed in 'a similar phishing call' to Legal Aid NSW's. The sentence is the journalist's own and names no spokesperson or official, so it is recorded as mentioned.",
+    "source": {
+     "kind": "Journalism",
+     "label": "ABC News, AI being 'weaponised' by hackers amid spate of cyber attacks in NSW, 16 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+    },
+    "status": "mentioned",
+    "type": "social_engineering"
+   }
+  ],
+  "id": "2026-12-legal-aid-queensland",
+  "impact": "About 800 documents accessed, per the ABC. Legal Aid Queensland's notice gives no numbers.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_lat": -27.47,
+  "location_lon": 153.03,
+  "location_note": "Mapped to Brisbane city centre as its head office city, not checked against a source.",
+  "location_place": "Legal Aid Queensland head office, Brisbane",
+  "location_state": "QLD",
+  "method": "Legal Aid Queensland says it is investigating a cybersecurity incident and gives no method. The ABC reports that about 800 documents related to Legal Aid Queensland were accessed in a phishing call similar to the one at Legal Aid NSW (where a caller posed as IT help desk staff), without naming who said so.",
+  "method_tier": "secondary",
+  "org": "Legal Aid Queensland",
+  "sector": "Legal services",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Legal Aid Queensland, Cybersecurity update, updated 15 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.legalaid.qld.gov.au/For-lawyers/Announcements/Cybersecurity-update"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ABC News, AI being 'weaponised' by hackers amid spate of cyber attacks in NSW, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
