@@ -3378,14 +3378,14 @@
   "country": "Australia",
   "incident_date": null,
   "date_reported": "2026-12-16",
-  "method": "Corrective Services NSW has reported a cyber attack. Officials at its press conference on 16 Dec 2026 said the attack was AI driven. How the attack worked has not yet been published in writing.",
-  "impact": null,
+  "method": "The attack went through JustConnect, Corrective Services NSW's system that includes public-facing visitor bookings for prison visits. At its 16 Dec 2026 press conference, a speaker described the attacker as an \"AI hacker\" who got in through the visitor booking side, which the speaker called \"sort of unsecured\", then reached the linked database.",
+  "impact": "The speaker said the data relates to offenders, including some who may no longer be alive, and may include names, locations and possibly dates of birth.",
   "method_tier": "primary",
   "ai": {
    "mentioned": true,
    "confirmed": true,
    "label": "AI-driven attack",
-   "note": "Officials at the Corrective Services NSW press conference on 16 Dec 2026 said the attack was AI driven.",
+   "note": "Officials at the Corrective Services NSW press conference on 16 Dec 2026 said the attack was AI driven. Asked about the method, the speaker described the attacker as an \"AI hacker\" who got in through JustConnect's visitor booking side.",
    "sources": [
     {
      "label": "Corrective Services NSW press conference, 16 Dec 2026 (watched live; no written source yet)",
@@ -3413,6 +3413,7 @@
     "tier": "primary",
     "kind": "Official statement (press conference)"
    }
-  ]
+  ],
+  "system": "JustConnect"
  }
 ]
