@@ -12,10 +12,10 @@ then dropped when the project narrowed to Australia (see `build/seed.py` and the
 
 ## The four figures
 
-In the incidents list a called entry shows its `label`, a 2 to 4 word description of the method
-(for example "Called: IT staff impersonation"); leaning entries show just "Leaning".
-On the page, confirmed is shown as **called**, and **leaning** is mentioned but not yet called
-(mentioned minus confirmed). The data and this document keep the terms confirmed and mentioned.
+In the incidents list a confirmed entry shows its `label`, a 2 to 4 word description of the method
+(for example "Confirmed: IT staff impersonation"); leaning entries show just "Leaning".
+On the page, **leaning** means mentioned but not yet confirmed (mentioned minus confirmed).
+The data and this document keep the terms confirmed and mentioned.
 
 The page leads with four counts: **AI mentioned**, **AI confirmed**, **human factor (HACS)
 mentioned** and **HACS confirmed**. For each incident, AI is confirmed, mentioned or none,
