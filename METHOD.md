@@ -53,6 +53,10 @@ treated as confirmation.
 
 AI being tricked by attackers counts as AI involvement, not as a human-factor risk.
 
+AI in impersonation attacks: impersonation attacks such as fake IT staff calls may use AI, for example
+synthetic voices. We only count AI for an attack when reporting raises it, so these can be undercounted on
+the AI side. The AI status of these rows is not changed on that possibility alone.
+
 ## Sources
 
 - The best source for the method sets `method_tier`: `primary` when the organisation or an
