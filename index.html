@@ -94,6 +94,8 @@ footer p{max-width:80ch}
 .vs .big{font-size:clamp(56px,11vw,104px);font-weight:700;line-height:.95}
 .vs .sm{font-size:clamp(15px,2vw,19px);color:#3a4a5e}
 .vs .sm b{color:#0b1b2e}
+.vs .big .of{font-size:.36em;font-weight:600;color:#3a4a5e;margin-left:.15em}
+.def{font-size:15px;color:#3a4a5e;margin:0 0 10px}.def b{color:#0b1b2e}
 .ai .lab,.ai .big{color:#b3122e}.hacs .lab,.hacs .big{color:#1d47c8}
 .ebar{position:relative;display:flex;height:clamp(40px,7vw,60px);background:#e3e8ef;border-radius:6px;overflow:hidden}
 .ebar .grp{display:flex}.ebar .grp.r{margin-left:auto;flex-direction:row-reverse}
@@ -348,7 +350,8 @@ function summary(){
  const ac=cnt(aiLevel,"confirmed"),am=n-cnt(aiLevel,"none"),hc=cnt(hfLevel,"confirmed"),hm=n-cnt(hfLevel,"none");
  $("headline").textContent=n?`${n} Australian cyber attacks since 4 December`:"Australia's cyber attacks since 4 December 2026";
  const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%";
- const std=`<div class="vs"><div class="side hacs"><span class="lab">Human factor</span><span class="big">${hm}</span><span class="sm">mentioned, <b>${hc}</b> confirmed</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${am}</span><span class="sm">mentioned, <b>${ac}</b> confirmed</span></div></div>
+ const std=`<div class="vs"><div class="side hacs"><span class="lab">Human factor</span><span class="big">${hc}<span class="of"> of ${n}</span></span><span class="sm">confirmed, <b>${hm}</b> mentioned</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${ac}<span class="of"> of ${n}</span></span><span class="sm">confirmed, <b>${am}</b> mentioned</span></div></div>
+  <p class="def"><b>Confirmed:</b> a company, official or spokesperson linked it to this attack. <b>Mentioned:</b> raised in coverage. Apart from the confirmed ones, not linked to this attack.</p>
   <div class="ebar" role="img" aria-label="Out of ${n} attacks: human factor mentioned in ${hm}, confirmed in ${hc}. AI mentioned in ${am}, confirmed in ${ac}."><div class="grp" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div><div class="grp r" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div></div>
   <div class="ekey"><span><i style="background:#1d47c8"></i>Human factor confirmed</span><span><i style="background:#a9c0ff"></i>Human factor mentioned</span><span><i style="background:#f2a3b1"></i>AI mentioned</span><span><i class="aic" style="background:#b3122e"></i>AI confirmed</span><span class="note">The bar spans ${2*n}: each side reaches the middle line at ${n}, the number of attacks, and the bar grows as attacks are added. Dark = confirmed by the organisation or an official. Light = mentioned in coverage only.</span></div>`;
  $("figs").innerHTML=std;
@@ -363,10 +366,10 @@ function drawBaseline(){
  const rows=base,n=rows.length,cnt=(f,l)=>rows.filter(i=>f(i)===l).length;
  const ac=cnt(aiLevel,"confirmed"),am=n-cnt(aiLevel,"none"),hc=cnt(hfLevel,"confirmed"),hm=n-cnt(hfLevel,"none");
  const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%",pc=(x,t)=>t?Math.round(x/t*100)+"%":"0%";
- const L=data.length,lam=L-data.filter(i=>aiLevel(i)==="none").length,lhm=L-data.filter(i=>hfLevel(i)==="none").length;
- el.innerHTML=`<div class="vs"><div class="side hacs"><span class="lab">Human factor</span><span class="big">${hm}</span><span class="sm">mentioned, <b>${hc}</b> confirmed</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${am}</span><span class="sm">mentioned, <b>${ac}</b> confirmed</span></div></div>
+ const L=data.length,lam=L-data.filter(i=>aiLevel(i)==="none").length,lhm=L-data.filter(i=>hfLevel(i)==="none").length,lac=data.filter(i=>aiLevel(i)==="confirmed").length,lhc=data.filter(i=>hfLevel(i)==="confirmed").length;
+ el.innerHTML=`<div class="vs"><div class="side hacs"><span class="lab">Human factor</span><span class="big">${hc}<span class="of"> of ${n}</span></span><span class="sm">confirmed, <b>${hm}</b> mentioned</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${ac}<span class="of"> of ${n}</span></span><span class="sm">confirmed, <b>${am}</b> mentioned</span></div></div>
   <div class="ebar" role="img" aria-label="Out of ${n} attacks reported 4 June to 3 December 2026: human factor mentioned in ${hm}, confirmed in ${hc}. AI mentioned in ${am}, confirmed in ${ac}."><div class="grp" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div><div class="grp r" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div></div>
-  <p class="cmp">Out of ${n} attacks in these six months, the human factor came up in ${pc(hm,n)} and AI in ${pc(am,n)}.${L?` Since 4 December: human factor ${pc(lhm,L)}, AI ${pc(lam,L)}.`:""}</p>
+  <p class="cmp">Out of ${n} attacks in these six months, the human factor was confirmed in ${pc(hc,n)} and AI in ${pc(ac,n)}.${L?` Since 4 December: human factor ${pc(lhc,L)}, AI ${pc(lac,L)}.`:""} Mentioned in coverage: human factor ${pc(hm,n)} and AI ${pc(am,n)} before${L?`, ${pc(lhm,L)} and ${pc(lam,L)} since`:""}.</p>
   <p class="sub">A fixed snapshot of Australian attacks first reported in the six months before the wave, coded on 14 December 2026 with the same rules and colours as the bar above. It spans ${2*n}, twice the number of attacks. It includes only attacks that the organisation or an official confirmed had happened. Coverage was thinner before the wave, so the confirmed figures are the fairer comparison.</p>`;
 }
 fetch("data/baseline-6mo.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(Array.isArray(j)){base=j.filter(i=>i&&i.id&&i.org&&i.status!=="withdrawn");drawBaseline()}}).catch(()=>{const el=$("baselineFigs");if(el)el.innerHTML='<p class="sub">The six months before the wave could not be loaded.</p>'});
