@@ -3503,5 +3503,43 @@
   "location_lat": -33.87,
   "location_lon": 151.21,
   "location_note": "Mapped to Sydney as the union's national office city."
+ },
+ {
+  "id": "2026-12-moorup",
+  "org": "Moorup Technology",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-16",
+  "method": "Moorup, which runs device trade-ins, told customers someone gained unauthorised access to its IT environment. It has not said how.",
+  "impact": "Moorup says data possibly involved includes full names, contact details (phone number, residential address or email address) and driver licence numbers. It says it has reported the incident to the OAIC, the Australian Cyber Security Centre and Victoria Police.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 16 Dec 2026 from a customer notification email Moorup sent that day. No news coverage or public notice was found when it was added; a public source will be added when one appears."
+  ],
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_place": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne because Moorup reported the incident to Victoria Police; its head office address was not checked.",
+  "sources": [
+   {
+    "label": "Moorup customer notification email, 16 Dec 2026 (received by a reader; no public copy found)",
+    "tier": "primary",
+    "kind": "Company notice"
+   }
+  ]
  }
 ]
