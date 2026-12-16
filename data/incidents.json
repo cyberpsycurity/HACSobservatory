@@ -3541,5 +3541,51 @@
     "kind": "Company notice"
    }
   ]
+ },
+ {
+  "id": "2026-12-alliance-aviation",
+  "org": "Alliance Aviation Services",
+  "sector": "Aviation",
+  "country": "Australia",
+  "incident_date": "2026-12-14",
+  "date_reported": "2026-12-16",
+  "method": "Alliance told the ASX it is investigating a cyber security incident it became aware of on 14 Dec 2026, and has brought in cyber security and forensic specialists. It has not said how the intruder got in or which systems were involved.",
+  "impact": "Early findings point to a small amount of personal information about current and former employees and contractors, plus some commercial data. No passenger or client data has been identified as accessed. Aircraft operations and flight safety systems are unaffected, the ACSC has been notified, and the company expects no effect on earnings.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan (ASX announcement made about 12:30 PM Adelaide time, missed by earlier runs).",
+   "The original ASX announcement was not read directly; details come from financial news summaries of it (StockWire X, Grafa)."
+  ],
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_place": "Alliance Aviation head office",
+  "location_lat": -27.47,
+  "location_lon": 153.03,
+  "location_note": "Mapped to Brisbane as the company's home city; exact head office address not checked.",
+  "sources": [
+   {
+    "label": "Alliance Aviation Services ASX announcement, Alliance investigating cyber security incident, 16 Dec 2026 (via StockWire X summary)",
+    "tier": "primary",
+    "kind": "Company notice",
+    "url": "https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/"
+   },
+   {
+    "label": "Grafa, Alliance Aviation Services probes cyber incident, 16 Dec 2026",
+    "tier": "secondary",
+    "kind": "Journalism",
+    "url": "https://grafa.com/en/news/australia/alliance-aviation-services-probes-cyber-incident"
+   }
+  ]
  }
 ]
