@@ -1668,13 +1668,26 @@
   },
   "caveats": [
    "Added 13 Dec 2026 by the scan; reported earlier but missed.",
-   "Single source so far (The Nightly's list)."
+   "Single source so far (The Nightly's list).",
+   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording."
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-16",
   "country": "Australia",
   "date_reported": "2026-12-07",
   "demo": true,
-  "human": [],
+  "human": [
+   {
+    "type": "social_engineering",
+    "status": "confirmed",
+    "note": "The Age reports that a Department of Health source, not authorised to speak publicly, confirmed 'social engineering' by people impersonating IT staff in the hacks of six Victorian public health services, Latrobe Community Health Service among them. Counted as confirmed under the rule that an unnamed official counts.",
+    "source": {
+     "kind": "Journalism",
+     "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+    }
+   }
+  ],
   "id": "2026-12-latrobe-community-health",
   "impact": "The group claims health records, staff pay, birth dates and testing and vaccination bookings.",
   "incident_date": "2026-12-07",
@@ -1683,7 +1696,7 @@
   "location_note": "Head office city from general knowledge; not checked against a source.",
   "location_place": "Latrobe Community Health Service head office",
   "location_state": "VIC",
-  "method": "Latrobe Community Health has confirmed an incident after 2027 Dataleaks claimed it; no method given.",
+  "method": "Latrobe Community Health has confirmed an incident after 2027 Dataleaks claimed it. The Age reports a Department of Health source confirmed social engineering by people impersonating IT staff at six Victorian public health services, Latrobe Community Health among them.",
   "method_tier": "secondary",
   "org": "Latrobe Community Health Service",
   "sector": "Health care",
@@ -1693,6 +1706,12 @@
     "label": "The Nightly, every Australian company targeted by hacks, Dec 2026",
     "tier": "secondary",
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   },
+   {
+    "kind": "Journalism",
+    "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
    }
   ],
   "wave": "au-dec-2026",
@@ -2470,7 +2489,7 @@
   "country": "Australia",
   "incident_date": "2026-12-01",
   "date_reported": "2026-12-03",
-  "method": "Unauthorised access to internal information, detected 1 Dec 2026, per AWH. It has not said how access occurred.",
+  "method": "Unauthorised access to internal information, detected 1 Dec 2026, per AWH. The Age reports a Department of Health source confirmed social engineering by people impersonating IT staff at six Victorian public health services, Albury Wodonga Health among them.",
   "method_tier": "primary",
   "impact": "Unauthorised access to internal information; a party claiming to hold AWH data has published data online, per AWH's 11 Dec update. Nature and extent still under investigation. No impact on patient care, per AWH.",
   "ai": {
@@ -2479,13 +2498,26 @@
    "note": "Albury Wodonga Health's notices read for this incident do not mention AI.",
    "sources": []
   },
-  "human": [],
+  "human": [
+   {
+    "type": "social_engineering",
+    "status": "confirmed",
+    "note": "The Age reports that a Department of Health source, not authorised to speak publicly, confirmed 'social engineering' by people impersonating IT staff in the hacks of six Victorian public health services, Albury Wodonga Health among them. Counted as confirmed under the rule that an unnamed official counts.",
+    "source": {
+     "kind": "Journalism",
+     "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+    }
+   }
+  ],
   "caveats": [
    "Added 15 Dec 2026 by the scan; first reported on 3 Dec, missed earlier.",
    "The Border Mail reports AWH has confirmed staff data was involved, but that page could not be opened, so impact is recorded from AWH's own notices only.",
-   "AWH's advice to watch for unusual contact and suspicious links is advice after the event, not counted as a HACS mention."
+   "AWH's advice to watch for unusual contact and suspicious links is advice after the event, not counted as a HACS mention.",
+   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording."
   ],
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "location_basis": "HQ",
   "location_city": "Albury",
   "location_lat": -36.08,
@@ -2505,6 +2537,12 @@
     "label": "Albury Wodonga Health, cyber security incident update, 11 Dec 2026",
     "tier": "primary",
     "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+   },
+   {
+    "kind": "Journalism",
+    "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
    }
   ],
   "demo": true,
@@ -2669,8 +2707,7 @@
   },
   "caveats": [
    "Added 16 Dec 2026 by the scan; reported 15 Dec.",
-   "The Age story could not be opened from here; its IT-impersonation claim was seen only in the story's headline and standfirst. HACS stays at mentioned until a spokesperson or official statement is read.",
-   "The other five Victorian health services in The Age's report are not named in what could be read."
+   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording."
   ],
   "checked": "2026-12-16",
   "country": "Australia",
@@ -2679,8 +2716,8 @@
   "human": [
    {
     "type": "social_engineering",
-    "status": "mentioned",
-    "note": "The Age reports that hackers impersonating IT staff ('social engineering') breached six Victorian health services including Austin Health. The full story could not be opened from here, so who confirmed the method is not checked; Austin Health's own notice does not say how access happened.",
+    "status": "confirmed",
+    "note": "The Age reports that a Department of Health source, not authorised to speak publicly, confirmed 'social engineering' by people impersonating IT staff in the hacks of six Victorian public health services, Austin Health among them. Counted as confirmed under the rule that an unnamed official counts.",
     "source": {
      "kind": "Journalism",
      "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
@@ -2697,7 +2734,7 @@
   "org": "Austin Health",
   "sector": "Health",
   "impact": "Not yet known. Austin Health is reviewing the affected files with outside specialists to work out who was affected and what was taken. Hospital services running as normal.",
-  "method": "Austin Health confirms unauthorised access to internal information and has not said how. The Age reports that people impersonating IT staff used social engineering to get into six Victorian health services in recent weeks, Austin Health among them.",
+  "method": "Austin Health confirms unauthorised access to internal information. The Age reports a Department of Health source confirmed that people impersonating IT staff used social engineering to get into six Victorian public health services, Austin Health among them.",
   "sources": [
    {
     "kind": "Official notice",
