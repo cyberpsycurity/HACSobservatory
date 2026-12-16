@@ -3736,5 +3736,86 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-berri-barmera-council",
+  "org": "Berri Barmera Council",
+  "sector": "Government",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "incident_date": "",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-17",
+  "method": "Ransomware attack flagged and contained by the council's IT provider; an investigation found some files were accessed. No method of entry given.",
+  "method_tier": "secondary",
+  "impact": "Some council files accessed; the council says its assessment found no risk to individuals.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Organisation statement reported by journalism",
+    "label": "ABC News, Riverland local news briefing, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-16/riverland-local-news-briefing/107504874"
+   }
+  ],
+  "caveats": [
+   "Added 17 Dec 2026 by the scan; reported 16 Dec (missed earlier).",
+   "Council statement says the ACSC was notified. Date of the attack not given."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Berri",
+  "location_state": "SA",
+  "location_place": "Berri Barmera Council offices",
+  "location_lat": -34.28,
+  "location_lon": 140.6,
+  "location_note": "Mapped to Berri town centre."
+ },
+ {
+  "id": "2026-12-decjuba",
+  "org": "Decjuba (via Yotpo)",
+  "sector": "Retail",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "incident_date": "",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2026-12-17",
+  "method": "A third party accessed Yotpo's internal data system and downloaded data; Yotpo, Decjuba's external partner, told Decjuba on 13 Dec 2026 and says it blocked the access. No method given.",
+  "method_tier": "secondary",
+  "impact": "Customer names, email addresses and phone numbers. Decjuba says passwords and payment details were not accessed and its own website and payment systems were not affected.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Organisation statement reported by journalism",
+    "label": "1News (NZ), SkyCity, Decjuba latest companies to be hit by data breach, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.1news.co.nz/2026/12/16/skycity-decjuba-latest-companies-to-be-hit-by-data-breach/"
+   }
+  ],
+  "caveats": [
+   "Added 17 Dec 2026 by the scan; reported 16 Dec (missed earlier).",
+   "Same Yotpo incident as Sportscraft, Quad Lock and others.",
+   "Report is from a New Zealand outlet quoting Decjuba's customer email; Australian customers assumed affected as it is an Australian retailer."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_place": "Decjuba head office",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as Decjuba's home city, not checked against a source."
  }
 ]
