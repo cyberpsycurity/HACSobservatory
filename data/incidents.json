@@ -1061,7 +1061,7 @@
   "incident_date": "2026-12-09",
   "date_reported": "2026-12-11",
   "method": "Not disclosed.",
-  "impact": "Not yet known.",
+  "impact": "The bank says an unauthorised third party accessed a limited number of its systems. People affected include former Thriday customers: the bank provided Thriday's banking until 30 June 2026 and kept historical data. Data accessed was names and full or partial bank account details, and possibly a historical balance. The bank says core banking, internet banking and the app were not compromised, and it has no evidence that card numbers, PINs or passwords were taken.",
   "method_tier": "secondary",
   "ai": {
    "mentioned": true,
@@ -1083,11 +1083,14 @@
     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "label": "Regional Australia Bank, Members update, a message from our CEO (email to members), 16 Dec 2026",
+    "tier": "primary",
+    "kind": "Company notice"
    }
   ],
-  "caveats": [
-   "Only press reporting found."
-  ],
+  "caveats": [],
   "human": [
    {
     "type": "social_engineering",
@@ -1102,7 +1105,7 @@
     "label": "Teams IT support scam"
    }
   ],
-  "checked": "2026-12-12",
+  "checked": "2026-12-16",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Armidale",
