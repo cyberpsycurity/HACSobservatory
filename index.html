@@ -154,10 +154,12 @@ footer p{max-width:80ch}
 .dgrid span.z{border-top:1px solid #9aa8ba}
 .dbars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:clamp(2px,.8vw,10px)}
 .dbar{flex:1 1 0;height:100%;display:flex;align-items:flex-end;padding:0;margin:0;border:0;background:transparent;cursor:pointer;font:inherit}
-.dbar .stk{width:100%;max-width:56px;margin:0 auto;display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden}
+.dbar .col{position:relative;display:block;width:100%;max-width:56px;height:100%;margin:0 auto}
+.dbar .tot{position:absolute;left:0;right:0;bottom:0;background:#cfd6e0;border-radius:3px 3px 0 0}
+.dbar .stk{position:absolute;left:18%;right:18%;bottom:0;display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden}
 .dbar .stk i{display:block;width:100%}
 .dbar .stk i.gap{background:#fff;height:2px}
-.dbar:hover .stk,.dbar:focus-visible .stk,.dbar.on .stk{outline:2px solid #0b1b2e;outline-offset:1px}
+.dbar:hover .tot,.dbar:focus-visible .tot,.dbar.on .tot{outline:2px solid #0b1b2e;outline-offset:1px}
 .dbar:focus{outline:none}
 .dx{display:flex;gap:clamp(2px,.8vw,10px);margin:6px 0 0 30px}
 .dx span{flex:1 1 0;text-align:center;font-size:12px;color:#5a6a7e;white-space:nowrap;overflow:visible}
@@ -260,9 +262,9 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   <section class="daily" id="daily" aria-labelledby="dailyHead">
    <h2 id="dailyHead">Day by day</h2>
    <p class="sub">AI and human factor tags on the attacks reported each day.</p>
-   <ul class="dkey"><li><i style="background:#1d47c8"></i>Human factor confirmed</li><li><i style="background:#a9c0ff"></i>Human factor leaning</li><li><i style="background:#f2a3b1"></i>AI leaning</li><li><i style="background:#b3122e"></i>AI confirmed</li></ul>
+   <ul class="dkey"><li><i style="background:#cfd6e0"></i>Total reported</li><li><i style="background:#1d47c8"></i>Human factor confirmed</li><li><i style="background:#a9c0ff"></i>Human factor leaning</li><li><i style="background:#f2a3b1"></i>AI leaning</li><li><i style="background:#b3122e"></i>AI confirmed</li></ul>
    <div class="dcard"><div id="dailyChart"><p class="sub">Loading…</p></div>
-   <p class="dnote">Bars count tags, not incidents: an attack tagged with both AI and a human factor counts once on each side, and attacks with neither aren't shown. Each attack is placed on the day it was reported. Tap or hover over a bar for that day's numbers.</p></div>
+   <p class="dnote">The grey bar is the number of attacks reported that day. The coloured bar in front counts tags, not attacks: an attack tagged with both AI and a human factor counts once on each side, so on a busy day the coloured bar can be taller than the grey one. Each attack is placed on the day it was reported. Tap or hover over a bar for that day's numbers.</p></div>
   </section>
   <section class="baseline" id="baseline" aria-labelledby="baselineHead">
    <h2 id="baselineHead">Before the wave: 4 June to 3 December 2026</h2>
@@ -410,7 +412,7 @@ function drawDaily(){
  const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],lab=d=>`${+d.slice(8)} ${M[+d.slice(5,7)-1]}`;
  const rows=list.map(d=>{const D=data.filter(i=>i.date_reported===d),c=(f,l)=>D.filter(i=>f(i)===l).length;
   return {d,n:D.length,hc:c(hfLevel,"confirmed"),hl:c(hfLevel,"mentioned"),al:c(aiLevel,"mentioned"),ac:c(aiLevel,"confirmed")}});
- const top=Math.max(1,...rows.map(r=>r.hc+r.hl+r.al+r.ac));
+ const top=Math.max(1,...rows.map(r=>Math.max(r.n,r.hc+r.hl+r.al+r.ac)));
  const step=[1,2,5,10,20,50,100].find(s=>top/s<=5)||Math.ceil(top/5),max=Math.ceil(top/step)*step;
  let grid="";for(let v=0;v<=max;v+=step)grid+=`<span class="${v?"":"z"}" style="bottom:${(v/max*100).toFixed(2)}%"><b>${v}</b></span>`;
  const pct=x=>(x/max*100).toFixed(2)+"%";
@@ -418,7 +420,7 @@ function drawDaily(){
   const seg=(x,c)=>x?`<i style="height:${(x/tot*100).toFixed(2)}%;background:${c}"></i>`:"";
   const gap=(r.hc+r.hl)&&(r.al+r.ac)?'<i class="gap"></i>':"";
   const say=`${lab(r.d)}: ${r.n} attack${r.n===1?"":"s"} reported. Human factor ${r.hc} confirmed, ${r.hl} leaning. AI ${r.ac} confirmed, ${r.al} leaning.`;
-  return `<button type="button" class="dbar" data-k="${k}" aria-label="${esc(say)}"><span class="stk" style="height:${pct(tot)}">${seg(r.hc,"#1d47c8")}${seg(r.hl,"#a9c0ff")}${gap}${seg(r.al,"#f2a3b1")}${seg(r.ac,"#b3122e")}</span></button>`}).join("");
+  return `<button type="button" class="dbar" data-k="${k}" aria-label="${esc(say)}"><span class="col"><i class="tot" style="height:${pct(r.n)}"></i>${tot?`<span class="stk" style="height:${pct(tot)}">${seg(r.hc,"#1d47c8")}${seg(r.hl,"#a9c0ff")}${gap}${seg(r.al,"#f2a3b1")}${seg(r.ac,"#b3122e")}</span>`:""}</span></button>`}).join("");
  el.innerHTML=`<div class="dplot"><div class="dgrid" aria-hidden="true">${grid}</div><div class="dbars">${bars}</div><div class="dtip" id="dTip" hidden></div></div><div class="dx" aria-hidden="true">${rows.map(r=>`<span>${lab(r.d)}</span>`).join("")}</div>`;
  const tip=$("dTip"),plot=el.querySelector(".dplot");
  const show=b=>{const r=rows[+b.dataset.k];el.querySelectorAll(".dbar.on").forEach(x=>x.classList.remove("on"));b.classList.add("on");
