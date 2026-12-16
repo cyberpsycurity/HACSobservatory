@@ -3694,5 +3694,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan; reported 15 Dec (missed earlier).",
+   "Same Bazaarvoice incident as Bondi Sands and Designer Appliances.",
+   "The article's warning about suspicious emails is advice to customers, not the attack method.",
+   "Number of affected customers not given."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-15",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-miele-australia",
+  "impact": "Email addresses, purchase totals, state (where given) and IP addresses of Miele customers in Australia and New Zealand.",
+  "incident_date": "2026-10-15",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as Miele Australia's home city, not checked against a source.",
+  "location_place": "Miele Australia head office",
+  "location_state": "VIC",
+  "method": "An unauthorised third party accessed one of Bazaarvoice's cloud environments between 15 and 22 Oct 2026; Bazaarvoice, Miele's ratings and reviews provider, found it on 24 Nov and says the access route is closed. No method given.",
+  "method_tier": "secondary",
+  "org": "Miele Australia (via Bazaarvoice)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Organisation statement reported by journalism",
+    "label": "Appliance Retailer, Miele customer information accessed in cybersecurity incident, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.applianceretailer.com.au/miele-customer-information-accessed-in-cybersecurity-incident/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
