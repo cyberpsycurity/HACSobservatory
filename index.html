@@ -552,15 +552,15 @@ function hiker(col,dark){return `<path d="M-4 0 L-1 -11 L5 -1" fill="none" strok
 function mountain(n,am,ac,hm,hc){
  const N=Math.max(1,n),step=N<=20?5:N<=60?10:20;
  const fa=am/N,fh=hm/N,ca=ac/N,ch=hc/N;
- const lead=am===hm?`Neck and neck at ${am}`:am>hm?`AI leads, ${am} to ${hm}`:`Human factor leads, ${hm} to ${am}`;
+ const lead=ac===hc?`Neck and neck at ${ac} called`:ac>hc?`AI leads, ${ac} to ${hc} called`:`Human factor leads, ${hc} to ${ac} called`;
  let ticks="";
  for(let v=step;v<N;v+=step){for(const s of [-1,1]){const [x,y]=facePt(s,v/N);ticks+=`<path d="M${x} ${y} l${s*-8} 0" stroke="#9aa8b8" stroke-width="1.5"/><text x="${x+s*-12}" y="${y+5}" text-anchor="${s<0?"end":"start"}" font-size="14" fill="#6a7a8c">${v}</text>`}}
- const flag=(s,f,c,dark)=>{if(!c)return"";const [x,y]=facePt(s,f);return `<g class="flg"><path d="M${x} ${y} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${x} ${y-30} l${-s*22} 7 l${s*22} 7 Z" fill="${dark}"/><text x="${x-s*8}" y="${y+18}" text-anchor="${s<0?"start":"end"}" font-size="15" font-weight="700" fill="${dark}">${c} confirmed</text></g>`};
+ const flag=(s,f,c,light,dark)=>{if(!c)return"";const [x,y]=facePt(s,f);return `<g class="flg"><path d="M${x} ${y} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${x} ${y-30} l${-s*22} 7 l${s*22} 7 Z" fill="${light}" stroke="${dark}" stroke-width="1.5"/><text x="${x-s*8}" y="${y-38}" text-anchor="${s<0?"start":"end"}" font-size="15" font-weight="700" fill="${dark}">${c} leaning</text></g>`};
  const climber=(s,f,v,col,dark,lab)=>{const [x,y]=facePt(s,f);const [bx,by]=facePt(s,0);const tx=animate?bx:x,ty=animate?by:y;
   const out=(s<0?x:600-x)>=130,o=out?s:-s,an=o<0?"end":"start";
   return `<g class="clb" data-x="${x}" data-y="${y}" style="transform:translate(${tx}px,${ty}px)"><g class="${animate?"bob":""}"><g transform="scale(${-s},1) rotate(-14)">${hiker(col,dark)}</g></g>
-  <text x="${o*16}" y="-44" text-anchor="${an}" font-size="17" font-weight="700" fill="${dark}">${lab}</text><text x="${o*16}" y="-25" text-anchor="${an}" font-size="15" fill="#3a4a5e">${v} mentioned</text></g>`};
- return `<svg class="mtn${animate?" pre":""}" viewBox="0 0 600 360" role="img" aria-label="Mountain race out of ${n} attacks. Human factor has climbed to ${hm} mentioned, ${hc} confirmed. AI has climbed to ${am} mentioned, ${ac} confirmed. ${lead}.">
+  <text x="${o*16}" y="-44" text-anchor="${an}" font-size="17" font-weight="700" fill="${dark}">${lab}</text><text x="${o*16}" y="-25" text-anchor="${an}" font-size="15" fill="#3a4a5e">${v} called</text></g>`};
+ return `<svg class="mtn${animate?" pre":""}" viewBox="0 0 600 360" role="img" aria-label="Mountain race out of ${n} attacks. Human factor has climbed to ${hc} called, with ${hm-hc} more leaning. AI has climbed to ${ac} called, with ${am-ac} more leaning. ${lead}.">
  <defs><linearGradient id="mrock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e3"/><stop offset="1" stop-color="#e9eef4"/></linearGradient></defs>
  <path d="M${ML-30} ${MB} L${MX} ${MS} L${MR+30} ${MB} Z" fill="url(#mrock)"/>
  <path d="M${MX} ${MS} L${MX-34} ${MS+36} L${MX-14} ${MS+30} L${MX} ${MS+42} L${MX+16} ${MS+29} L${MX+34} ${MS+36} Z" fill="#fff"/>
@@ -572,10 +572,10 @@ function mountain(n,am,ac,hm,hc){
  <path d="M${MX} ${MS} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${MX} ${MS-30} l22 7 l-22 7 Z" fill="#0b1b2e"/>
  <text x="${MX+28}" y="${MS-14}" font-size="15" fill="#3a4a5e">Summit: all ${n}</text>
  <text x="${MX}" y="${MB+24}" text-anchor="middle" font-size="18" font-weight="700" fill="#0b1b2e">${lead}</text>
- ${flag(-1,ch,hc,"#1d47c8")}${flag(1,ca,ac,"#b3122e")}
- ${climber(-1,fh,hm,"#4f74e6","#1d47c8","Human factor")}${climber(1,fa,am,"#e0465f","#b3122e","AI")}
+ ${flag(-1,fh,hm-hc,"#a9c0ff","#1d47c8")}${flag(1,fa,am-ac,"#f2a3b1","#b3122e")}
+ ${climber(-1,ch,hc,"#4f74e6","#1d47c8","Human factor")}${climber(1,ca,ac,"#e0465f","#b3122e","AI")}
  </svg>
- <div class="ekey"><span class="note">Each climber has reached the number of attacks where coverage mentions it. The dark flag marks how many are called by the organisation or an official. The summit is all ${n} attacks, and the mountain grows as attacks are added.</span></div>`;
+ <div class="ekey"><span class="note">Each climber has reached the number of attacks where its side is called by the organisation or an official. The light flag above marks how far it would get if every leaning attack were called. The summit is all ${n} attacks, and the mountain grows as attacks are added.</span></div>`;
 }
 function climb(){
  const svg=document.querySelector("#yodel .mtn");if(!svg||!animate){return}
