@@ -2652,13 +2652,13 @@
   "human": [
    {
     "type": "social_engineering",
-    "status": "mentioned",
-    "note": "A news headline ('Hackers target NSW legal aid in dupe phone call') and an ABC TV on-screen caption ('Legal Aid NSW breach occurred after voice phishing call') say a phone call to staff led to the breach. Neither full report could be read, so who said it is not checked.",
+    "status": "confirmed",
+    "note": "ABC News TV's on-screen headline on 16 Dec 2026 states 'Legal Aid NSW breach occurred after voice phishing call'. A news headline ('Hackers target NSW legal aid in dupe phone call') says the same. Marked confirmed by the tracker's editor on the ABC's direct statement.",
     "source": {
-     "kind": "Journalism (headline only)",
-     "label": "news24.com.au, Hackers target NSW legal aid in dupe phone call as cyber breaches hit Aussie organisations, Dec 2026 (headline only); ABC TV caption, 16 Dec 2026",
+     "kind": "Journalism (TV headline)",
+     "label": "ABC News TV, on-screen headline 'Legal Aid NSW breach occurred after voice phishing call', 16 Dec 2026",
      "tier": "secondary",
-     "url": "https://www.news24.com.au/latest/hackers-target-nsw-legal-aid-in-dupe-phone-call-as-cyber-breaches-hit-aussie-organisations/news-story/4993fcb5f6e76c938ec6667b49f5a82b"
+     "url": null
     }
    }
   ],
@@ -2700,13 +2700,19 @@
     "label": "ABC News, cyber security incidents hit Legal Aid NSW, TAFE and a NSW Police website, 15 Dec 2026",
     "tier": "secondary",
     "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+   },
+   {
+    "kind": "Journalism (headline only)",
+    "label": "news24.com.au, Hackers target NSW legal aid in dupe phone call as cyber breaches hit Aussie organisations, Dec 2026 (headline only)",
+    "tier": "secondary",
+    "url": "https://www.news24.com.au/latest/hackers-target-nsw-legal-aid-in-dupe-phone-call-as-cyber-breaches-hit-aussie-organisations/news-story/4993fcb5f6e76c938ec6667b49f5a82b"
    }
   ],
   "caveats": [
    "Added 15 Dec 2026 by the scan.",
    "A headline reports the breach was declared a 'major incident'; that story could not be opened from here, so this is unverified.",
    "Legal Aid NSW's own website showed no notice when last read.",
-   "16 Dec 2026: HACS set to mentioned (voice phishing call) from a headline and an ABC TV caption only. The stories behind them could not be read; stays mentioned until a spokesperson or official statement is read."
+   "Marked confirmed by the tracker's editor on the ABC's direct statement; the person who gave the ABC the detail is not yet identified."
   ],
   "location_place": "Legal Aid NSW head office, Sydney",
   "location_note": "Mapped to Sydney city centre as Legal Aid NSW's head office city, not checked against a source."
