@@ -3462,5 +3462,46 @@
     "url": "https://insideretail.com.au/digital/security/universal-store-among-the-growing-list-of-retailers-hit-by-data-breaches-202612"
    }
   ]
+ },
+ {
+  "id": "2026-12-meaa",
+  "org": "Media, Entertainment and Arts Alliance (MEAA)",
+  "sector": "Union / not-for-profit",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "incident_date": "",
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "method": "MEAA's acting chief executive told members in an email that member data held by an outside technology provider, which links some of MEAA's systems, was compromised through a known Microsoft vulnerability. The provider is not named. Cyber Daily says this very likely refers to the NemesIIS ASP.NET flaw, but that link is the outlet's own reading, not MEAA's.",
+  "method_tier": "secondary",
+  "impact": "Some member details. The provider says the membership database, member portals and ongoing payment systems were not affected. MEAA is still working out what data was compromised.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan.",
+   "MEAA's warning to members about unexpected emails and texts is general advice, not a stated method.",
+   "The email itself was not read; details come from Cyber Daily, which says it saw the email."
+  ],
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Cyber Daily, MEAA confirms cyber incident impacting technology provider, some member details impacted, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-details-impacted"
+   }
+  ],
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "MEAA national office",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the union's national office city."
  }
 ]
