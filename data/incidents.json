@@ -3370,5 +3370,49 @@
     "url": "https://au.finance.yahoo.com/news/origin-energy-hit-second-cyber-234200155.html"
    }
   ]
+ },
+ {
+  "id": "2026-12-corrective-services-nsw",
+  "org": "Corrective Services NSW",
+  "sector": "Government",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-16",
+  "method": "Corrective Services NSW has reported a cyber attack. Officials at its press conference on 16 Dec 2026 said the attack was AI driven. How the attack worked has not yet been published in writing.",
+  "impact": null,
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": true,
+   "confirmed": true,
+   "label": "AI-driven attack",
+   "note": "Officials at the Corrective Services NSW press conference on 16 Dec 2026 said the attack was AI driven.",
+   "sources": [
+    {
+     "label": "Corrective Services NSW press conference, 16 Dec 2026 (watched live; no written source yet)",
+     "tier": "primary",
+     "kind": "Official statement (press conference)"
+    }
+   ]
+  },
+  "human": [],
+  "caveats": [
+   "Marked AI confirmed by the tracker's editor, who watched the 16 Dec 2026 press conference; no written source yet, and the speaker is not yet recorded. A written source will replace this when published."
+  ],
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Parramatta",
+  "location_state": "NSW",
+  "location_place": "Corrective Services NSW head office",
+  "location_lat": -33.815,
+  "location_lon": 151.003,
+  "sources": [
+   {
+    "label": "Corrective Services NSW press conference, 16 Dec 2026 (watched live; no written source yet)",
+    "tier": "primary",
+    "kind": "Official statement (press conference)"
+   }
+  ]
  }
 ]
