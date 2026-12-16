@@ -3590,5 +3590,52 @@
     "url": "https://grafa.com/en/news/australia/alliance-aviation-services-probes-cyber-incident"
    }
   ]
+ },
+ {
+  "id": "2026-12-sportscraft",
+  "org": "Sportscraft (via Yotpo)",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-16",
+  "method": "Customer data was downloaded from Yotpo, an outside service Sportscraft uses to manage product ratings and reviews. Yotpo says the breach happened on 10 Dec and has been contained, and it disabled the affected access. No method given.",
+  "impact": "Sportscraft told customers on 16 Dec that names, email addresses and phone numbers were affected, and that payment details and home addresses were not. SABA and Alpha-H are reported to be affected too, but this was not confirmed by either brand in what was read.",
+  "method_tier": "secondary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands and Antler.",
+   "Sportscraft's customer email was seen only as quoted by Ragtrader and the South Western Times. Its warning to watch for phishing is about scams that may follow, not how the breach happened, so HACS is not counted."
+  ],
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_place": "Sportscraft, Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city. Not checked against a source.",
+  "sources": [
+   {
+    "label": "Ragtrader, Fashion brands impacted in Yotpo cyber breach, 16 Dec 2026",
+    "tier": "secondary",
+    "kind": "Journalism",
+    "url": "https://www.ragtrader.com.au/news/fashion-brands-impacted-in-yotpo-cyber-breach"
+   },
+   {
+    "label": "South Western Times (via Beloud), Popular clothing brand Sportscraft latest cyber hack victim, with SABA and Alpha-H also affected, 16 Dec 2026",
+    "tier": "secondary",
+    "kind": "Journalism",
+    "url": "https://www.beloud.com/news/152635411"
+   }
+  ]
  }
 ]
