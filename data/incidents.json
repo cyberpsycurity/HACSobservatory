@@ -3328,5 +3328,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-origin-customer-portal",
+  "org": "Origin Energy (online customer portal)",
+  "sector": "Energy",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-16",
+  "method": "Origin says someone gained unauthorised access to its online customer portal, found during routine security testing. It says its security team has identified how the attackers got in but has not said how.",
+  "impact": "Origin believes names, addresses and phone numbers may have been accessed. It has not yet said how many customers are affected. Customers can still use their accounts.",
+  "method_tier": "secondary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 16 Dec 2026 by the scan.",
+   "Origin says this is unrelated to the 1Bill incident it disclosed on 14 Dec, so it is a separate row.",
+   "Origin's own statement was not opened directly; details come from a press report. CEO Frank Calabria apologised and spoke of an unprecedented rise in cyber security risk, which is general comment, not a method.",
+   "Origin's advice to watch for suspicious emails, texts and calls is a general warning, not a stated method."
+  ],
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "Origin Energy head office",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as Origin's home city, not checked against a source.",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Yahoo Finance Australia, Origin Energy hit by second cyber security incident as customer portal breached, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.finance.yahoo.com/news/origin-energy-hit-second-cyber-234200155.html"
+   }
+  ]
  }
 ]
