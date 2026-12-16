@@ -3817,5 +3817,129 @@
   "location_lat": -37.81,
   "location_lon": 144.96,
   "location_note": "Mapped to Melbourne as Decjuba's home city, not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "The Canberra Times story could not be opened from here; details come from a syndicated summary of it.",
+   "Appears to be part of the same wider incident affecting several unions through an external technology provider (see MEAA, Professionals Australia).",
+   "The union's warning to members about scam calls and emails is general advice, not a stated method."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-cpsu",
+  "impact": "Names, email addresses and phone numbers of tens of thousands of public servants. The union says passwords and financial records are not believed to be affected.",
+  "incident_date": "2026-12-08",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the union's national office city, not checked against a source.",
+  "location_place": "CPSU national office",
+  "location_state": "NSW",
+  "method": "Unauthorised access through an external technology provider between 8 and 11 December. No method given.",
+  "method_tier": "secondary",
+  "org": "Community and Public Sector Union (CPSU)",
+  "sector": "Union / not-for-profit",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "The Canberra Times, Public servants' details exposed in Australian union hack, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.canberratimes.com.au/story/9410896/public-servants-details-exposed-in-australian-union-hack/"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Coverage read for this incident does not mention AI.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan; reported 16 Dec (missed earlier).",
+   "The union's warning to members about phishing is general advice, not a stated method.",
+   "The email itself was not read; details come from Cyber Daily, which says it saw the email.",
+   "The union calls this part of a wider incident affecting several unions (see MEAA, CPSU)."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-professionals-australia",
+  "impact": "Documents in the union's internal Microsoft 365 environment; some files may have been downloaded. The union believes its membership database was not affected and is still working out what the documents held.",
+  "incident_date": "2026-12-08",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the union's head office city, not checked against a source.",
+  "location_place": "Professionals Australia head office",
+  "location_state": "VIC",
+  "method": "The union told members an unauthorised third party accessed documents in its Microsoft 365 environment between 8 and 11 December, through a vulnerability in a third-party tool that connects union membership systems with Microsoft 365. The tool is not named.",
+  "method_tier": "secondary",
+  "org": "Professionals Australia (STEM union)",
+  "sector": "Union / not-for-profit",
+  "sources": [
+   {
+    "kind": "Organisation statement reported by journalism",
+    "label": "Cyber Daily, STEM union Professionals Australia informs members of data breach, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "The West Australian's story could not be opened from here; details come from a syndicated summary of it.",
+   "The union has not said how many members are affected or what was accessed."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-anmf-wa",
+  "impact": "Not disclosed. Members were told to change their passwords and check their bank accounts.",
+  "incident_date": "",
+  "location_basis": "HQ",
+  "location_city": "Perth",
+  "location_lat": -31.95,
+  "location_lon": 115.86,
+  "location_note": "Mapped to Perth as the WA branch's home city.",
+  "location_place": "ANMF WA branch office",
+  "location_state": "WA",
+  "method": "Cyber attack on the union's WA branch. No method given.",
+  "method_tier": "secondary",
+  "org": "Australian Nursing and Midwifery Federation, WA branch",
+  "sector": "Union / not-for-profit",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "The West Australian, WA nurses union latest to be caught up in cyber attack, 17 Dec 2026 (read via syndicated summary)",
+    "tier": "secondary"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
