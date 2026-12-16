@@ -3637,5 +3637,62 @@
     "url": "https://www.beloud.com/news/152635411"
    }
   ]
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "label": "general AI commentary",
+   "note": "Cycling Weekly's story on this incident also cites experts and the Prime Minister on AI letting hackers use more sophisticated methods. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "Cycling Weekly, Customers told to 'remain vigilant' after hacking incident at cycling accessory brand, 16 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.cyclingweekly.com/news/customers-told-to-remain-vigilant-after-hacking-incident-at-cycling-accessory-brand"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 16 Dec 2026 by the scan.",
+   "Same Yotpo incident as Sportscraft, TeamM8, Mr Vitamins, Purebaby, KMD Brands and Antler.",
+   "Quad Lock's own notice names only 'a third-party service provider' for reviews; a Quad Lock representative named Yotpo to Cycling Weekly.",
+   "The CEO's warning about scam emails, texts and calls is about scams that may follow, not how the breach happened, so HACS is not counted.",
+   "Neither source says how many Australian customers were affected."
+  ],
+  "checked": "2026-12-16",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-quad-lock",
+  "impact": "Customers' names, email addresses and phone numbers, and possibly order and product details, were accessed and downloaded. Quad Lock says postal addresses, payment card details, banking information and passwords were not included.",
+  "incident_date": "2026-12-10",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the company's home city. Not checked against a source.",
+  "location_place": "Quad Lock, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was downloaded from Yotpo, an outside service Quad Lock uses for customer reviews. Quad Lock says the provider found and shut off the unauthorised access on 10 Dec and its own websites were not affected. No method given.",
+  "method_tier": "primary",
+  "org": "Quad Lock (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "Quad Lock, Important notification about your personal information",
+    "tier": "primary",
+    "url": "https://www.quadlockcase.com/blogs/news/data-breach"
+   },
+   {
+    "kind": "Journalism",
+    "label": "Cycling Weekly, Customers told to 'remain vigilant' after hacking incident at cycling accessory brand, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.cyclingweekly.com/news/customers-told-to-remain-vigilant-after-hacking-incident-at-cycling-accessory-brand"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
