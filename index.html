@@ -262,9 +262,9 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   <section class="daily" id="daily" aria-labelledby="dailyHead">
    <h2 id="dailyHead">Day by day</h2>
    <p class="sub">AI and human factor tags on the attacks reported each day.</p>
-   <ul class="dkey"><li><i style="background:#cfd6e0"></i>Total reported</li><li><i style="background:#1d47c8"></i>Human factor confirmed</li><li><i style="background:#a9c0ff"></i>Human factor leaning</li><li><i style="background:#f2a3b1"></i>AI leaning</li><li><i style="background:#b3122e"></i>AI confirmed</li></ul>
+   <ul class="dkey"><li><i style="background:#cfd6e0"></i>Total reported</li><li><i style="background:#1d47c8"></i>Human factor only, confirmed</li><li><i style="background:#a9c0ff"></i>Human factor only, leaning</li><li><i style="background:#6a1b9a"></i>Both, one side confirmed</li><li><i style="background:#cda6e6"></i>Both, leaning</li><li><i style="background:#f2a3b1"></i>AI only, leaning</li><li><i style="background:#b3122e"></i>AI only, confirmed</li></ul>
    <div class="dcard"><div id="dailyChart"><p class="sub">Loading…</p></div>
-   <p class="dnote">The grey bar is the number of attacks reported that day. The coloured bar in front counts tags, not attacks: an attack tagged with both AI and a human factor counts once on each side, so on a busy day the coloured bar can be taller than the grey one. Each attack is placed on the day it was reported. Tap or hover over a bar for that day's numbers.</p></div>
+   <p class="dnote">The grey bar is the number of attacks reported that day, and the coloured bar in front breaks them down. Each attack counts once: human factor only, AI only, or both (purple, dark when either side is confirmed). The grey above the coloured bar is attacks with neither. Each attack is placed on the day it was reported. Tap or hover over a bar for that day's numbers.</p></div>
   </section>
   <section class="baseline" id="baseline" aria-labelledby="baselineHead">
    <h2 id="baselineHead">Before the wave: 4 June to 3 December 2026</h2>
@@ -410,21 +410,21 @@ function drawDaily(){
  const end=days[days.length-1]>today?days[days.length-1]:today,list=[];
  for(let t=Date.parse(days[0]+"T00:00:00Z");t<=Date.parse(end+"T00:00:00Z");t+=864e5)list.push(new Date(t).toISOString().slice(0,10));
  const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],lab=d=>`${+d.slice(8)} ${M[+d.slice(5,7)-1]}`;
- const rows=list.map(d=>{const D=data.filter(i=>i.date_reported===d),c=(f,l)=>D.filter(i=>f(i)===l).length;
-  return {d,n:D.length,hc:c(hfLevel,"confirmed"),hl:c(hfLevel,"mentioned"),al:c(aiLevel,"mentioned"),ac:c(aiLevel,"confirmed")}});
- const top=Math.max(1,...rows.map(r=>Math.max(r.n,r.hc+r.hl+r.al+r.ac)));
+ const rows=list.map(d=>{const D=data.filter(i=>i.date_reported===d),hs=i=>hfLevel(i)!=="none",as=i=>aiLevel(i)!=="none",cf=i=>hfLevel(i)==="confirmed"||aiLevel(i)==="confirmed",H=D.filter(i=>hs(i)&&!as(i)),A=D.filter(i=>as(i)&&!hs(i)),B=D.filter(i=>hs(i)&&as(i));
+  return {d,n:D.length,hc:H.filter(i=>hfLevel(i)==="confirmed").length,hl:H.filter(i=>hfLevel(i)!=="confirmed").length,bc:B.filter(cf).length,bl:B.filter(i=>!cf(i)).length,ac:A.filter(i=>aiLevel(i)==="confirmed").length,al:A.filter(i=>aiLevel(i)!=="confirmed").length,x:D.filter(i=>!hs(i)&&!as(i)).length}});
+ const top=Math.max(1,...rows.map(r=>r.n));
  const step=[1,2,5,10,20,50,100].find(s=>top/s<=5)||Math.ceil(top/5),max=Math.ceil(top/step)*step;
  let grid="";for(let v=0;v<=max;v+=step)grid+=`<span class="${v?"":"z"}" style="bottom:${(v/max*100).toFixed(2)}%"><b>${v}</b></span>`;
  const pct=x=>(x/max*100).toFixed(2)+"%";
- const bars=rows.map((r,k)=>{const tot=r.hc+r.hl+r.al+r.ac;
+ const bars=rows.map((r,k)=>{const tot=r.hc+r.hl+r.bc+r.bl+r.al+r.ac;
   const seg=(x,c)=>x?`<i style="height:${(x/tot*100).toFixed(2)}%;background:${c}"></i>`:"";
-  const gap=(r.hc+r.hl)&&(r.al+r.ac)?'<i class="gap"></i>':"";
-  const say=`${lab(r.d)}: ${r.n} attack${r.n===1?"":"s"} reported. Human factor ${r.hc} confirmed, ${r.hl} leaning. AI ${r.ac} confirmed, ${r.al} leaning.`;
-  return `<button type="button" class="dbar" data-k="${k}" aria-label="${esc(say)}"><span class="col"><i class="tot" style="height:${pct(r.n)}"></i>${tot?`<span class="stk" style="height:${pct(tot)}">${seg(r.hc,"#1d47c8")}${seg(r.hl,"#a9c0ff")}${gap}${seg(r.al,"#f2a3b1")}${seg(r.ac,"#b3122e")}</span>`:""}</span></button>`}).join("");
+  const g=[[seg(r.hc,"#1d47c8"),seg(r.hl,"#a9c0ff")],[seg(r.bc,"#6a1b9a"),seg(r.bl,"#cda6e6")],[seg(r.al,"#f2a3b1"),seg(r.ac,"#b3122e")]].map(x=>x.join("")).filter(Boolean).join('<i class="gap"></i>');
+  const say=`${lab(r.d)}: ${r.n} attack${r.n===1?"":"s"} reported. Human factor only: ${r.hc} confirmed, ${r.hl} leaning. Both: ${r.bc} with one side confirmed, ${r.bl} leaning. AI only: ${r.ac} confirmed, ${r.al} leaning. Neither: ${r.x}.`;
+  return `<button type="button" class="dbar" data-k="${k}" aria-label="${esc(say)}"><span class="col"><i class="tot" style="height:${pct(r.n)}"></i>${tot?`<span class="stk" style="height:${pct(tot)}">${g}</span>`:""}</span></button>`}).join("");
  el.innerHTML=`<div class="dplot"><div class="dgrid" aria-hidden="true">${grid}</div><div class="dbars">${bars}</div><div class="dtip" id="dTip" hidden></div></div><div class="dx" aria-hidden="true">${rows.map(r=>`<span>${lab(r.d)}</span>`).join("")}</div>`;
  const tip=$("dTip"),plot=el.querySelector(".dplot");
  const show=b=>{const r=rows[+b.dataset.k];el.querySelectorAll(".dbar.on").forEach(x=>x.classList.remove("on"));b.classList.add("on");
-  tip.innerHTML=`<b>${lab(r.d)}</b> · ${r.n} attack${r.n===1?"":"s"} reported<br>Human factor: ${r.hc} confirmed, ${r.hl} leaning<br>AI: ${r.ac} confirmed, ${r.al} leaning`;
+  tip.innerHTML=`<b>${lab(r.d)}</b> · ${r.n} attack${r.n===1?"":"s"} reported<br>Human factor only: ${r.hc} confirmed, ${r.hl} leaning<br>Both: ${r.bc} one side confirmed, ${r.bl} leaning<br>AI only: ${r.ac} confirmed, ${r.al} leaning<br>Neither: ${r.x}`;
   tip.hidden=false;const pb=plot.getBoundingClientRect(),bb=b.getBoundingClientRect(),w=tip.offsetWidth;
   let x=bb.left+bb.width/2-pb.left;x=Math.max(w/2-30,Math.min(pb.width-w/2+4,x));tip.style.left=x+"px";};
  const hide=()=>{tip.hidden=true;el.querySelectorAll(".dbar.on").forEach(x=>x.classList.remove("on"))};
