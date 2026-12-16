@@ -3098,5 +3098,118 @@
   "location_lon": 151.21,
   "location_place": "Antler Australia",
   "location_note": "Mapped to Sydney; Antler Australia's office location not found. Not checked against a source."
+ },
+ {
+  "country": "Australia",
+  "sector": "Health",
+  "incident_date": "",
+  "date_reported": "2026-12-15",
+  "method_tier": "secondary",
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "incident",
+  "location_state": "VIC",
+  "id": "2026-12-bendigo-health",
+  "org": "Bendigo Health",
+  "method": "The Age reports a Department of Health source confirmed that people impersonating IT staff used social engineering to get into six Victorian public health services, Bendigo Health among them.",
+  "impact": "Not yet known. No notice from Bendigo Health was found.",
+  "human": [
+   {
+    "type": "social_engineering",
+    "status": "confirmed",
+    "note": "The Age reports that a Department of Health source, not authorised to speak publicly, confirmed 'social engineering' by people impersonating IT staff in the hacks of six Victorian public health services, Bendigo Health among them. Counted as confirmed under the rule that an unnamed official counts.",
+    "source": {
+     "kind": "Journalism",
+     "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+    }
+   }
+  ],
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "No coverage read for this incident mentions AI; The Age story could not be opened from here.",
+   "sources": []
+  },
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+   }
+  ],
+  "caveats": [
+   "Added 16 Dec 2026; named in The Age's 15 Dec report of six Victorian health services hacked.",
+   "HACS confirmed on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
+   "No statement from Bendigo Health itself was found, and no other report naming it could be read."
+  ],
+  "location_city": "Bendigo",
+  "location_place": "Bendigo Hospital, Bendigo",
+  "location_lat": -36.757,
+  "location_lon": 144.274,
+  "location_note": "Mapped to Bendigo Hospital, the health service's main campus."
+ },
+ {
+  "country": "Australia",
+  "sector": "Health",
+  "incident_date": "",
+  "date_reported": "2026-12-15",
+  "method_tier": "secondary",
+  "checked": "2026-12-16",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "incident",
+  "location_state": "VIC",
+  "id": "2026-12-st-vincents-hospital-melbourne",
+  "org": "St Vincent's Hospital Melbourne",
+  "method": "St Vincent's Hospital Melbourne has confirmed a data breach that it says is part of a broader campaign, per Pulse+IT. The Age reports a Department of Health source confirmed that people impersonating IT staff used social engineering to get into six Victorian public health services, St Vincent's Hospital Melbourne among them.",
+  "impact": "A data breach, per the hospital via Pulse+IT; what data was taken has not been said in what could be read.",
+  "human": [
+   {
+    "type": "social_engineering",
+    "status": "confirmed",
+    "note": "The Age reports that a Department of Health source, not authorised to speak publicly, confirmed 'social engineering' by people impersonating IT staff in the hacks of six Victorian public health services, St Vincent's Hospital Melbourne among them. Counted as confirmed under the rule that an unnamed official counts.",
+    "source": {
+     "kind": "Journalism",
+     "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+    }
+   }
+  ],
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Coverage read for this incident does not mention AI; The Age story could not be opened from here.",
+   "sources": []
+  },
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Pulse+IT, Victorian health services face cybersecurity incidents, 16 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.pulseit.news/australian-digital-health/victorian-health-services-face-cybersecurity-incidents/"
+   },
+   {
+    "kind": "Journalism",
+    "label": "The Age, Hackers impersonating IT staff breach Victorian health services, Austin Health, 15 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html"
+   }
+  ],
+  "caveats": [
+   "Added 16 Dec 2026; named in The Age's 15 Dec report of six Victorian health services hacked.",
+   "HACS confirmed on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
+   "Pulse+IT is paywalled; only its opening lines could be read.",
+   "Not the same incident as St Vincent's Health Australia's December 2023 attack."
+  ],
+  "location_city": "Fitzroy",
+  "location_place": "St Vincent's Hospital Melbourne, Fitzroy",
+  "location_lat": -37.807,
+  "location_lon": 144.975,
+  "location_note": "Mapped to the hospital's Fitzroy campus."
  }
 ]
