@@ -96,6 +96,8 @@ footer p{max-width:80ch}
 .vs .sm b{color:#0b1b2e}
 .vs .big .of{font-size:.36em;font-weight:600;color:#3a4a5e;margin-left:.15em}
 .def{font-size:15px;color:#3a4a5e;margin:0 0 10px}.def b{color:#0b1b2e}
+#method .def{font-size:inherit;color:var(--soft);margin:0 0 22px;max-width:80ch}#method .def b{color:var(--ink);font-weight:600}
+.impnote{font-size:14px;color:var(--soft);border-left:3px solid var(--pink);padding:2px 0 2px 10px;margin:8px 0 0}
 .ai .lab,.ai .big{color:#b3122e}.hacs .lab,.hacs .big{color:#1d47c8}
 .ebar{position:relative;display:flex;height:clamp(40px,7vw,60px);background:#e3e8ef;border-radius:6px;overflow:hidden}
 .ebar .grp{display:flex}.ebar .grp.r{margin-left:auto;flex-direction:row-reverse}
@@ -347,6 +349,8 @@ function chip(l,types){
 }
 const hfTypes=i=>{const l=hfLevel(i);return [...new Set(hfOf(i).filter(x=>l!=="confirmed"||x.status==="confirmed").map(x=>x.label||x.type))]};
 const aiTypes=i=>i.ai&&i.ai.label?[i.ai.label]:[];
+const impersonation=i=>!(i.ai&&i.ai.confirmed)&&hfOf(i).some(x=>/imperson|phishing call|voice/i.test(x.label||"")||x.type==="vishing"||x.type==="help_desk");
+const impNote=i=>impersonation(i)?`<p class="impnote">Impersonation calls like this may use AI, for example a synthetic voice. ${aiLevel(i)==="mentioned"?"Reporting hasn't linked AI to this attack, so it isn't confirmed on the AI side.":"Reporting hasn't raised AI for this attack, so it isn't counted on the AI side."}</p>`:"";
 
 function summary(){
  const n=data.length,cnt=(f,l)=>data.filter(i=>f(i)===l).length;
@@ -401,6 +405,7 @@ function openDetail(id){
   ${i.impact?`<h3>Impact</h3><p>${esc(i.impact)}</p>`:""}
   <h3>Human factor</h3>
   ${h.length?h.map(x=>`<div class="hf ${x.status==="confirmed"?"":"m"}"><p>${chip(x.status,[x.label||x.type])}</p><p>${esc(x.note)}</p><p class="sub">Source: ${srcLink(x.source)}</p></div>`).join(""):"<p class=\"sub\">None in the coverage checked.</p>"}
+  ${impNote(i)}
   <h3>AI</h3>
   ${aiLevel(i)==="none"?"<p class=\"sub\">None in the coverage checked.</p>":`<div class="hf ${ai.confirmed?"":"m"}"><p>${chip(aiLevel(i),aiTypes(i))}</p><p>${esc(ai.note)}</p>${(ai.sources||[]).map(s=>`<p class="sub">Source: ${srcLink(s)}</p>`).join("")}</div>`}
   ${locLine(i)}
