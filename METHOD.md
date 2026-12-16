@@ -12,6 +12,9 @@ then dropped when the project narrowed to Australia (see `build/seed.py` and the
 
 ## The four figures
 
+On the page, confirmed is shown as **called**, and **leaning** is mentioned but not yet called
+(mentioned minus confirmed). The data and this document keep the terms confirmed and mentioned.
+
 The page leads with four counts: **AI mentioned**, **AI confirmed**, **human factor (HACS)
 mentioned** and **HACS confirmed**. For each incident, AI is confirmed, mentioned or none,
 and the same goes for the human factor.
