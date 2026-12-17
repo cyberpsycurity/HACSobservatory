@@ -802,9 +802,9 @@ const DRP="precision highp float;uniform sampler2D u;uniform vec2 p;uniform floa
 const REN="precision highp float;uniform sampler2D u;uniform vec2 d,res;uniform vec4 c1,c2;uniform vec3 k1,k2;varying vec2 v;"+
 "vec2 bl(vec2 q,vec4 b){return vec2(b.w*clamp(1.-length(q-b.xy)/b.z,0.,1.),0.);}"+
 "void main(){vec2 x=vec2(d.x,0.),y=vec2(0.,d.y);float hx=texture2D(u,v+x).r-texture2D(u,v-x).r,hy=texture2D(u,v-y).r-texture2D(u,v+y).r;"+
-"vec2 o=clamp(vec2(hx,hy)*600.,-36.,36.);vec2 q=vec2(v.x,1.-v.y)*res+o;"+
+"vec2 o=clamp(vec2(hx,hy)*300.,-18.,18.);vec2 q=vec2(v.x,1.-v.y)*res+o;"+
 "float a1=bl(q,c1).x,a2=bl(q,c2).x;vec3 col=k1*a1;float al=a1;col=k2*a2+col*(1.-a2);al=a2+al*(1.-a2);"+
-"float L=dot(normalize(vec2(-1.,-1.)),vec2(hx,hy))*25.;float hi=clamp(L,0.,1.)*.5,lo=clamp(-L,0.,1.)*.12;"+
+"float L=dot(normalize(vec2(-1.,-1.)),vec2(hx,hy))*12.;float hi=clamp(L,0.,1.)*.25,lo=clamp(-L,0.,1.)*.06;"+
 "col=col*(1.-hi)+vec3(hi);al=al*(1.-hi)+hi;col=col*(1.-lo)+vec3(.04,.1,.2)*lo;al=al*(1.-lo)+lo;gl_FragColor=vec4(col,al);}";
 const sh=(t,src)=>{const o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);return gl.getShaderParameter(o,gl.COMPILE_STATUS)?o:null};
 const vs=sh(gl.VERTEX_SHADER,VS);if(!vs)return fail();
@@ -838,7 +838,7 @@ addEventListener("pointermove",e=>{if(dead||e.pointerType!=="mouse")return;const
 if(!run){if(!size())return;run=true;fading=false;requestAnimationFrame(frame)}
 if(fading){fading=false}g.classList.add("wgl");
 const cr=cv.getBoundingClientRect(),x=e.clientX-cr.left,y=e.clientY-cr.top,now=performance.now();last=now;
-if(px===null||now-pt>120){drop(x,y,.02)}else{const dx=x-px,dy=y-py,n=Math.min(12,Math.ceil(Math.hypot(dx,dy)/8));for(let i=1;i<=n;i++)drop(px+dx*i/n,py+dy*i/n,.012)}
+if(px===null||now-pt>120){drop(x,y,.012)}else{const dx=x-px,dy=y-py,n=Math.min(12,Math.ceil(Math.hypot(dx,dy)/8));for(let i=1;i<=n;i++)drop(px+dx*i/n,py+dy*i/n,.007)}
 px=x;py=y;pt=now},{passive:true});
 })();
 </script>
