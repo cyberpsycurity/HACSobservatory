@@ -3988,5 +3988,148 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba and LSKD.",
+   "SABA's own notice was not read; ABC News lists it among the affected retailers. Neither ABC nor Yotpo gives a method, so neither AI nor HACS is counted.",
+   "An earlier scan held SABA back as unconfirmed; ABC's 17 Dec report names it."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-saba",
+  "impact": "Depending on the retailer, shopper names, email addresses, phone numbers and order details were accessed. Yotpo says card details, bank details and passwords were not taken. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the home city of its owner, APG & Co. Not checked against a source.",
+  "location_place": "SABA, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was downloaded from Yotpo, an outside reviews and loyalty service the brand uses. Yotpo says a third party got into some of its internal systems; it learned of the claims on 10 Dec and says the access was contained by 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "SABA (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "ABC News, Yotpo data breach hits Australian major retailers, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba and LSKD.",
+   "JAG's own notice was not read; ABC News lists it among the affected retailers. Neither ABC nor Yotpo gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-jag",
+  "impact": "Depending on the retailer, shopper names, email addresses, phone numbers and order details were accessed. Yotpo says card details, bank details and passwords were not taken. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the home city of its owner, APG & Co. Not checked against a source.",
+  "location_place": "JAG, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was downloaded from Yotpo, an outside reviews and loyalty service the brand uses. Yotpo says a third party got into some of its internal systems; it learned of the claims on 10 Dec and says the access was contained by 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "JAG (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "ABC News, Yotpo data breach hits Australian major retailers, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba and LSKD.",
+   "Alpha-H's own notice was not read; ABC News lists it among the affected retailers. Neither ABC nor Yotpo gives a method, so neither AI nor HACS is counted.",
+   "An earlier scan held Alpha-H back as unconfirmed; ABC's 17 Dec report names it."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-alpha-h",
+  "impact": "Depending on the retailer, shopper names, email addresses, phone numbers and order details were accessed. Yotpo says card details, bank details and passwords were not taken. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Gold Coast",
+  "location_lat": -28.02,
+  "location_lon": 153.4,
+  "location_note": "Mapped to the Gold Coast as the brand's home city. Not checked against a source.",
+  "location_place": "Alpha-H, Gold Coast",
+  "location_state": "QLD",
+  "method": "Customer data was downloaded from Yotpo, an outside reviews and loyalty service the brand uses. Yotpo says a third party got into some of its internal systems; it learned of the claims on 10 Dec and says the access was contained by 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "Alpha-H (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "ABC News, Yotpo data breach hits Australian major retailers, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
