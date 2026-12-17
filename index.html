@@ -309,6 +309,9 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
 .ebar .gapl span{background:#e3e8ef;color:#738190;font-size:12px;line-height:1.2;letter-spacing:.01em;padding:2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .ebar .gapl .s{display:none}
 @media(max-width:600px){.ebar .gapl .l{display:none}.ebar .gapl .s{display:inline}.ebar .gapl span{font-size:11.5px;padding:2px 6px}}
+.vs .lab .lx{display:block;font-size:.62em;font-weight:500;color:var(--soft);margin-top:1px}
+.vs .lab .lxs{display:none}
+@media(max-width:600px){.vs .lab .lx{display:none}.vs .lab .lxs{display:inline;font-size:.75em;font-weight:500;color:var(--soft)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[▲▼]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -511,7 +514,7 @@ function summary(){
  $("headline").textContent=n?`${n} Australian cyber attacks since 4 December`:"Australia's cyber attacks since 4 December 2026";
  const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%";
  const nn=data.filter(i=>aiLevel(i)==="none"&&hfLevel(i)==="none").length;
- const std=`<div class="vs"><div class="side hacs"><span class="lab">Human factor</span><span class="big">${hc}<span class="of"> confirmed</span></span><span class="sm"><b>${hm-hc}</b> leaning HACS</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${ac}<span class="of"> confirmed</span></span><span class="sm"><b>${am-ac}</b> leaning AI</span></div></div>
+ const std=`<div class="vs"><div class="side hacs"><span class="lab">Human aspects <span class="lxs">(HACS)</span><span class="lx">(of cyber security; aka HACS)</span></span><span class="big">${hc}<span class="of"> confirmed</span></span><span class="sm"><b>${hm-hc}</b> leaning HACS</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${ac}<span class="of"> confirmed</span></span><span class="sm"><b>${am-ac}</b> leaning AI</span></div></div>
   <div class="ebar" role="img" aria-label="Out of ${n} attacks: human factor confirmed in ${hc}, leaning in ${hm-hc}. AI confirmed in ${ac}, leaning in ${am-ac}."><div class="grp" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div><div class="grp r" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div>${2*n-hm-am>0?`<div class="gapl" style="left:${w(hm)};right:${w(am)}"><span class="l">No cause confirmed or suggested</span><span class="s">No cause yet</span></div>`:""}</div>
   <div class="ekey"><span><i style="background:#1d47c8"></i>Human factor confirmed</span><span><i style="background:#a9c0ff"></i>Human factor leaning</span><span><i style="background:#f2a3b1"></i>AI leaning</span><span><i class="aic" style="background:#b3122e"></i>AI confirmed</span><span class="note">The bar spans ${2*n}: each side reaches the middle line at ${n}, the number of attacks, and the bar grows as attacks are added. The blank in the middle is attacks with no link to that side yet, and ${nn} attacks have no cause confirmed or suggested for either. Dark = confirmed by the organisation or an official. Light = leaning: mentioned in coverage, not yet confirmed.</span></div>`;
  $("figs").innerHTML=std;
