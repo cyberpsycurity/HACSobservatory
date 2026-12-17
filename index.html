@@ -293,14 +293,16 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
 .jsrv .rv .eyb i{width:0}.jsrv .rv.in .eyb i{width:64px}
 @media(prefers-reduced-motion:reduce){.blobs i{translate:none}.jsrv .rv{opacity:1;transform:none}.eyb i{width:64px!important}}
 
-.hcard{position:relative;isolation:isolate;overflow:hidden;border-radius:28px;padding:clamp(18px,3.2vw,38px);margin-top:6px;background:linear-gradient(160deg,rgba(255,255,255,.74),rgba(246,248,251,.5));box-shadow:inset 0 0 0 1px rgba(29,71,200,.08),0 24px 60px -34px rgba(11,27,46,.35)}
-.hcard::before,.hcard::after{content:"";position:absolute;z-index:-1;aspect-ratio:1;border-radius:50%;pointer-events:none}
+.hcard{position:relative;isolation:isolate}
+.hcard::before,.hcard::after{content:"";position:absolute;z-index:-1;aspect-ratio:1;border-radius:50%;pointer-events:none;will-change:transform}
+.hcard::before{translate:calc(var(--hx,0)*.32px) calc(var(--hy,0)*.32px)}
+.hcard::after{translate:calc(var(--hx,0)*-.22px) calc(var(--hy,0)*.2px)}
 .hcard::before{width:min(72%,760px);left:-18%;top:-30%;background:radial-gradient(circle,rgba(79,116,230,.46),transparent 66%);animation:hg1 15s ease-in-out infinite alternate}
 .hcard::after{width:min(64%,680px);right:-16%;top:-6%;background:radial-gradient(circle,rgba(240,112,140,.4),transparent 66%);animation:hg2 18s ease-in-out infinite alternate}
-.hcard .tband .sky{top:-38px}
+.hcard .tband .sky{top:-28px}
 @keyframes hg1{0%{transform:translate(0,0) scale(1)}33%{transform:translate(32%,16%) scale(1.15)}66%{transform:translate(14%,38%) scale(.9)}100%{transform:translate(-8%,12%) scale(1.08)}}
 @keyframes hg2{0%{transform:translate(0,0) scale(1.05)}33%{transform:translate(-30%,22%) scale(.9)}66%{transform:translate(-12%,-14%) scale(1.16)}100%{transform:translate(-36%,8%) scale(1)}}
-@media(max-width:700px){.hcard{border-radius:22px;padding:16px 14px 18px}.hcard::before{width:120%;left:-50%;top:-20%}.hcard::after{width:110%;right:-55%;top:20%}}
+@media(max-width:700px){.hcard::before{width:120%;left:-50%;top:-20%}.hcard::after{width:110%;right:-55%;top:20%}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[▲▼]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -777,6 +779,17 @@ const loop=()=>{cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;R.style.setProperty("--px",cx.to
 addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const g=e.target.closest&&e.target.closest(".glowc");if(g){const r=g.getBoundingClientRect();g.style.setProperty("--mx",(e.clientX-r.left)+"px");g.style.setProperty("--my",(e.clientY-r.top)+"px")}
 if(rm.matches||!fine.matches)return;tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1;if(!run){run=true;requestAnimationFrame(loop)}},{passive:true});
 let sq=false;addEventListener("scroll",()=>{if(rm.matches||sq)return;sq=true;requestAnimationFrame(()=>{sq=false;const y=Math.min(scrollY,2400);if(Math.abs(y-sy)>1){sy=y;R.style.setProperty("--sy",y.toFixed(0))}})},{passive:true});
+})();
+</script>
+<script>
+(()=>{const h=document.querySelector(".hcard");if(!h)return;const rm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer: fine)");
+let tx=0,ty=0,x=0,y=0,on=false;
+const step=()=>{x+=(tx-x)*.05;y+=(ty-y)*.05;h.style.setProperty("--hx",x.toFixed(1));h.style.setProperty("--hy",y.toFixed(1));if(Math.abs(tx-x)>.5||Math.abs(ty-y)>.5)requestAnimationFrame(step);else on=false};
+const go=()=>{if(!on){on=true;requestAnimationFrame(step)}};
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||rm.matches||!fine.matches)return;const r=h.getBoundingClientRect();
+const inside=e.clientY>r.top-120&&e.clientY<r.bottom+120;
+if(inside){tx=e.clientX-(r.left+r.width/2);ty=e.clientY-(r.top+r.height/2)}else{tx=0;ty=0}go()},{passive:true});
+document.addEventListener("pointerleave",()=>{tx=0;ty=0;go()});
 })();
 </script>
 </body>
