@@ -232,15 +232,23 @@
   "caveats": [
    "The ASX update does not say who was deceived or how (phone, email or other), so phishing, vishing and help desk compromise are not recorded.",
    "iTnews calls the second route a website vulnerability; the company's own words are 'a separate website pathway'.",
-   "14 Dec 2026: impact updated by the scan after reports that patient data was published; publication details come from SmartCompany, not a company statement."
+   "14 Dec 2026: impact updated by the scan after reports that patient data was published; publication details come from SmartCompany, not a company statement.",
+   "17 Dec 2026 scan: AI mentioned on the ABC's story about the health hacks (expert comment, no link to this incident)."
   ],
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Monash IVF, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Melbourne",
@@ -1409,14 +1417,35 @@
   "impact": "Some limited employee, resident and visitor data, per Regis. The group claims payroll and mobility records.",
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Coverage read for this incident does not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Regis Healthcare, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
-  "human": [],
+  "human": [
+   {
+    "label": "social engineering",
+    "note": "The ABC's 17 Dec story on the health hacks, which names Regis Healthcare, says the hackers used 'social engineering' tactics, such as pretending to be IT support, without attributing that to a source or to this organisation. Mentioned only.",
+    "source": {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    },
+    "status": "mentioned",
+    "type": "social_engineering"
+   }
+  ],
   "caveats": [
    "Added 13 Dec 2026 by the scan; reported on 4 Dec but missed earlier.",
-   "ASX statement read as quoted by Cyber Daily."
+   "ASX statement read as quoted by Cyber Daily.",
+   "17 Dec 2026 scan: AI and HACS mentioned on the ABC's story about the health hacks (journalist's general description and an expert comment, not tied to this incident by a source)."
   ],
   "sources": [
    {
@@ -1432,7 +1461,7 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -1455,14 +1484,35 @@
   "impact": "Not yet stated by Estia; the group claims about 15,000 sensitive files.",
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Coverage read for this incident does not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Estia Health, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
-  "human": [],
+  "human": [
+   {
+    "label": "social engineering",
+    "note": "The ABC's 17 Dec story on the health hacks, which names Estia Health, says the hackers used 'social engineering' tactics, such as pretending to be IT support, without attributing that to a source or to this organisation. Mentioned only.",
+    "source": {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    },
+    "status": "mentioned",
+    "type": "social_engineering"
+   }
+  ],
   "caveats": [
    "Added 13 Dec 2026 by the scan.",
-   "Estia's warning to watch for unexpected calls, emails and texts is a general precaution, not a stated attack method, so it is not counted as HACS."
+   "Estia's warning to watch for unexpected calls, emails and texts is a general precaution, not a stated attack method, so it is not counted as HACS.",
+   "17 Dec 2026 scan: AI and HACS mentioned on the ABC's story about the health hacks (journalist's general description and an expert comment, not tied to this incident by a source)."
   ],
   "sources": [
    {
@@ -1478,7 +1528,7 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -1501,13 +1551,34 @@
   "impact": "4Cyte says no evidence pathology test results were accessed; some staff records may be affected. The group claims patient names, birthdates, addresses and lab data.",
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Coverage read for this incident does not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names 4Cyte Pathology, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
-  "human": [],
+  "human": [
+   {
+    "label": "social engineering",
+    "note": "The ABC's 17 Dec story on the health hacks, which names 4Cyte Pathology, says the hackers used 'social engineering' tactics, such as pretending to be IT support, without attributing that to a source or to this organisation. Mentioned only.",
+    "source": {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    },
+    "status": "mentioned",
+    "type": "social_engineering"
+   }
+  ],
   "caveats": [
-   "Added 13 Dec 2026 by the scan."
+   "Added 13 Dec 2026 by the scan.",
+   "17 Dec 2026 scan: AI and HACS mentioned on the ABC's story about the health hacks (journalist's general description and an expert comment, not tied to this incident by a source)."
   ],
   "sources": [
    {
@@ -1523,7 +1594,7 @@
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
    }
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -1690,16 +1761,24 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Coverage read for this incident does not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Latrobe Community Health Service, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
   "caveats": [
    "Added 13 Dec 2026 by the scan; reported earlier but missed.",
    "Single source so far (The Nightly's list).",
-   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording."
+   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
+   "17 Dec 2026 scan: AI mentioned on the ABC's story about the health hacks (expert comment, no link to this incident)."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "country": "Australia",
   "date_reported": "2026-12-07",
   "demo": true,
@@ -2176,19 +2255,40 @@
   "method_tier": "primary",
   "impact": "Mainly administrative and business information, with some limited patient information, per Cabrini. No impact on clinical systems or patient care. Affected people are being alerted by SMS.",
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "Cabrini's statements read for this incident do not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Cabrini Health, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
-  "human": [],
+  "human": [
+   {
+    "label": "social engineering",
+    "note": "The ABC's 17 Dec story on the health hacks, which names Cabrini Health, says the hackers used 'social engineering' tactics, such as pretending to be IT support, without attributing that to a source or to this organisation. Mentioned only.",
+    "source": {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    },
+    "status": "mentioned",
+    "type": "social_engineering"
+   }
+  ],
   "caveats": [
    "Added 14 Dec 2026 by the scan; detected and first reported on 3 Dec, missed earlier.",
-   "A single compromised staff account is consistent with phishing, but Cabrini has not said so, so no human factor is recorded.",
+   "A single compromised staff account is consistent with phishing, but Cabrini has not said how the account was accessed, so HACS is not confirmed.",
    "Cabrini's warning to watch for unusual emails or calls claiming to be from it is advice after the event, not counted as a HACS mention.",
-   "Cabrini says it is reviewing online references by a third party to the incident."
+   "Cabrini says it is reviewing online references by a third party to the incident.",
+   "17 Dec 2026 scan: AI and HACS mentioned on the ABC's story about the health hacks (journalist's general description and an expert comment, not tied to this incident by a source)."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -2531,9 +2631,16 @@
   "impact": "Unauthorised access to internal information; a party claiming to hold AWH data has published data online, per AWH's 11 Dec update. Nature and extent still under investigation. No impact on patient care, per AWH.",
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Albury Wodonga Health's notices read for this incident do not mention AI.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Albury Wodonga Health, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
   "human": [
    {
@@ -2553,9 +2660,10 @@
    "Added 15 Dec 2026 by the scan; first reported on 3 Dec, missed earlier.",
    "The Border Mail reports AWH has confirmed staff data was involved, but that page could not be opened, so impact is recorded from AWH's own notices only.",
    "AWH's advice to watch for unusual contact and suspicious links is advice after the event, not counted as a HACS mention.",
-   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording."
+   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
+   "17 Dec 2026 scan: AI mentioned on the ABC's story about the health hacks (expert comment, no link to this incident)."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "location_basis": "HQ",
   "location_city": "Albury",
   "location_lat": -36.08,
@@ -2767,15 +2875,23 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Austin Health, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
   "caveats": [
    "Added 16 Dec 2026 by the scan; reported 15 Dec.",
-   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording."
+   "HACS confirmed 16 Dec 2026 on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
+   "17 Dec 2026 scan: AI mentioned on the ABC's story about the health hacks (expert comment, no link to this incident)."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "country": "Australia",
   "date_reported": "2026-12-15",
   "demo": true,
@@ -3153,7 +3269,7 @@
   "incident_date": "",
   "date_reported": "2026-12-15",
   "method_tier": "secondary",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "incident",
@@ -3178,9 +3294,16 @@
   ],
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "No coverage read for this incident mentions AI; The Age story could not be opened from here.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names Bendigo Health, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
   "sources": [
    {
@@ -3193,7 +3316,8 @@
   "caveats": [
    "Added 16 Dec 2026; named in The Age's 15 Dec report of six Victorian health services hacked.",
    "HACS confirmed on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
-   "No statement from Bendigo Health itself was found, and no other report naming it could be read."
+   "No statement from Bendigo Health itself was found, and no other report naming it could be read.",
+   "17 Dec 2026 scan: AI mentioned on the ABC's story about the health hacks (expert comment, no link to this incident)."
   ],
   "location_city": "Bendigo",
   "location_place": "Bendigo Hospital, Bendigo",
@@ -3207,7 +3331,7 @@
   "incident_date": "",
   "date_reported": "2026-12-15",
   "method_tier": "secondary",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "incident",
@@ -3232,9 +3356,16 @@
   ],
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "Coverage read for this incident does not mention AI; The Age story could not be opened from here.",
-   "sources": []
+   "mentioned": true,
+   "note": "The ABC's 17 Dec story on the health hacks, which names St Vincent's Hospital Melbourne, quotes Monash University's Nigel Phair saying AI is 'obviously enabling a lot of these attacks' but 'we don't know how much AI is or isn't involved'. No firm link to this incident, so mentioned only.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "ABC News, More Victorian health data hacks inevitable unless cybersecurity improved, experts say, 17 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"
+    }
+   ]
   },
   "sources": [
    {
@@ -3254,7 +3385,8 @@
    "Added 16 Dec 2026; named in The Age's 15 Dec report of six Victorian health services hacked.",
    "HACS confirmed on The Age's report of an unnamed Department of Health source; the full story could not be opened from here, so this rests on its reported wording.",
    "Pulse+IT is paywalled; only its opening lines could be read.",
-   "Not the same incident as St Vincent's Health Australia's December 2023 attack."
+   "Not the same incident as St Vincent's Health Australia's December 2023 attack.",
+   "17 Dec 2026 scan: AI mentioned on the ABC's story about the health hacks (expert comment, no link to this incident)."
   ],
   "location_city": "Fitzroy",
   "location_place": "St Vincent's Hospital Melbourne, Fitzroy",
