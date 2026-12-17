@@ -375,8 +375,8 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   <p class="eyb" aria-hidden="true"><b>05</b>The list<i></i></p><h2>Incidents</h2>
   <div class="ctl" role="search">
    <input id="q" type="search" placeholder="Search organisation, method or sector" aria-label="Search incidents">
-   <select id="fHf" aria-label="Human factor">
-    <option value="">Human factor: any</option><option value="confirmed">Human factor confirmed</option><option value="mentioned">Human factor confirmed or leaning</option><option value="none">No human factor</option>
+   <select id="fHf" aria-label="Human aspects (HACS)">
+    <option value="">HACS: any</option><option value="confirmed">HACS confirmed</option><option value="mentioned">HACS confirmed or leaning</option><option value="none">No HACS</option>
    </select>
    <select id="fAi" aria-label="AI">
     <option value="">AI: any</option><option value="confirmed">AI confirmed</option><option value="mentioned">AI confirmed or leaning</option><option value="none">No AI</option>
@@ -781,8 +781,8 @@ fetch("data/incidents.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(so
 (()=>{const d=document,R=d.documentElement,rm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer: fine)");
 if(!rm.matches&&"IntersectionObserver" in window){R.classList.add("jsrv");
 const t=[...d.querySelectorAll(".daily>*,.baseline>*,.band>.wrap>*")];
-const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}},{rootMargin:"0px 0px -8% 0px",threshold:.05});
-t.forEach((el,i)=>{el.classList.add("rv");const k=[...el.parentNode.children].indexOf(el);el.style.transitionDelay=Math.min(k,4)*70+"ms";io.observe(el)});
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}},{rootMargin:"0px 0px -8% 0px",threshold:0});
+t.forEach((el,i)=>{if(el.offsetHeight>innerHeight*.8||el.matches("table")||el.querySelector("table"))return;el.classList.add("rv");const k=[...el.parentNode.children].indexOf(el);el.style.transitionDelay=Math.min(k,4)*70+"ms";io.observe(el)});
 }
 d.querySelectorAll(".rule>div,.dcard,.tick,#map .cityPanel").forEach(el=>el.classList.add("glowc"));
 let tx=0,ty=0,cx=0,cy=0,run=false,sy=0;
