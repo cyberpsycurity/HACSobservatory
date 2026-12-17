@@ -4446,5 +4446,89 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "4ZZZ's statement does not mention AI. The Music's general remark about 'hackers and AI bots' is not tied to this breach and is not counted.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 18 Dec 2026 by the scan.",
+   "4ZZZ calls it a suspected breach and has not confirmed what data was accessed.",
+   "Its warning to watch for people pretending to represent 4ZZZ is advice after the event, not counted as a HACS mention.",
+   "4ZZZ's own statement was not read; details come from The Music's report."
+  ],
+  "checked": "2026-12-18",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-4zzz",
+  "impact": "Suspected breach of the station's listener and subscriber database. 4ZZZ says the database holds no financial data.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_lat": -27.47,
+  "location_lon": 153.03,
+  "location_note": "Mapped to Brisbane city centre as the station's home city, per The Music.",
+  "location_place": "4ZZZ, Brisbane",
+  "location_state": "QLD",
+  "method": "4ZZZ says it is investigating a suspected breach of its database and has taken immediate measures to secure it. No method given.",
+  "method_tier": "secondary",
+  "org": "4ZZZ (community radio)",
+  "sector": "Media",
+  "sources": [
+   {
+    "kind": "Journalism (organisation statement)",
+    "label": "The Music, 4ZZZ hit with suspected data breach, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://themusic.com.au/industry/4zzz-hit-with-suspected-data-breach/ZaPbeXh7en0/17-12-26"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Frank Body's notice does not mention AI.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 18 Dec 2026 by the scan.",
+   "Frank Body does not name the software provider. Its notice says the provider ran its rewards program and earlier its reviews and marketing emails, which fits the Yotpo incident, but that link is not confirmed.",
+   "The notice does not say how many customers or which countries; it is posted on the Australian and New Zealand store.",
+   "Neither Frank Body nor the provider gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-18",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-frank-body",
+  "impact": "Customer names, email addresses and order details (order numbers, dates, products), plus phone numbers for some customers. Passwords and payment details not included; website and accounts not affected.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's head office city. Not checked against a source.",
+  "location_place": "Frank Body, Melbourne",
+  "location_state": "VIC",
+  "method": "A software provider told Frank Body on 10 Dec 2026 that a third party had obtained unauthorised access to data in one of the provider's internal systems, and confirmed on 13 Dec that Frank Body customer information was included. No method given.",
+  "method_tier": "primary",
+  "org": "Frank Body (via a software provider)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Frank Body, Security notice, updated 16 Dec 2026",
+    "tier": "primary",
+    "url": "https://frankbody.com/pages/security-notice"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
