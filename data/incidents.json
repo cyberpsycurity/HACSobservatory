@@ -4131,5 +4131,146 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba, LSKD, SABA, JAG and Alpha-H.",
+   "Huxbaby's own notice was not read; SBS News names it among the brands identified. Neither SBS nor Yotpo gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-huxbaby",
+  "impact": "Depending on the retailer, shopper names, email addresses, phone numbers and order details were accessed. Yotpo says card details, bank details and passwords were not taken. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city. Not checked against a source.",
+  "location_place": "Huxbaby, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was downloaded from Yotpo, an outside reviews and loyalty service the brand uses. Yotpo told SBS News a third party got into its internal data systems and downloaded data; it learned of it on 10 Dec and contained it on 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "Huxbaby (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SBS News, What is Yotpo and why are Australians receiving data breach alerts?, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba, LSKD, SABA, JAG and Alpha-H.",
+   "Muscle Nation's own notice was not read; SBS News names it among the brands identified. Neither SBS nor Yotpo gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-muscle-nation",
+  "impact": "Depending on the retailer, shopper names, email addresses, phone numbers and order details were accessed. Yotpo says card details, bank details and passwords were not taken. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city. Not checked against a source.",
+  "location_place": "Muscle Nation, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was downloaded from Yotpo, an outside reviews and loyalty service the brand uses. Yotpo told SBS News a third party got into its internal data systems and downloaded data; it learned of it on 10 Dec and contained it on 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "Muscle Nation (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SBS News, What is Yotpo and why are Australians receiving data breach alerts?, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba, LSKD, SABA, JAG and Alpha-H.",
+   "P.E Nation's own notice was not read; SBS News names it among the brands identified. Neither SBS nor Yotpo gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-pe-nation",
+  "impact": "Depending on the retailer, shopper names, email addresses, phone numbers and order details were accessed. Yotpo says card details, bank details and passwords were not taken. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the brand's home city. Not checked against a source.",
+  "location_place": "P.E Nation, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data was downloaded from Yotpo, an outside reviews and loyalty service the brand uses. Yotpo told SBS News a third party got into its internal data systems and downloaded data; it learned of it on 10 Dec and contained it on 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "P.E Nation (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SBS News, What is Yotpo and why are Australians receiving data breach alerts?, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
