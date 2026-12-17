@@ -4404,5 +4404,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "MS Plus's notice does not mention AI.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "MS Plus's notice is undated; an archived copy dates from 17 Dec 2026.",
+   "The breach was at Funraisin, an outside fundraising platform; MS Plus says there is no evidence its own systems were compromised.",
+   "Neither MS Plus nor Funraisin gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-ms-plus",
+  "impact": "17 MS Gong Ride supporters identified as potentially affected so far, from donations made 20 to 29 Nov and 3 to 5 Dec 2026. Access to personal or payment details not confirmed but not ruled out.",
+  "incident_date": "2026-11-20",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as its head office city. Not checked against a source.",
+  "location_place": "MS Plus, Melbourne",
+  "location_state": "VIC",
+  "method": "Funraisin confirmed that unauthorised changes were made to software that processes online donations on a donation page linked to the MS Gong Ride. Funraisin says it has contained the incident and told the OAIC. No method given for how the attackers got in.",
+  "method_tier": "primary",
+  "org": "MS Plus (via Funraisin)",
+  "sector": "Not-for-profit",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "MS Plus, statement on the Funraisin cyber security incident, Dec 2026",
+    "tier": "primary",
+    "url": "https://www.msplus.org.au/funraisin"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
