@@ -306,9 +306,9 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
 .hglow .hwater{position:absolute;top:-260px;left:calc(50% - 50vw);width:100vw;height:calc(100% + 460px);opacity:0;transition:opacity .25s;pointer-events:none}
 .hglow.wgl .g1,.hglow.wgl .g2{opacity:0}.hglow.wgl .hwater{opacity:1}
 .ebar .gapl{position:absolute;top:0;bottom:0;z-index:1;display:flex;align-items:center;justify-content:center;pointer-events:none;min-width:0;padding:0 6px}
-.ebar .gapl span{background:rgba(255,255,255,.88);color:#4a5868;font-size:12.5px;line-height:1.2;padding:3px 9px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;box-shadow:0 1px 3px rgba(11,27,46,.12)}
+.ebar .gapl span{background:#e3e8ef;color:#738190;font-size:12px;line-height:1.2;letter-spacing:.01em;padding:2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .ebar .gapl .s{display:none}
-@media(max-width:600px){.ebar .gapl .l{display:none}.ebar .gapl .s{display:inline}.ebar .gapl span{font-size:12px;padding:2px 7px}}
+@media(max-width:600px){.ebar .gapl .l{display:none}.ebar .gapl .s{display:inline}.ebar .gapl span{font-size:11.5px;padding:2px 6px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[▲▼]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
