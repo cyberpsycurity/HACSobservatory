@@ -3941,5 +3941,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 17 Dec 2026 by the scan.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock and Decjuba.",
+   "LSKD's own notice was not read; details come from SmartCompany and a breach tracker that cites Yotpo's notice. Neither gives a method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-17",
+  "country": "Australia",
+  "date_reported": "2026-12-16",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-lskd",
+  "impact": "Loyalty members' names, email addresses and phone numbers were accessed. Card, banking and address details were reported as not accessed. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Gold Coast",
+  "location_lat": -28.02,
+  "location_lon": 153.4,
+  "location_note": "Mapped to the Gold Coast as the brand's home city. Not checked against a source.",
+  "location_place": "LSKD, Gold Coast",
+  "location_state": "QLD",
+  "method": "Customer data was downloaded from Yotpo, an outside loyalty and reviews service LSKD uses. Yotpo says a third party got into some of its internal systems and downloaded data, and that the access was contained by 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "LSKD (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, Yotpo data breach expands as David Jones, LSKD, Quad Lock and more reveal leaks, 16 Dec 2026 (updated 17 Dec)",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+   },
+   {
+    "kind": "Supplier notice",
+    "label": "Yotpo, Notice of security incident, 11 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.yotpo.com/blog/notice-of-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
