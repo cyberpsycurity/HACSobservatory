@@ -4638,5 +4638,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-kmart",
+  "org": "Kmart (via Yotpo)",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-19",
+  "method": "Customer data was accessed at Yotpo, an outside reviews service Kmart uses, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the incident has been contained. No method given.",
+  "impact": "Kmart told customers late on 18 Dec that names, email addresses, order numbers and products bought were accessed; it says phone numbers, addresses, passwords, payment details and Kmart account information were not. Number affected not disclosed.",
+  "method_tier": "secondary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 19 Dec 2026 at the editor's request, before the scan reached it.",
+   "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba, LSKD, SABA, JAG, Alpha-H, Huxbaby, Muscle Nation and P.E Nation.",
+   "Kmart's own notice was seen only as reported by ABC News. Its warning to be wary of emails claiming to be from Kmart or Yotpo is about scams that may follow, not how the breach happened, so HACS is not counted."
+  ],
+  "checked": "2026-12-19",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_place": "Kmart head office, Mulgrave",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne; Kmart's head office is in Mulgrave in Melbourne's south-east. Not checked against a source.",
+  "sources": [
+   {
+    "label": "ABC News, Retail giant Kmart caught up in Yotpo customer data breach, 19 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+    "tier": "secondary",
+    "kind": "Journalism"
+   }
+  ]
  }
 ]
