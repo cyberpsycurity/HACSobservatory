@@ -4530,5 +4530,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Neither the coverage nor the summaries of Klevo's announcement mention AI.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 18 Dec 2026 by the scan.",
+   "Klevo's own ASX announcement was not read directly; details come from SmartCompany and from market-news summaries of the announcement (Kalkine, TipRanks), which are aggregators and confirm nothing on their own.",
+   "The provider is not named and no method is given, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-18",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-klevo-fly-wallet",
+  "impact": "Contact details and card tokens of about 1,800 Fly Wallet customers in Australia may have been exposed. Card tokens replaced; no card numbers, PINs, passwords or identity documents involved. Klevo and Fly Wallet systems not affected.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the company's assumed head office city. Not checked against a source.",
+  "location_place": "Klevo Group (My Rewards International), Sydney",
+  "location_state": "NSW",
+  "method": "Klevo told the ASX on 17 Dec 2026 of a potential data breach at an unnamed third-party service provider to its subsidiary Fly Wallet. No method given.",
+  "method_tier": "secondary",
+  "org": "Klevo Group (Fly Wallet, via a service provider)",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, Australia's cyber crisis live updates, 17-18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/australia-cyber-crisis-albanese-national-cabinet-latest-updates-woolworths-yotpo-more/"
+   },
+   {
+    "kind": "Aggregator summary of ASX announcement",
+    "label": "Kalkine Media, summary of Klevo ASX announcement, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://kalkinemedia.com/au/news/announcements/klevo-group-reports-possible-data-breach-impacting-1800-fly-wallet-users"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
