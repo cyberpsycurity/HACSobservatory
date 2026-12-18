@@ -270,9 +270,12 @@ add(id="2026-11-vcaa",org="Victorian Curriculum and Assessment Authority",sector
  src=[("Cyber Daily, 12 Nov 2026","https://www.cyberdaily.au/security/14436-breached-hacker-defaces-vcaa-website-says-exams-sold-to-students","secondary","Journalism")],
  cav=[],loc=("Melbourne","VIC","HQ",-37.81,144.96))
 add(id="2026-11-coles",org="Coles Group",sector="Retail",rep="2026-11-16",inc="2026-11",
- method="Coles said it was investigating a cyber security incident. No method given.",impact="No evidence that customer, team or supplier data was compromised, per Coles.",tier="primary",
- src=[("Cyber Daily, 16 Nov 2026","https://www.cyberdaily.au/security/14446-breached-australian-supermarket-giant-coles-investigating-cyber-security-incident","secondary","Journalism"),FB],
- cav=[],loc=("Melbourne","VIC","HQ",-37.82,145.06))
+ method="Coles said it was investigating a cyber security incident and gave no method. The ABC later reported (18 Dec 2026, unnamed sources) that the attack began late on 13 Nov, that the believed entry point was a worker safety training induction portal, and that the intruder then reached multiple servers and dozens of user credentials.",impact="No evidence that customer, team or supplier data was compromised, per Coles. The ABC reported wider operational disruption than Coles disclosed.",tier="primary",
+ ai=(True,True,"The ABC reports the hack is 'believed to be Australia's first known AI-assisted hack': two unnamed sources with knowledge of the incident said AI 'appeared to play a crucial role'. Coles declined to comment on the claims. Marked confirmed at the editor's call (18 Dec 2026) on unnamed-source reporting, not a company statement.",[2]),
+ ai_label="AI-assisted hack",
+ src=[("Cyber Daily, 16 Nov 2026","https://www.cyberdaily.au/security/14446-breached-australian-supermarket-giant-coles-investigating-cyber-security-incident","secondary","Journalism"),FB,
+      ("ABC News (Cam Wilson), 18 Dec 2026","https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394","secondary","Journalism (unnamed sources)")],
+ cav=["AI involvement rests on unnamed sources reported by the ABC on 18 Dec 2026; Coles declined to comment.","The ABC report does not mention phishing, social engineering or any other human factor, so HACS is unchanged."],loc=("Melbourne","VIC","HQ",-37.82,145.06))
 add(id="2026-11-gratifii",org="Gratifii",sector="Technology (rewards and gift cards)",rep="2026-11-16",inc="2026-11",
  method="An industry-wide incident affected its Gratifii Connect gift card service, per Gratifii. No method given.",impact="No customer or client data accessed, per Gratifii.",tier="primary",
  src=[FB],cav=[],loc=("Sydney","NSW","HQ",-33.87,151.21))

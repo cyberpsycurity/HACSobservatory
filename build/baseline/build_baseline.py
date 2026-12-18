@@ -13,6 +13,7 @@ for k in sorted(R,key=lambda r:(r['rep'],r['id'])):
          "method_tier":k['tier']}
     if k.get('ai'):
         m,c,note,idx=k['ai']; row["ai"]={"mentioned":m or c,"confirmed":c,"note":note,"sources":[src[i] for i in idx]}
+        if k.get('ai_label'): row["ai"]["label"]=k['ai_label']
     else:
         row["ai"]={"mentioned":False,"confirmed":False,"note":"","sources":[]}
     row["human"]=[{"type":t,"status":st,"note":n,"source":src[i]} for (t,st,n,i) in k.get('human',[])]

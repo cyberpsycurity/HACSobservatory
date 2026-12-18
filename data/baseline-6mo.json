@@ -2295,14 +2295,22 @@
   "country": "Australia",
   "incident_date": "2026-11",
   "date_reported": "2026-11-16",
-  "method": "Coles said it was investigating a cyber security incident. No method given.",
-  "impact": "No evidence that customer, team or supplier data was compromised, per Coles.",
+  "method": "Coles said it was investigating a cyber security incident and gave no method. The ABC later reported (18 Dec 2026, unnamed sources) that the attack began late on 13 Nov, that the believed entry point was a worker safety training induction portal, and that the intruder then reached multiple servers and dozens of user credentials.",
+  "impact": "No evidence that customer, team or supplier data was compromised, per Coles. The ABC reported wider operational disruption than Coles disclosed.",
   "method_tier": "primary",
   "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "confirmed": true,
+   "note": "The ABC reports the hack is 'believed to be Australia's first known AI-assisted hack': two unnamed sources with knowledge of the incident said AI 'appeared to play a crucial role'. Coles declined to comment on the claims. Marked confirmed at the editor's call (18 Dec 2026) on unnamed-source reporting, not a company statement.",
+   "sources": [
+    {
+     "label": "ABC News (Cam Wilson), 18 Dec 2026",
+     "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+     "tier": "secondary",
+     "kind": "Journalism (unnamed sources)"
+    }
+   ],
+   "label": "AI-assisted hack"
   },
   "human": [],
   "sources": [
@@ -2317,9 +2325,18 @@
     "url": "https://thestandard.com.hk/world/article/351105/Australian-cyber-breaches-mount-in-2026",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "label": "ABC News (Cam Wilson), 18 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+    "tier": "secondary",
+    "kind": "Journalism (unnamed sources)"
    }
   ],
-  "caveats": [],
+  "caveats": [
+   "AI involvement rests on unnamed sources reported by the ABC on 18 Dec 2026; Coles declined to comment.",
+   "The ABC report does not mention phishing, social engineering or any other human factor, so HACS is unchanged."
+  ],
   "checked": "2026-12-14",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",

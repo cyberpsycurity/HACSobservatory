@@ -168,7 +168,9 @@ scan does not change it. The page draws it as a second bar under the live one, o
   error), Northern Sydney LHD (insider confirmed), RMS Cloud (phishing confirmed: stolen booking
   details used in messages to guests), Bookeasy (phishing mentioned only), Tixel (AI confirmed on
   the word of its breached analytics provider) and Kinatico (AI confirmed from a news summary of its
-  statement; the company notice itself was not read).
+  statement; the company notice itself was not read). Coles was marked AI confirmed on 18 December
+  2026, at the editor's call, after the ABC reported unnamed sources saying AI appeared to play a
+  crucial role in its November hack; Coles declined to comment.
 - **Likely gaps:** several news sites block automated reading, and small organisations that never
   confirmed an attack are left out by design, so the true count is higher. Coverage before the wave
   was thinner and less focused on AI, so "mentioned" figures are not fully like for like.
