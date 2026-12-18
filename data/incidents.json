@@ -4577,5 +4577,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "The Broker Daily report does not mention AI.",
+   "sources": []
+  },
+  "caveats": [
+   "Added 18 Dec 2026 by the scan.",
+   "Simpology's own statement was not read directly; details come from Broker Daily, which quotes a Simpology spokesperson, AMP Bank and Granite.",
+   "No method is given, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-18",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-simpology-loanapp",
+  "impact": "About 4,950 people's data may be affected, per AMP Bank, including identity documents, names, contact details and mortgage application information. Simpology says data relating to one lender customer was retrieved. All Loanapp users suspended while it investigates.",
+  "incident_date": "2026-12-17",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney: UpGuard lists the company only as NSW, so Sydney is assumed.",
+  "location_place": "Simpology, Sydney",
+  "location_state": "NSW",
+  "method": "Simpology found unauthorised activity on its Loanapp lending platform on 17 Dec 2026 and closed the access route that day. No method given.",
+  "method_tier": "secondary",
+  "org": "Simpology (Loanapp mortgage platform)",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "Broker Daily, loan application platform shut down after cyber breach, 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.brokerdaily.au/technology/22394-major-loan-application-platform-shut-down-after-cyber-breach"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
