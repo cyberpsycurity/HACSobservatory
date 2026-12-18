@@ -822,7 +822,7 @@
   "incident_date": "2026-12-09",
   "date_reported": "2026-12-11",
   "method": "A caller posing as IT staff contacted seven employees on Microsoft Teams; one employee, believing the call was legitimate, shared their screen and log-on details, giving remote access, and file downloads began shortly after.",
-  "impact": "About 11,300 documents accessed, including judgments from closed and children's courts; confidential information of at least 12 victims or witnesses of crime. The minister says no licence or passport data was found in the liquor and gaming files reviewed so far.",
+  "impact": "More than 11,600 files downloaded before access was cut off, including verdicts and judgments from closed and children's courts and Office of Liquor and Gaming and Office of Fair Trading information. A later review found 199 victims of crime from Beenleigh Magistrates Court proceedings in the files (first count was 12); review of the rest is ongoing. The Attorney-General says there is no evidence so far that the information has been released.",
   "method_tier": "secondary",
   "ai": {
    "mentioned": true,
@@ -839,6 +839,12 @@
    "label": "general AI commentary"
   },
   "sources": [
+   {
+    "kind": "Official statement reported by journalism",
+    "label": "ABC News, 199 Beenleigh court victims' details in Qld justice hack, 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+   },
    {
     "label": "Queensland Government ministerial statement on the Department of Justice cyber incident, 10 Dec 2026",
     "url": "https://statements.qld.gov.au/statements/106626",
@@ -867,7 +873,8 @@
   "caveats": [
    "Moved from HACS mentioned to HACS confirmed on 13 Dec 2026: the minister and the department describe the IT-support impersonation call themselves.",
    "The ABC calls it a phishing attack in headlines; the officials' own words describe a fake IT support call on Teams, so it is recorded as social engineering (IT support impersonation).",
-   "13 Dec 2026: added the minister's own statement of 10 Dec (Queensland Government site), which says early investigations point to 'a phishing scam and human error' and not a system breach. Later details of the IT-support call are as quoted by the ABC."
+   "13 Dec 2026: added the minister's own statement of 10 Dec (Queensland Government site), which says early investigations point to 'a phishing scam and human error' and not a system breach. Later details of the IT-support call are as quoted by the ABC.",
+   "18 Dec 2026: ABC reports a later review found 199 victims of crime (Beenleigh Magistrates Court) in the accessed files and more than 11,600 files downloaded; the minister again calls it a sophisticated phishing scam and human error. No AI link stated. Statuses unchanged."
   ],
   "human": [
    {
@@ -883,7 +890,7 @@
     "label": "Teams IT impersonation"
    }
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-18",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Brisbane",
