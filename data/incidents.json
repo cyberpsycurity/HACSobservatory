@@ -4679,5 +4679,140 @@
     "kind": "Journalism"
    }
   ]
+ },
+ {
+  "id": "2026-12-sunshine-coast-council",
+  "org": "Sunshine Coast Council",
+  "sector": "Local government",
+  "country": "Australia",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "date_reported": "2026-12-18",
+  "incident_date": null,
+  "checked": "2026-12-19",
+  "method": "A caller impersonated an IT help desk worker and tricked a council employee into giving device access (voice phishing). About 3,000 internal files were reached. Chief executive John Baker said it has been contained and is an isolated attack; the council reported it to Queensland Police.",
+  "method_tier": "secondary",
+  "impact": "About 3,000 council files accessed, mostly internal process instructions. The council says it found no evidence personal or sensitive information was accessed and no databases were affected.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [
+   {
+    "label": "impersonated IT help desk",
+    "type": "social_engineering",
+    "status": "confirmed",
+    "note": "The council confirmed the caller impersonated an IT help desk representative and the employee then gave the caller device access, as reported by the Sydney Morning Herald and Glasshouse Country & Maleny News on 18 Dec 2026.",
+    "source": {
+     "kind": "Official statement reported by journalism (council)",
+     "label": "Glasshouse Country & Maleny News, Scammer posing as IT helpdesk breaches 3,000 council files, 18 Dec 2026",
+     "tier": "secondary",
+     "url": "https://gcnews.com.au/scammer-posing-as-it-helpdesk-breaches-3000-council-files/"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "Journalism (council and CEO statements)",
+    "label": "Glasshouse Country & Maleny News, Scammer posing as IT helpdesk breaches 3,000 council files, 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://gcnews.com.au/scammer-posing-as-it-helpdesk-breaches-3000-council-files/"
+   }
+  ],
+  "caveats": [
+   "Added 19 Dec 2026 by the scan; reported 18 Dec.",
+   "The Sydney Morning Herald's report (\"Sunshine Coast Council confirms hack\") was read only through a syndicated copy; the council's own notice was not found."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Maroochydore",
+  "location_state": "QLD",
+  "location_lat": -26.65,
+  "location_lon": 153.09,
+  "location_place": "Sunshine Coast Council, Maroochydore",
+  "location_note": "Mapped to Maroochydore, the council's administrative centre, not checked against a source."
+ },
+ {
+  "id": "2026-12-officeworks-bazaarvoice",
+  "org": "Officeworks (via Bazaarvoice)",
+  "sector": "Retail",
+  "country": "Australia",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "date_reported": "2026-12-17",
+  "incident_date": null,
+  "checked": "2026-12-19",
+  "method": "Officeworks says it was notified of a cyber security incident at Bazaarvoice, its customer reviews provider. No method given.",
+  "method_tier": "primary",
+  "impact": "Bazaarvoice advised that some reviewers' email addresses, customer-nominated nicknames and order IDs may have been accessed. No passwords, credit card or payment details. Number affected not disclosed.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Officeworks, statement on Bazaarvoice cyber security incident (undated)",
+    "tier": "primary",
+    "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf"
+   }
+  ],
+  "caveats": [
+   "Added 19 Dec 2026 by the scan. The notice is undated; date_reported is when a tracker first saw it (17 Dec).",
+   "Same Bazaarvoice incident as Bondi Sands, Miele and Designer Appliances. Separate from the Moorup trade-in incident.",
+   "The notice's scam warning is advice to customers, not the attack method.",
+   "ABC's 19 Dec headline also names Officeworks; that copy of the article could not be read."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "Officeworks head office, Bentleigh",
+  "location_note": "Mapped to Melbourne; head office is in Bentleigh in Melbourne's south-east. Not checked against a source."
+ },
+ {
+  "id": "2026-12-beacon-lighting",
+  "org": "Beacon Lighting (via Yotpo)",
+  "sector": "Retail",
+  "country": "Australia",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "date_reported": "2026-12-18",
+  "incident_date": null,
+  "checked": "2026-12-19",
+  "method": "Customer data was accessed at Yotpo, the outside product reviews provider Beacon Lighting uses. Beacon Lighting says its website and internal account systems were not compromised. No method given.",
+  "method_tier": "primary",
+  "impact": "Customer names, email addresses and mobile numbers. No passwords, payment card details or postal addresses. Number affected not disclosed; affected customers contacted.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Beacon Lighting, What do I need to know about the recent Yotpo cybersecurity incident, updated 18 Dec 2026",
+    "tier": "primary",
+    "url": "https://support.beaconlighting.com.au/hc/en-us/articles/65519518438553-What-do-I-need-to-know-about-the-recent-Yotpo-cybersecurity-incident"
+   }
+  ],
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, KMD Brands, LSKD and others."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "Beacon Lighting head office",
+  "location_note": "Mapped to Melbourne as the company's home city, not checked against a source."
  }
 ]
