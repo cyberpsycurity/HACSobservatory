@@ -5306,5 +5306,51 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Golf Australia hasn't said how it happened or whether personal information was taken. Its warning to watch for emails asking for passwords is general advice, not a link to the cause, so HACS is not recorded."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-19",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-golf-australia",
+  "impact": "Golf Australia switched off all third-party club software connections to its GA CONNECT handicapping and membership platform on the evening of 18 Dec. Scores from affected clubs can't be processed for handicaps, and club administrators were asked to change their CONNECT passwords. Whether personal data was accessed is not yet known.",
+  "incident_date": "2026-12-18",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne, Golf Australia's head office, not checked against a source.",
+  "location_place": "Golf Australia, Melbourne",
+  "location_state": "VIC",
+  "method": "Unauthorised activity involving one licensed third-party club software provider connected to GA CONNECT. No method given; investigation under way with the provider and technology partner DotGolf.",
+  "method_tier": "secondary",
+  "org": "Golf Australia",
+  "sector": "Leisure",
+  "sources": [
+   {
+    "kind": "Journalism (quotes Golf Australia's update to clubs)",
+    "label": "Australian Golf Digest, Golf Australia security incident: clubs urged to change passwords as handicapping disruption continues, 19 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.australiangolfdigest.com.au/golf-australia-security-incident-clubs-urged-to-change-passwords-as-handicapping-disruption-continues/"
+   },
+   {
+    "kind": "Journalism (quotes Golf Australia)",
+    "label": "Golf Australia Magazine, Golf Australia CONNECT update: third-party connections remain offline, 19 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
