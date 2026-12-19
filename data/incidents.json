@@ -5225,5 +5225,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The company's own notice was seen only as quoted by SMBtech. Its warning about scam messages using real customer details is about what may follow, not how the breach happened, so HACS is not counted."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-19",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-pablo-rustys-yotpo",
+  "impact": "Operations manager Chris Tate told customers names, email addresses, phone numbers where given, order numbers, order dates and product details were exposed; Yotpo says postal addresses, passwords, payment details and ID numbers were not. Rewards balances unaffected. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the roaster's home city, not checked against a source.",
+  "location_place": "Pablo & Rusty's, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data from its rewards program was downloaded from Yotpo, an outside marketing platform, by an unauthorised third party who accessed one of Yotpo's internal systems. Yotpo learned of claims on 10 Dec and says containment was confirmed on 14 Dec. No method given.",
+  "method_tier": "secondary",
+  "org": "Pablo & Rusty's (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SMBtech, Sydney Coffee Roaster Pablo & Rusty's Swept Up In Global Yotpo Data Breach, 19 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smbtech.au/news/sydney-coffee-roaster-pablo-rustys-swept-up-in-global-yotpo-data-breach/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
