@@ -4814,5 +4814,416 @@
   "location_lon": 144.96,
   "location_place": "Beacon Lighting head office",
   "location_note": "Mapped to Melbourne as the company's home city, not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-bed-threads-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city, not checked against a source.",
+  "location_place": "Bed Threads, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Bed Threads (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-billini-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the brand's home city, not checked against a source.",
+  "location_place": "Billini, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Billini (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "Bonds' own notice was not read; SmartCompany lists it among brands that told customers."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-bonds-yotpo",
+  "impact": "Customers told their details may have been exposed; Bonds says its own website and payment systems were not affected. Number not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the brand's home city, not checked against a source.",
+  "location_place": "Bonds, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Bonds (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-bras-n-things-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the brand's home city, not checked against a source.",
+  "location_place": "Bras N Things, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Bras N Things (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-kidstuff-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city, not checked against a source.",
+  "location_place": "Kidstuff, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Kidstuff (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-kikki-k-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city, not checked against a source.",
+  "location_place": "Kikki.K, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Kikki.K (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-mode-mischief-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city, not checked against a source.",
+  "location_place": "Mode Mischief Studios, Melbourne",
+  "location_state": "VIC",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Mode Mischief Studios (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-strandbags-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the brand's home city, not checked against a source.",
+  "location_place": "Strandbags, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "Strandbags (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "The brand's own notice was not read; SmartCompany lists it among brands that told customers their data was exposed."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-future-collective-yotpo",
+  "impact": "Shopper names, email addresses, phone numbers and purchase details across the Yotpo breach; this brand's own data types and numbers not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the brand's home city, not checked against a source.",
+  "location_place": "The Future Collective Company, Sydney",
+  "location_state": "NSW",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "The Future Collective Company (Nourished Life, Flora & Fauna) via Yotpo",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
+   "Seen only as reported by SmartCompany, which quotes a David Jones spokesperson.",
+   "Separate from the David Jones customer system breach disclosed on 11 Dec, which has its own row. A David Jones spokesperson said Yotpo has secured its systems and says the incident is contained."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-david-jones-yotpo",
+  "impact": "Names, email addresses and product purchases, per David Jones. Number not published.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as the brand's home city, not checked against a source.",
+  "location_place": "David Jones head office, Burnley",
+  "location_state": "VIC",
+  "method": "Customer data was accessed at Yotpo, an outside reviews and loyalty provider, by an unauthorised third party. Yotpo says it learned of it on 10 Dec and the access has been contained. No method given.",
+  "method_tier": "secondary",
+  "org": "David Jones (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
