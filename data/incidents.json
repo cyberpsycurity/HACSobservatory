@@ -5266,5 +5266,45 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 19 Dec 2026 by the scan.",
+   "Aldi declined to give further details, so the method is unknown. The same article covers the Yotpo breaches, but nothing links Aldi's incident to Yotpo."
+  ],
+  "checked": "2026-12-19",
+  "country": "Australia",
+  "date_reported": "2026-12-19",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-aldi-australia",
+  "impact": "An Aldi spokesman said internal applications and some supplier systems were affected and teams are restoring access. Aldi says customer data was not affected and supply chains were not disrupted.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Minchinbury",
+  "location_lat": -33.79,
+  "location_lon": 150.83,
+  "location_note": "Mapped to Minchinbury, NSW, Aldi Australia's head office, not checked against a source.",
+  "location_place": "Aldi Australia, Minchinbury",
+  "location_state": "NSW",
+  "method": "A security incident affecting internal applications and some supplier systems. No method given; Aldi declined to provide further details.",
+  "method_tier": "secondary",
+  "org": "Aldi Australia",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism (AAP, company spokesman)",
+    "label": "SBS News (AAP), Aldi confirms supplier system incident following Kmart cyberattack, 19 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
