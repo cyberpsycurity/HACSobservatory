@@ -5352,5 +5352,45 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 20 Dec 2026 by the scan; disclosed to clients 17 Dec.",
+   "Isentia hasn't said how the access happened or whether client information was taken."
+  ],
+  "checked": "2026-12-20",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-isentia",
+  "impact": "Isentia took its media intelligence platform offline until further notice. It said it did not yet know whether any client information was accessed, and was notifying stakeholders and authorities.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney, Isentia's head office, not checked against a source.",
+  "location_place": "Isentia, Sydney",
+  "location_state": "NSW",
+  "method": "Unauthorised access to Isentia's systems, per its email to clients. No method given; investigation at an early stage with outside cyber security experts.",
+  "method_tier": "secondary",
+  "org": "Isentia",
+  "sector": "Media",
+  "sources": [
+   {
+    "kind": "Journalism (quotes Isentia's email to clients and an Isentia executive)",
+    "label": "Mumbrella, Isentia shuts down platform after cyber breach, 17 Dec 2026",
+    "tier": "secondary",
+    "url": "https://mumbrella.com.au/isentia-shuts-down-platform-after-cyber-breach-948719"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
