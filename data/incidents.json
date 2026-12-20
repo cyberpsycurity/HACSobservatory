@@ -5481,28 +5481,36 @@
   "ai": {
    "confirmed": false,
    "mentioned": true,
-   "note": "AAP's 20 Dec story on this incident says AI is widely blamed for the wave of attacks. Nobody links AI to this incident.",
+   "note": "AAP's 20 Dec story says AI is widely blamed for the wave of attacks. In the ABC's 20 Dec story an outside security chief says too little is known to say where the attack came from, and lists an autonomous AI agent among possibilities alongside state-sponsored and criminal groups. Nobody links AI to this incident.",
    "sources": [
     {
      "kind": "Journalism (AAP, Will Nicholas)",
      "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
      "tier": "secondary",
      "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    },
+    {
+     "kind": "Journalism (ABC News, Rachel Carbonell and Andrea Jonson; outside expert speculation)",
+     "label": "ABC News, Australia's Department of Home Affairs hit by cyber attack affecting online services, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
     }
    ]
   },
   "caveats": [
    "Added 20 Dec 2026 by the scan; announced by the department on 20 Dec.",
    "The department hasn't said how the incident happened or whether data was taken.",
-   "Guardian Australia's 20 Dec report (blocked to direct reading here) was seen only in a republished copy, which quotes the department's website notice."
+   "Guardian Australia's 20 Dec report (blocked to direct reading here) was seen only in a republished copy, which quotes the department's website notice.",
+   "20 Dec evening scan: ABC, Reuters and BBC reports carry only the department's notice; no method, data or restoration detail yet. An outside expert's speculation in the ABC story is recorded under AI as mentioned only.",
+   "21 Dec morning scan: the department's updated notice, quoted by Euronews (via Yahoo News Australia) and ANI (via The Tribune), says it found and contained the incident through its own monitoring, in a public-facing system supporting a discrete business function. The department's own page wasn't read directly. ABC's 21 Dec coverage says there is still no confirmation of which services were hit."
   ],
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "country": "Australia",
   "date_reported": "2026-12-20",
   "demo": true,
   "human": [],
   "id": "2026-12-home-affairs",
-  "impact": "The department took some online forms and portals offline as a precaution while it investigates, and put alternative arrangements in place where possible. It described the affected systems as a limited number of non-core online services.",
+  "impact": "The department took some online forms and portals offline as a precaution while it investigates, and put alternative arrangements in place where possible. It described the affected systems as a limited number of non-core online services and says the incident is contained. It hasn't named which forms or portals are affected.",
   "incident_date": null,
   "location_basis": "HQ",
   "location_city": "Canberra",
@@ -5511,11 +5519,10 @@
   "location_note": "Mapped to Canberra, the department's head office, not checked against a source.",
   "location_place": "Department of Home Affairs, Canberra",
   "location_state": "ACT",
-  "method": "A cyber incident affecting a limited number of non-core online services, per the department's notice. No method given; investigations continue.",
+  "method": "A cyber incident in a public-facing system that supports a discrete business function, not part of the department's core operational systems, per its updated notice. The department says it identified and contained the incident through its own monitoring. No method given; investigations continue.",
   "method_tier": "secondary",
   "org": "Department of Home Affairs",
   "sector": "Government",
-  "wave": "au-dec-2026",
   "sources": [
    {
     "kind": "Journalism (AAP, Will Nicholas)",
@@ -5534,8 +5541,27 @@
     "label": "SBS News, Home Affairs takes some online services offline after 'cyber incident', 20 Dec 2026",
     "tier": "secondary",
     "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+   },
+   {
+    "kind": "Journalism (ABC News, Rachel Carbonell and Andrea Jonson; quotes the department's website notice)",
+    "label": "ABC News, Australia's Department of Home Affairs hit by cyber attack affecting online services, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+   },
+   {
+    "kind": "Journalism (Euronews, Nathan Rennolds; quotes the department's updated notice)",
+    "label": "Yahoo News Australia (Euronews), Australia's home affairs department hit by cyberattack, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/australias-home-affairs-department-hit-105602482.html"
+   },
+   {
+    "kind": "Journalism (ANI; quotes the department's updated notice)",
+    "label": "The Tribune (ANI), Australia's Home Affairs dept hit by cyber incident as portals go offline, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.tribuneindia.com/news/world/australias-home-affairs-dept-hit-by-cyber-incident-as-portals-go-offline-amid-wider-breach-wave"
    }
-  ]
+  ],
+  "wave": "au-dec-2026"
  },
  {
   "id": "2026-12-hearing-australia",
