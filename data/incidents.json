@@ -3709,17 +3709,25 @@
   "impact": "Early findings point to a small amount of personal information about current and former employees and contractors, plus some commercial data. No passenger or client data has been identified as accessed. Aircraft operations and flight safety systems are unaffected, the ACSC has been notified, and the company expects no effect on earnings.",
   "method_tier": "primary",
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Cyber Daily's 18 Dec story on this incident places it in Australia's worst month of disclosed attacks amid the rise of AI-powered hacking tools. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (Cyber Daily, Jake Nelson)",
+     "label": "Cyber Daily, Alliance Airlines staff and commercial data stolen in cyber attack, 18 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack"
+    }
+   ]
   },
   "human": [],
   "caveats": [
    "Added 16 Dec 2026 by the scan (ASX announcement made about 12:30 PM Adelaide time, missed by earlier runs).",
-   "The original ASX announcement was not read directly; details come from financial news summaries of it (StockWire X, Grafa)."
+   "The original ASX announcement was not read directly; details come from financial news summaries of it (StockWire X, Grafa).",
+   "20 Dec 2026 recheck: AI moved from neither to mentioned on Cyber Daily's 18 Dec general line about AI-powered hacking tools; it gives no method."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-20",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -3741,6 +3749,12 @@
     "tier": "secondary",
     "kind": "Journalism",
     "url": "https://grafa.com/en/news/australia/alliance-aviation-services-probes-cyber-incident"
+   },
+   {
+    "kind": "Journalism (Cyber Daily, Jake Nelson)",
+    "label": "Cyber Daily, Alliance Airlines staff and commercial data stolen in cyber attack, 18 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack"
    }
   ]
  },
@@ -5514,6 +5528,52 @@
     "label": "Guardian Australia, Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more, 20 Dec 2026",
     "tier": "secondary",
     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+   },
+   {
+    "kind": "Journalism (SBS News, Miles Proust; quotes the department's website notice)",
+    "label": "SBS News, Home Affairs takes some online services offline after 'cyber incident', 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-hearing-australia",
+  "org": "Hearing Australia",
+  "sector": "Health",
+  "country": "Australia",
+  "incident_date": "2026-12-11",
+  "date_reported": "2026-12-18",
+  "method": "Hearing Australia says it is responding to a cyber security incident identified on 11 Dec 2026 and is investigating with outside cyber security specialists and the ACSC. It has not said how it happened.",
+  "impact": "It is still working out what information was accessed and who may be affected, and will contact affected clients once confirmed. Hearing services continue as usual. The OAIC has been notified.",
+  "method_tier": "primary",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "The organisation's statement does not mention AI.",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 20 Dec 2026 by the scan; the statement was published 18 Dec and missed by earlier runs.",
+   "The statement's advice to clients to be wary of unexpected calls and emails is general scam advice, not a stated method, so HACS is not marked."
+  ],
+  "checked": "2026-12-20",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "Hearing Australia head office, Macquarie Park",
+  "location_lat": -33.7764,
+  "location_lon": 151.1236,
+  "location_note": "Mapped to Macquarie Park, Sydney, the head office; not checked against a source.",
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "Hearing Australia, Cyber security statement, 18 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.hearing.com.au/news-and-articles/cyber-security-statement_december-2026"
    }
   ]
  }
