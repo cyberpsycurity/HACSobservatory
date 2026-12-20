@@ -3150,11 +3150,18 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "AAP's 20 Dec wave story, which names this incident, says AI is widely blamed for the attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, Will Nicholas)",
+     "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    }
+   ]
   },
-  "checked": "2026-12-16",
+  "checked": "2026-12-20",
   "country": "Australia",
   "demo": true,
   "human": [],
@@ -3174,12 +3181,19 @@
     "label": "SmartCompany, Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler and more, 16 Dec 2026",
     "tier": "secondary",
     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+   },
+   {
+    "kind": "Journalism (AAP, Will Nicholas)",
+    "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
    }
   ],
   "caveats": [
    "Added 16 Dec 2026 by the scan; reported 16 Dec.",
    "Same Yotpo incident as TeamM8 and Mr Vitamins.",
-   "KMD Brands' customer email was seen only as quoted by SmartCompany (via Bay 93.9)."
+   "KMD Brands' customer email was seen only as quoted by SmartCompany (via Bay 93.9).",
+   "20 Dec 2026 scan: AI mentioned added from AAP's 20 Dec wave story (general AI comment, no link to this incident)."
   ],
   "location_city": "Torquay",
   "location_state": "VIC",
@@ -4650,18 +4664,26 @@
   "impact": "Kmart told customers late on 18 Dec that names, email addresses, order numbers and products bought were accessed; it says phone numbers, addresses, passwords, payment details and Kmart account information were not. Number affected not disclosed.",
   "method_tier": "secondary",
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "AAP's 20 Dec wave story, which names this incident, says AI is widely blamed for the attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, Will Nicholas)",
+     "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    }
+   ]
   },
   "human": [],
   "caveats": [
    "Added 19 Dec 2026 at the editor's request, before the scan reached it.",
    "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba, LSKD, SABA, JAG, Alpha-H, Huxbaby, Muscle Nation and P.E Nation.",
-   "Kmart's own notice was seen only as reported by ABC News. Its warning to be wary of emails claiming to be from Kmart or Yotpo is about scams that may follow, not how the breach happened, so HACS is not counted."
+   "Kmart's own notice was seen only as reported by ABC News. Its warning to be wary of emails claiming to be from Kmart or Yotpo is about scams that may follow, not how the breach happened, so HACS is not counted.",
+   "20 Dec 2026 scan: AI mentioned added from AAP's 20 Dec wave story (general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -4673,10 +4695,16 @@
   "location_note": "Mapped to Melbourne; Kmart's head office is in Mulgrave in Melbourne's south-east. Not checked against a source.",
   "sources": [
    {
+    "kind": "Journalism",
     "label": "ABC News, Retail giant Kmart caught up in Yotpo customer data breach, 19 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
     "tier": "secondary",
-    "kind": "Journalism"
+    "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+   },
+   {
+    "kind": "Journalism (AAP, Will Nicholas)",
+    "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
    }
   ]
  },
@@ -4900,16 +4928,24 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "AAP's 20 Dec wave story, which names this incident, says AI is widely blamed for the attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, Will Nicholas)",
+     "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    }
+   ]
   },
   "caveats": [
    "Added 19 Dec 2026 by the scan.",
    "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
-   "Bonds' own notice was not read; SmartCompany lists it among brands that told customers."
+   "Bonds' own notice was not read; SmartCompany lists it among brands that told customers.",
+   "20 Dec 2026 scan: AI mentioned added from AAP's 20 Dec wave story (general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "country": "Australia",
   "date_reported": "2026-12-17",
   "demo": true,
@@ -4934,6 +4970,12 @@
     "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
     "tier": "secondary",
     "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   },
+   {
+    "kind": "Journalism (AAP, Will Nicholas)",
+    "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
    }
   ],
   "wave": "au-dec-2026"
@@ -5187,17 +5229,25 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "AAP's 20 Dec wave story, which names this incident, says AI is widely blamed for the attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, Will Nicholas)",
+     "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    }
+   ]
   },
   "caveats": [
    "Added 19 Dec 2026 by the scan.",
    "Same Yotpo incident as Kmart, Beacon Lighting, KMD Brands, LSKD and others.",
    "Seen only as reported by SmartCompany, which quotes a David Jones spokesperson.",
-   "Separate from the David Jones customer system breach disclosed on 11 Dec, which has its own row. A David Jones spokesperson said Yotpo has secured its systems and says the incident is contained."
+   "Separate from the David Jones customer system breach disclosed on 11 Dec, which has its own row. A David Jones spokesperson said Yotpo has secured its systems and says the incident is contained.",
+   "20 Dec 2026 scan: AI mentioned added from AAP's 20 Dec wave story (general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "country": "Australia",
   "date_reported": "2026-12-18",
   "demo": true,
@@ -5222,6 +5272,12 @@
     "label": "SmartCompany, The list of Australian retailers caught up in the Yotpo cyber breach (updated), 18 Dec 2026",
     "tier": "secondary",
     "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more"
+   },
+   {
+    "kind": "Journalism (AAP, Will Nicholas)",
+    "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
    }
   ],
   "wave": "au-dec-2026"
@@ -5270,15 +5326,23 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "AAP's 20 Dec wave story, which names this incident, says AI is widely blamed for the attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, Will Nicholas)",
+     "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    }
+   ]
   },
   "caveats": [
    "Added 19 Dec 2026 by the scan.",
-   "Aldi declined to give further details, so the method is unknown. The same article covers the Yotpo breaches, but nothing links Aldi's incident to Yotpo."
+   "Aldi declined to give further details, so the method is unknown. The same article covers the Yotpo breaches, but nothing links Aldi's incident to Yotpo.",
+   "20 Dec 2026 scan: AI mentioned added from AAP's 20 Dec wave story (general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "country": "Australia",
   "date_reported": "2026-12-19",
   "demo": true,
@@ -5303,6 +5367,12 @@
     "label": "SBS News (AAP), Aldi confirms supplier system incident following Kmart cyberattack, 19 Dec 2026",
     "tier": "secondary",
     "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"
+   },
+   {
+    "kind": "Journalism (AAP, Will Nicholas)",
+    "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
    }
   ],
   "wave": "au-dec-2026"
@@ -5392,5 +5462,59 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "note": "AAP's 20 Dec story on this incident says AI is widely blamed for the wave of attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (AAP, Will Nicholas)",
+     "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+     "tier": "secondary",
+     "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 20 Dec 2026 by the scan; announced by the department on 20 Dec.",
+   "The department hasn't said how the incident happened or whether data was taken.",
+   "Guardian Australia's 20 Dec report (blocked to direct reading here) was seen only in a republished copy, which quotes the department's website notice."
+  ],
+  "checked": "2026-12-20",
+  "country": "Australia",
+  "date_reported": "2026-12-20",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-home-affairs",
+  "impact": "The department took some online forms and portals offline as a precaution while it investigates, and put alternative arrangements in place where possible. It described the affected systems as a limited number of non-core online services.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Canberra",
+  "location_lat": -35.2809,
+  "location_lon": 149.13,
+  "location_note": "Mapped to Canberra, the department's head office, not checked against a source.",
+  "location_place": "Department of Home Affairs, Canberra",
+  "location_state": "ACT",
+  "method": "A cyber incident affecting a limited number of non-core online services, per the department's notice. No method given; investigations continue.",
+  "method_tier": "secondary",
+  "org": "Department of Home Affairs",
+  "sector": "Government",
+  "wave": "au-dec-2026",
+  "sources": [
+   {
+    "kind": "Journalism (AAP, Will Nicholas)",
+    "label": "Yahoo News Australia (AAP), Federal department and Aldi on hackers' weekend hitlist, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/federal-department-aldi-hackers-weekend-012843273.html"
+   },
+   {
+    "kind": "Journalism (quotes the department's website notice)",
+    "label": "Guardian Australia, Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more, 20 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+   }
+  ]
  }
 ]
