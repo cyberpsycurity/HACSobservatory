@@ -5602,5 +5602,52 @@
     "url": "https://www.hearing.com.au/news-and-articles/cyber-security-statement_december-2026"
    }
   ]
+ },
+ {
+  "id": "2026-12-rolex-australia",
+  "org": "Rolex Australia",
+  "sector": "Retail",
+  "country": "Australia",
+  "date_reported": "2026-12-21",
+  "method": "Rolex Australia emailed customers that an unauthorised party accessed systems, some run from Geneva; Rolex SA told it of the breach in early December. It isolated systems, changed credentials and brought in outside specialists. It has not said how it happened.",
+  "impact": "Names, phone numbers, postal and email addresses and social media profiles may be involved; Rolex says passwords and banking details were not accessed and it has seen no sign of misuse. It has notified data protection authorities.",
+  "method_tier": "secondary",
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "note": "DMARGE's story on this incident says, as the writer's general view, that AI will make breaches like this worse. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (DMARGE, Luc Wiesman)",
+     "label": "DMARGE, Rolex Australia hit by data breach, 21 Dec 2026",
+     "tier": "secondary",
+     "url": "https://dmarge.com/watches/rolex-australia-data-breach"
+    }
+   ]
+  },
+  "human": [],
+  "caveats": [
+   "Added 21 Dec 2026 by the scan from DMARGE's report of the customer email; the email itself and Rolex's overseas notices were not read directly.",
+   "The article's warning to be wary of calls, texts or emails mentioning the breach is general scam advice, not a stated method, so HACS is not marked.",
+   "Rolex declined to say how many people are affected."
+  ],
+  "checked": "2026-12-21",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "Rolex Australia, Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney city centre for Rolex Australia's office; not checked against a source.",
+  "sources": [
+   {
+    "kind": "Journalism (DMARGE, Luc Wiesman)",
+    "label": "DMARGE, Rolex Australia hit by data breach, 21 Dec 2026",
+    "tier": "secondary",
+    "url": "https://dmarge.com/watches/rolex-australia-data-breach"
+   }
+  ]
  }
 ]
