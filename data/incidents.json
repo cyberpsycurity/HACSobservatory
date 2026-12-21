@@ -3679,16 +3679,25 @@
   "impact": "Moorup says data possibly involved includes full names, contact details (phone number, residential address or email address) and driver licence numbers. It says it has reported the incident to the OAIC, the Australian Cyber Security Centre and Victoria Police.",
   "method_tier": "primary",
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Information Age's 21 Dec round-up, which names this incident, reports Home Affairs and Cyber Security Minister Tony Burke acknowledging the role of the AI-driven ARTEX framework in recent attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "Information Age (ACS), Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank, 21 Dec 2026",
+     "tier": "secondary",
+     "url": "https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html"
+    }
+   ]
   },
   "human": [],
   "caveats": [
-   "Added 16 Dec 2026 from a customer notification email Moorup sent that day. No news coverage or public notice was found when it was added; a public source will be added when one appears."
+   "Added 16 Dec 2026 from a customer notification email Moorup sent that day. No news coverage or public notice was found when it was added; a public source will be added when one appears.",
+   "22 Dec 2026 scan: AI mentioned added from Information Age's 21 Dec round-up (minister's general AI comment, no link to this incident).",
+   "22 Dec 2026 scan: Information Age (21 Dec) adds a public source: about 10,000 Officeworks trade-in customers affected; names, contact details and driver licence or passport numbers exposed. No method given."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-22",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -3700,9 +3709,15 @@
   "location_note": "Mapped to Melbourne because Moorup reported the incident to Victoria Police; its head office address was not checked.",
   "sources": [
    {
+    "kind": "Company notice",
     "label": "Moorup customer notification email, 16 Dec 2026 (received by a reader; no public copy found)",
-    "tier": "primary",
-    "kind": "Company notice"
+    "tier": "primary"
+   },
+   {
+    "kind": "Journalism",
+    "label": "Information Age (ACS), Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank, 21 Dec 2026",
+    "tier": "secondary",
+    "url": "https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html"
    }
   ]
  },
@@ -4183,17 +4198,25 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Information Age's 21 Dec round-up, which names this incident, reports Home Affairs and Cyber Security Minister Tony Burke acknowledging the role of the AI-driven ARTEX framework in recent attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "Information Age (ACS), Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank, 21 Dec 2026",
+     "tier": "secondary",
+     "url": "https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html"
+    }
+   ]
   },
   "caveats": [
    "Added 17 Dec 2026 by the scan.",
    "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba and LSKD.",
-   "SABA's own notice was not read; ABC News lists it among the affected retailers. Neither ABC nor Yotpo gives a method, so neither AI nor HACS is counted.",
-   "An earlier scan held SABA back as unconfirmed; ABC's 17 Dec report names it."
+   "SABA's own notice was not read; ABC News lists it among the affected retailers. Neither ABC nor Yotpo gives a method, so HACS is not counted.",
+   "An earlier scan held SABA back as unconfirmed; ABC's 17 Dec report names it.",
+   "22 Dec 2026 scan: AI mentioned added from Information Age's 21 Dec round-up (minister's general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "country": "Australia",
   "date_reported": "2026-12-17",
   "demo": true,
@@ -4648,17 +4671,25 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "The Broker Daily, ABC and iTnews reports do not mention AI in connection with this incident.",
-   "sources": []
+   "mentioned": true,
+   "note": "Information Age's 21 Dec round-up, which names this incident, reports Home Affairs and Cyber Security Minister Tony Burke acknowledging the role of the AI-driven ARTEX framework in recent attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "Information Age (ACS), Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank, 21 Dec 2026",
+     "tier": "secondary",
+     "url": "https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html"
+    }
+   ]
   },
   "caveats": [
    "Added 18 Dec 2026 by the scan.",
    "Details first came from Broker Daily, which quotes a Simpology spokesperson, AMP Bank and Granite.",
    "19 Dec 2026 scan: ABC News and iTnews (both 18 Dec) added as sources. AMP Bank confirmed about 4,950 home loan customers affected; Simpology told iTnews data relating to one lender customer was retrieved. Neither report gives a method or mentions AI.",
-   "No method is given, so neither AI nor HACS is counted."
+   "No method is given, so HACS is not counted.",
+   "22 Dec 2026 scan: AI mentioned added from Information Age's 21 Dec round-up (minister's general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "country": "Australia",
   "date_reported": "2026-12-18",
   "demo": true,
@@ -4816,15 +4847,22 @@
   "demo": true,
   "date_reported": "2026-12-17",
   "incident_date": null,
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "method": "Officeworks says it was notified of a cyber security incident at Bazaarvoice, its customer reviews provider. No method given.",
   "method_tier": "primary",
   "impact": "Bazaarvoice advised that some reviewers' email addresses, customer-nominated nicknames and order IDs may have been accessed. No passwords, credit card or payment details. Number affected not disclosed.",
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Information Age's 21 Dec round-up, which names this incident, reports Home Affairs and Cyber Security Minister Tony Burke acknowledging the role of the AI-driven ARTEX framework in recent attacks. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism",
+     "label": "Information Age (ACS), Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank, 21 Dec 2026",
+     "tier": "secondary",
+     "url": "https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html"
+    }
+   ]
   },
   "human": [],
   "sources": [
@@ -4839,7 +4877,8 @@
    "Added 19 Dec 2026 by the scan. The notice is undated; date_reported is when a tracker first saw it (17 Dec).",
    "Same Bazaarvoice incident as Bondi Sands, Miele and Designer Appliances. Separate from the Moorup trade-in incident.",
    "The notice's scam warning is advice to customers, not the attack method.",
-   "ABC's 19 Dec headline also names Officeworks; that copy of the article could not be read."
+   "ABC's 19 Dec headline also names Officeworks; that copy of the article could not be read.",
+   "22 Dec 2026 scan: AI mentioned added from Information Age's 21 Dec round-up (minister's general AI comment, no link to this incident)."
   ],
   "location_basis": "HQ",
   "location_city": "Melbourne",
