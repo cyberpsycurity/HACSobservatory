@@ -961,16 +961,24 @@
    }
   ],
   "caveats": [
-   "Only press reporting found; no company statement opened."
+   "Only press reporting found; no company statement opened.",
+   "21 Dec 2026 scan: AI mentioned added from Bloomberg's 18 Dec Yotpo story (minister's general AI comment, no link to this incident)."
   ],
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Bloomberg's 18 Dec story on the Yotpo breach, which names this brand, quotes Cyber Security Minister Tony Burke saying AI-powered tools were behind some of the largest breaches. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (Bloomberg, Angus Whitley, via The Star)",
+     "label": "The Star (Bloomberg), How one obscure hack compromised long list of Australian brands, 18 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/how-one-obscure-hack-compromised-long-list-of-australian-brands"
+    }
+   ]
   },
   "human": [],
-  "checked": "2026-12-12",
+  "checked": "2026-12-21",
   "demo": true,
   "wave": "au-dec-2026",
   "location_city": "Sydney",
@@ -3769,18 +3777,26 @@
   "impact": "Sportscraft told customers on 16 Dec that names, email addresses and phone numbers were affected, and that payment details and home addresses were not. SABA and Alpha-H are reported to be affected too, but this was not confirmed by either brand in what was read.",
   "method_tier": "secondary",
   "ai": {
-   "mentioned": false,
    "confirmed": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Bloomberg's 18 Dec story on the Yotpo breach, which names this brand, quotes Cyber Security Minister Tony Burke saying AI-powered tools were behind some of the largest breaches. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (Bloomberg, Angus Whitley, via The Star)",
+     "label": "The Star (Bloomberg), How one obscure hack compromised long list of Australian brands, 18 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/how-one-obscure-hack-compromised-long-list-of-australian-brands"
+    }
+   ]
   },
   "human": [],
   "caveats": [
    "Added 16 Dec 2026 by the scan.",
    "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands and Antler.",
-   "Sportscraft's customer email was seen only as quoted by Ragtrader and the South Western Times. Its warning to watch for phishing is about scams that may follow, not how the breach happened, so HACS is not counted."
+   "Sportscraft's customer email was seen only as quoted by Ragtrader and the South Western Times. Its warning to watch for phishing is about scams that may follow, not how the breach happened, so HACS is not counted.",
+   "21 Dec 2026 scan: AI mentioned added from Bloomberg's 18 Dec Yotpo story (minister's general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-21",
   "demo": true,
   "wave": "au-dec-2026",
   "location_basis": "HQ",
@@ -4112,16 +4128,24 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Bloomberg's 18 Dec story on the Yotpo breach, which names this brand, quotes Cyber Security Minister Tony Burke saying AI-powered tools were behind some of the largest breaches. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (Bloomberg, Angus Whitley, via The Star)",
+     "label": "The Star (Bloomberg), How one obscure hack compromised long list of Australian brands, 18 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/how-one-obscure-hack-compromised-long-list-of-australian-brands"
+    }
+   ]
   },
   "caveats": [
    "Added 17 Dec 2026 by the scan.",
    "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock and Decjuba.",
-   "LSKD's own notice was not read; details come from SmartCompany and a breach tracker that cites Yotpo's notice. Neither gives a method, so neither AI nor HACS is counted."
+   "LSKD's own notice was not read; details come from SmartCompany and a breach tracker that cites Yotpo's notice. Neither gives a method, so neither AI nor HACS is counted.",
+   "21 Dec 2026 scan: AI mentioned added from Bloomberg's 18 Dec Yotpo story (minister's general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "country": "Australia",
   "date_reported": "2026-12-16",
   "demo": true,
@@ -4396,16 +4420,24 @@
  {
   "ai": {
    "confirmed": false,
-   "mentioned": false,
-   "note": "",
-   "sources": []
+   "mentioned": true,
+   "note": "Bloomberg's 18 Dec story on the Yotpo breach, which names this brand, quotes Cyber Security Minister Tony Burke saying AI-powered tools were behind some of the largest breaches. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (Bloomberg, Angus Whitley, via The Star)",
+     "label": "The Star (Bloomberg), How one obscure hack compromised long list of Australian brands, 18 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/how-one-obscure-hack-compromised-long-list-of-australian-brands"
+    }
+   ]
   },
   "caveats": [
    "Added 17 Dec 2026 by the scan.",
    "Same Yotpo incident as TeamM8, Mr Vitamins, Purebaby, KMD Brands, Antler, Sportscraft, Quad Lock, Decjuba, LSKD, SABA, JAG and Alpha-H.",
-   "P.E Nation's own notice was not read; SBS News names it among the brands identified. Neither SBS nor Yotpo gives a method, so neither AI nor HACS is counted."
+   "P.E Nation's own notice was not read; SBS News names it among the brands identified. Neither SBS nor Yotpo gives a method, so neither AI nor HACS is counted.",
+   "21 Dec 2026 scan: AI mentioned added from Bloomberg's 18 Dec Yotpo story (minister's general AI comment, no link to this incident)."
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "country": "Australia",
   "date_reported": "2026-12-17",
   "demo": true,
