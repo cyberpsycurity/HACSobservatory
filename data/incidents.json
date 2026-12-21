@@ -5649,5 +5649,45 @@
     "url": "https://dmarge.com/watches/rolex-australia-data-breach"
    }
   ]
+ },
+ {
+  "id": "2026-12-guess-australia",
+  "org": "GUESS Australia (Signal Brands Australia)",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-21",
+  "method": "Signal Brands, which runs the GUESS Australia online store, told customers that a third-party provider of its product review, loyalty and SMS features said on 10 Dec it suspected a compromise, and on 13 Dec confirmed an unauthorised third party had accessed its systems and downloaded customer data. The provider is not named and no method is given.",
+  "impact": "Full names, email addresses, phone numbers and order information (order number, date and products) may have been accessed. Signal Brands says no payment or banking details, passwords, physical addresses or ID documents were involved. It reissued access keys, reconnected email and returns integrations, is enabling two-factor authentication, and is notifying the Australian and New Zealand privacy regulators.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 21 Dec 2026 from a customer notification email GUESS Australia sent that day. No news coverage or public notice was found when it was added; a public source will be added when one appears.",
+   "The provider's description (reviews, loyalty, SMS) fits the Yotpo breach behind other retailers on this tracker, but the notice does not name it.",
+   "The notice's warning about phishing and scam calls is general advice to customers, not a stated method, so HACS is not marked."
+  ],
+  "checked": "2026-12-21",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "Alexandria, Sydney",
+  "location_lat": -33.9045,
+  "location_lon": 151.194,
+  "location_note": "Mapped to Signal Brands' Alexandria address given in the notice.",
+  "sources": [
+   {
+    "label": "GUESS Australia (Signal Brands) customer notification email, 21 Dec 2026 (received by a reader; no public copy found)",
+    "tier": "primary",
+    "kind": "Company notice"
+   }
+  ]
  }
 ]
