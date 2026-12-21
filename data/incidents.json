@@ -5762,5 +5762,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 21 Dec 2026 by the scan; earlier scans had missed it. Based on The Nightly's list, which quotes San Churro's email to its el Social members; the email itself wasn't read directly.",
+   "The Nightly's list mentions phishing and social engineering only for other organisations, not this one, so HACS is not marked.",
+   "Provider not named; not stated to be linked to the Yotpo breach."
+  ],
+  "checked": "2026-12-21",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-san-churro",
+  "impact": "Basic contact and profile details of members of its el Social loyalty program, as San Churro believes. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne city centre, where the chain started; head office address not checked.",
+  "location_place": "San Churro, Melbourne",
+  "location_state": "VIC",
+  "method": "San Churro told el Social loyalty members by email that an unauthorised person accessed some data. It has not said how it happened.",
+  "method_tier": "secondary",
+  "org": "San Churro",
+  "sector": "Hospitality",
+  "sources": [
+   {
+    "kind": "Journalism (The Nightly, Angela Connell)",
+    "label": "The Nightly, Listed: Every Australian business hacked in the last six months, updated list (San Churro entry dated 17 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
