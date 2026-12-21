@@ -5517,9 +5517,10 @@
   },
   "caveats": [
    "Added 20 Dec 2026 by the scan; disclosed to clients 17 Dec.",
-   "Isentia hasn't said how the access happened or whether client information was taken."
+   "Isentia hasn't said how the access happened or whether client information was taken.",
+   "22 Dec 2026: parent Pulsar Group's 21 Dec market statement says the incident is contained and MediaPortal access is expected back within about 36 hours; no method given. Only an excerpt was readable."
   ],
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "country": "Australia",
   "date_reported": "2026-12-17",
   "demo": true,
@@ -5544,6 +5545,12 @@
     "label": "Mumbrella, Isentia shuts down platform after cyber breach, 17 Dec 2026",
     "tier": "secondary",
     "url": "https://mumbrella.com.au/isentia-shuts-down-platform-after-cyber-breach-948719"
+   },
+   {
+    "kind": "Official statement (parent company's market announcement, via Reuters)",
+    "label": "Pulsar Group plc, Update on Isentia services in ANZ, 21 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU1736Ia:0-reg-pulsar-group-plc-update-on-isentia-services-in-anz/"
    }
   ],
   "wave": "au-dec-2026"
@@ -5839,6 +5846,52 @@
     "label": "The Nightly, Listed: Every Australian business hacked in the last six months, updated list (San Churro entry dated 17 Dec 2026)",
     "tier": "secondary",
     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 22 Dec 2026 by the scan from Dicker Data's own update (21 Dec) and ARN's report.",
+   "Stolen credentials are the stated way in, but neither source says how they were stolen, so HACS is not marked."
+  ],
+  "checked": "2026-12-22",
+  "country": "Australia",
+  "date_reported": "2026-12-21",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-dicker-data",
+  "impact": "57 Microsoft tenancies managed by 48 partners were targeted and several accessed. Dicker Data says it has found no evidence so far that data was stolen or lost.",
+  "incident_date": "2026-12-19",
+  "location_basis": "HQ",
+  "location_city": "Kurnell",
+  "location_lat": -34.0105,
+  "location_lon": 151.2046,
+  "location_note": "Mapped to Kurnell, Sydney, Dicker Data's head office, not checked against a source.",
+  "location_place": "Dicker Data, Kurnell, Sydney",
+  "location_state": "NSW",
+  "method": "An unauthorised party used stolen credentials to sign in to the environments Dicker Data uses to manage partners' Microsoft cloud services on 19 and 20 Dec, got past multi-factor authentication with Temporary Access Passes, then created accounts, gave them admin rights and reset user passwords in affected tenancies. Investigation continuing.",
+  "method_tier": "primary",
+  "org": "Dicker Data",
+  "sector": "IT distribution",
+  "sources": [
+   {
+    "kind": "Official statement (company's own website)",
+    "label": "Dicker Data, Cyber Security Incident Update, 21 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+   },
+   {
+    "kind": "Journalism",
+    "label": "ARN, Dicker Data's Microsoft CSP management environments breached, 21 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
    }
   ],
   "wave": "au-dec-2026"
