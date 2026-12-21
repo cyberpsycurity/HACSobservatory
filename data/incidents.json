@@ -5721,5 +5721,46 @@
     "kind": "Company notice"
    }
   ]
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 21 Dec 2026 by the scan from SmartCompany's report of Redcat's customer email; the email itself wasn't read directly.",
+   "Redcat's warning to be wary of unexpected emails, texts or calls is general advice to customers, not a stated method, so HACS is not marked.",
+   "Not stated to be linked to the Yotpo breach."
+  ],
+  "checked": "2026-12-21",
+  "country": "Australia",
+  "date_reported": "2026-12-21",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-redcat",
+  "impact": "Customers' names, email addresses and phone numbers. Number affected not disclosed. Redcat says it has found no evidence the information has been misused, published or shared. Its listed clients include Nando's, Boost Juice, Grill'd, Chatime, Schnitz, Gong cha, Noodle Box and PappaRich; which brands' customers are affected is not yet clear.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8297,
+  "location_lon": 144.993,
+  "location_note": "Mapped to Cremorne, Melbourne, the address CB Insights lists for Redcat.",
+  "location_place": "Redcat, Cremorne, Melbourne",
+  "location_state": "VIC",
+  "method": "Redcat, which runs loyalty programs and other technology for food and drink chains, told affected customers by email that it found improper activity on its internal technology systems in late November and moved to contain it. It has not said how it happened, whether data was taken or whether an outside party accessed it.",
+  "method_tier": "secondary",
+  "org": "Redcat",
+  "sector": "Hospitality technology",
+  "sources": [
+   {
+    "kind": "Journalism (SmartCompany, Mrinaal Datt)",
+    "label": "SmartCompany, Redcat: Cyber breach at company behind major Aussie food chains' loyalty programs, 21 Dec 2026",
+    "tier": "secondary",
+    "url": "https://smartcompany.com.au/exclusive/redcat-cyber-breach-major-aussie-food-chains-loyalty-programs"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
