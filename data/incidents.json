@@ -5580,9 +5580,10 @@
    "The department hasn't said how the incident happened or whether data was taken.",
    "Guardian Australia's 20 Dec report (blocked to direct reading here) was seen only in a republished copy, which quotes the department's website notice.",
    "20 Dec evening scan: ABC, Reuters and BBC reports carry only the department's notice; no method, data or restoration detail yet. An outside expert's speculation in the ABC story is recorded under AI as mentioned only.",
-   "21 Dec morning scan: the department's updated notice, quoted by Euronews (via Yahoo News Australia) and ANI (via The Tribune), says it found and contained the incident through its own monitoring, in a public-facing system supporting a discrete business function. The department's own page wasn't read directly. ABC's 21 Dec coverage says there is still no confirmation of which services were hit."
+   "21 Dec morning scan: the department's updated notice, quoted by Euronews (via Yahoo News Australia) and ANI (via The Tribune), says it found and contained the incident through its own monitoring, in a public-facing system supporting a discrete business function. The department's own page wasn't read directly. ABC's 21 Dec coverage says there is still no confirmation of which services were hit.",
+   "22 Dec afternoon scan: Region Canberra (22 Dec) reports Assistant Treasurer Daniel Mulino telling ABC News Breakfast on 21 Dec that the department's core activities remained secure, with limited information so far. Still no method, data, restoration or attribution detail."
   ],
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "country": "Australia",
   "date_reported": "2026-12-20",
   "demo": true,
@@ -5637,6 +5638,12 @@
     "label": "The Tribune (ANI), Australia's Home Affairs dept hit by cyber incident as portals go offline, 20 Dec 2026",
     "tier": "secondary",
     "url": "https://www.tribuneindia.com/news/world/australias-home-affairs-dept-hit-by-cyber-incident-as-portals-go-offline-amid-wider-breach-wave"
+   },
+   {
+    "kind": "Journalism (Region Canberra, Chris Johnson; reports minister's ABC interview and the department's notice)",
+    "label": "Region Canberra, Home Affairs hacked while monitoring cyber security across the country, 22 Dec 2026",
+    "tier": "secondary",
+    "url": "https://region.com.au/home-affairs-hacked-while-monitoring-cyber-security-across-the-country/1026326/"
    }
   ],
   "wave": "au-dec-2026"
