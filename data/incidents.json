@@ -5895,5 +5895,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 22 Dec 2026 by the scan. Based on Chris Lynch Media's 21 Dec report, which quotes PHE International and a customer's email and cites Guardian Australia; the company's notice and the Guardian story were not read directly.",
+   "Phishing appears only as advice to customers, not as the cause, so HACS is not marked.",
+   "Provider not named; not stated to be linked to the Yotpo breach."
+  ],
+  "checked": "2026-12-22",
+  "country": "Australia",
+  "date_reported": "2026-12-21",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-wild-secrets",
+  "impact": "Personal information of some customers stolen. Depending on the notice, email addresses, and for some customers purchase histories, addresses, dates of birth and partial card details. Number affected not disclosed.",
+  "incident_date": "2026-12-11",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne city centre; PHE International's job listings place it in Abbotsford, Victoria.",
+  "location_place": "PHE International, Melbourne",
+  "location_state": "VIC",
+  "method": "PHE International, owner of Wild Secrets and Wild Secrets Lingerie, says it learned on 11 Dec that some customers' personal information was stolen. It has started a forensic investigation and reported to the OAIC. It has not said how it happened.",
+  "method_tier": "secondary",
+  "org": "Wild Secrets (PHE International)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism (Chris Lynch Media)",
+    "label": "Chris Lynch Media, Online sex store latest retailer to be hacked, 21 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.chrislynchmedia.com/news-items/online-sex-store-latest-retailer-to-be-hacked/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
