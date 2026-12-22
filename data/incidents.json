@@ -6067,5 +6067,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 23 Dec 2026 by the scan.",
+   "Based on Intelligent CIO's 22 Dec report, which quotes a Queensland Health spokesperson (via The Courier-Mail) and Health Minister Tim Nicholls. Queensland Health's own notice was not found when it was added.",
+   "The incident was at a third-party supplier's platform, not the Queensland Health network. No method given, so neither AI nor HACS is marked.",
+   "Guardian Australia's 22 Dec story on it could not be read here; it may carry a general AI line for the wave. Not counted until read."
+  ],
+  "checked": "2026-12-23",
+  "country": "Australia",
+  "date_reported": "2026-12-22",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-queensland-health-maple",
+  "impact": "Preliminary figures: 28,965 individuals and 6,841 businesses. Names, dates of birth, addresses, phone numbers, email addresses and licence details. Queensland Health says no patient or clinical records were accessed.",
+  "incident_date": "2026-12-07",
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_lat": -27.4698,
+  "location_lon": 153.0251,
+  "location_note": "Mapped to Brisbane, Queensland Health's head office. Not checked against a source.",
+  "location_place": "Queensland Health, Brisbane",
+  "location_state": "QLD",
+  "method": "An unauthorised user got into MAPLE, a licensing and regulatory compliance platform run by an unnamed third-party provider, between 7 and 10 December. Queensland Health says there is no evidence its own network was breached. No method given.",
+  "method_tier": "secondary",
+  "org": "Queensland Health (MAPLE licensing platform)",
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Journalism (quotes Queensland Health spokesperson via The Courier-Mail)",
+    "label": "Intelligent CIO, Queensland Health confirms data breach affecting nearly 29,000 individuals, 22 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
