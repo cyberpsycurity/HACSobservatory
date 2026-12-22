@@ -5984,5 +5984,46 @@
   "location_place": "Amana Living, Perth",
   "location_state": "WA",
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 22 Dec 2026 by the scan. Earlier scans missed it.",
+   "Based on I.AM.GIA's own website notice (17 Dec 2026). Same Yotpo incident as the other Yotpo-linked brands.",
+   "The notice gives no method, so neither AI nor HACS is counted."
+  ],
+  "checked": "2026-12-22",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-i-am-gia",
+  "impact": "Where held, names, email addresses, phone numbers, postal addresses, countries and order and product details may be involved. Yotpo has not indicated that passwords or card details were involved. I.AM.GIA has notified the OAIC and is contacting affected customers. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Richmond",
+  "location_lat": -37.823,
+  "location_lon": 144.998,
+  "location_note": "Mapped to Richmond, Melbourne, the suburb given in the company's notice.",
+  "location_place": "I.AM.GIA, Richmond",
+  "location_state": "VIC",
+  "method": "An unauthorised party got into one of Yotpo's internal systems and downloaded data, including data about I.AM.GIA's stores. Yotpo, a former marketing messaging provider, told I.AM.GIA on 13 Dec 2026. The company says its own website and systems were not involved. No method given.",
+  "method_tier": "primary",
+  "org": "I.AM.GIA (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "I.AM.GIA, Notice of a data breach affecting customer information, 17 Dec 2026",
+    "tier": "primary",
+    "url": "https://iamgia.com/pages/security"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
