@@ -6109,5 +6109,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 23 Dec 2026 by the scan.",
+   "Based on IKEA Australia's own newsroom notice (21 Dec 2026), reported by SmartCompany on 22 Dec. Same Yotpo incident as the other Yotpo-linked brands.",
+   "The notice gives no method, so neither AI nor HACS is counted. Its warning to customers about emails impersonating IKEA is about follow-on scams, not how the breach happened."
+  ],
+  "checked": "2026-12-23",
+  "country": "Australia",
+  "date_reported": "2026-12-21",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-ikea-australia-yotpo",
+  "impact": "Customers who submitted a review for an IKEA product in 2024 or earlier may be affected. IKEA has not said which types of data or how many customers. IKEA says its own systems were not affected.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney city centre; the notice gives no location.",
+  "location_place": "IKEA Australia, Sydney",
+  "location_state": "NSW",
+  "method": "A data breach in the systems of Yotpo, the third-party provider that manages IKEA's customer ratings and reviews. Some IKEA customer data was accessed and downloaded from Yotpo's systems without authorisation. No method given.",
+  "method_tier": "primary",
+  "org": "IKEA Australia (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "IKEA Australia, Yotpo data security incident and IKEA Australia, 21 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/"
+   },
+   {
+    "kind": "News",
+    "label": "SmartCompany, IKEA joins Kmart, David Jones and more in Yotpo cyber breach, 22 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.smartcompany.com.au/information-technology/ikea-australia-kmart-david-jones-yotpo-cyber-breach/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
