@@ -5943,5 +5943,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-amana-living",
+  "org": "Amana Living",
+  "sector": "Aged care",
+  "country": "Australia",
+  "incident_date": "2026-12-11",
+  "date_reported": "2026-12-18",
+  "method": "Amana Living says an outside third party got unauthorised access to a computer system on 11 Dec 2026 and copied a limited amount of information. It says the access has been stopped, it engaged outside cyber specialists, and it notified the ASD and the OAIC. It has not said how it happened.",
+  "method_tier": "primary",
+  "impact": "Amana Living says personal information of a small number of people was copied. It is aware of threats to publish the information and says claims about how much was taken don't match its investigation so far. Affected people will be contacted directly. Type of data not stated.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "Amana Living, Statement regarding recent cyber security incident, 18 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.amanaliving.com.au/about-us/news-and-events/cyber-security-incident"
+   }
+  ],
+  "caveats": [
+   "Added 22 Dec 2026 by the scan. Earlier scans missed it; a tracker listed it under 18 Dec.",
+   "Based on Amana Living's own website statement (18 Dec 2026). No news coverage was found when it was added.",
+   "The statement gives no method, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-22",
+  "demo": true,
+  "location_basis": "HQ",
+  "location_city": "Perth",
+  "location_lat": -31.9523,
+  "location_lon": 115.8613,
+  "location_note": "Mapped to Perth city centre as the Western Australian Anglican aged care provider's home city; head office address not checked against a source.",
+  "location_place": "Amana Living, Perth",
+  "location_state": "WA",
+  "wave": "au-dec-2026"
  }
 ]
