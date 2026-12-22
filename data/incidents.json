@@ -6025,5 +6025,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 22 Dec 2026 by the scan.",
+   "Based on Reuters' report of nib's statement (22 Dec 2026), read as syndicated by US radio station sites; nib's own ASX or website statement was not found when it was added.",
+   "Separate from the nib Travel (World Nomads) incident already on the list; nib calls these two new incidents discrete and isolated.",
+   "Covers two incidents nib announced together: its own document storage system, and a third-party provider's ticketing system affecting GU Health. The statement gives no method, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-22",
+  "country": "Australia",
+  "date_reported": "2026-12-22",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-nib-group-member-data",
+  "impact": "About 60,000 policyholders' 2020 to 2021 member data (names, dates of birth, customer numbers, contact details) and some corporate records. Separately, fewer than 50 GU Health policyholders, with claims or banking information for a few.",
+  "incident_date": "",
+  "location_basis": "HQ",
+  "location_city": "Newcastle",
+  "location_lat": -32.9283,
+  "location_lon": 151.7817,
+  "location_note": "Mapped to nib's home city, Newcastle NSW. Not checked against a source.",
+  "location_place": "nib head office, Newcastle",
+  "location_state": "NSW",
+  "method": "nib says someone got unauthorised access to an internal document storage system, and that a third-party technology provider's legacy ticketing system used for GU Health had a separate cyber incident. It says both are contained and it has added controls. It has not said how either happened.",
+  "method_tier": "secondary",
+  "org": "nib Group (member data and GU Health)",
+  "sector": "Insurance",
+  "sources": [
+   {
+    "kind": "Company statement reported by journalism",
+    "label": "Reuters, Australian insurer nib probes unauthorised access to member data (via WSAU), 22 Dec 2026",
+    "tier": "secondary",
+    "url": "https://wsau.com/2026/12/22/australian-insurer-nib-probes-unauthorised-access-to-member-data/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
