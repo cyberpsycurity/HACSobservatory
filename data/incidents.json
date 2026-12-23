@@ -5471,15 +5471,15 @@
   },
   "caveats": [
    "Added 19 Dec 2026 by the scan.",
-   "Golf Australia hasn't said how it happened or whether personal information was taken. Its warning to watch for emails asking for passwords is general advice, not a link to the cause, so HACS is not recorded."
+   "Updated 23 Dec 2026: Golf Australia's 22 Dec findings name MiClub's connection credentials as the way in, but not how they were obtained, so HACS is still not recorded. Its earlier warning to watch for emails asking for passwords is general advice, not a link to the cause."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-23",
   "country": "Australia",
   "date_reported": "2026-12-19",
   "demo": true,
   "human": [],
   "id": "2026-12-golf-australia",
-  "impact": "Golf Australia switched off all third-party club software connections to its GA CONNECT handicapping and membership platform on the evening of 18 Dec. Scores from affected clubs can't be processed for handicaps, and club administrators were asked to change their CONNECT passwords. Whether personal data was accessed is not yet known.",
+  "impact": "Data on 4,405 golfers across 38 clubs and facilities was accessed: names, email addresses and dates of birth, and home addresses in an extremely small number of cases. No passwords, payment or financial details were accessed, Golf Australia says. All third-party club software connections to GA CONNECT stay suspended, disrupting handicapping and scoring; affected golfers are being contacted and the OAIC notified.",
   "incident_date": "2026-12-18",
   "location_basis": "HQ",
   "location_city": "Melbourne",
@@ -5488,7 +5488,7 @@
   "location_note": "Mapped to Melbourne, Golf Australia's head office, not checked against a source.",
   "location_place": "Golf Australia, Melbourne",
   "location_state": "VIC",
-  "method": "Unauthorised activity involving one licensed third-party club software provider connected to GA CONNECT. No method given; investigation under way with the provider and technology partner DotGolf.",
+  "method": "Golf Australia's preliminary findings say cyber criminals used MiClub's connection credentials to get into GA CONNECT through MiClub's connection to the system. How those credentials were obtained is not stated. Detected on the evening of 18 Dec.",
   "method_tier": "secondary",
   "org": "Golf Australia",
   "sector": "Leisure",
@@ -5504,6 +5504,12 @@
     "label": "Golf Australia Magazine, Golf Australia CONNECT update: third-party connections remain offline, 19 Dec 2026",
     "tier": "secondary",
     "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211"
+   },
+   {
+    "kind": "Journalism (quotes Golf Australia's findings)",
+    "label": "Australian Golf Digest, Golf Australia cyber attack: MiClub identified as entry point in breach affecting more than 4,400 golfers, 22 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.australiangolfdigest.com.au/golf-australia-cyber-attack-miclub-identified-as-entry-point-in-breach-affecting-more-than-4400-golfers/"
    }
   ],
   "wave": "au-dec-2026"
