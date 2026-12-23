@@ -6339,5 +6339,94 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "note": "The same ABC live blog of 23 Dec reports Cyber Security Minister Tony Burke saying attacks this year have been supercharged by criminal gangs using ARTEX, an AI-based tool. Nobody links AI to this incident.",
+   "sources": [
+    {
+     "kind": "Journalism (ABC News business live blog, Adelaide Miller; quotes Petbarn's email to customers)",
+     "label": "ABC News, ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar: as it happened (Petbarn entry, 3:10pm AEDT), 23 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the ABC's 23 Dec live blog, which quotes Petbarn's email to customers. Petbarn's own notice was not found online.",
+   "Petbarn hasn't said how the access happened, so HACS is not marked. AI is mentioned only through the minister's general comment in the same live blog."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-petbarn",
+  "impact": "Petbarn says contact details, order details, IP addresses, gender, date of birth, payment method or provider and incomplete payment details may have been accessed. It says full card numbers, card security codes and PayPal passwords were not, and its online and in-store systems run as normal. Number affected not disclosed.",
+  "incident_date": "2026-12-18",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney, where Petbarn's parent Greencross has its head office. Not checked against a source.",
+  "location_place": "Petbarn (Greencross) head office, Sydney",
+  "location_state": "NSW",
+  "method": "Petbarn says it detected unauthorised access to a single customer database between 18 and 19 December, blocked the access path and secured the database. No method given; a forensic investigation is under way.",
+  "method_tier": "secondary",
+  "org": "Petbarn",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism (ABC News business live blog, Adelaide Miller; quotes Petbarn's email to customers)",
+    "label": "ABC News, ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar: as it happened (Petbarn entry, 3:10pm AEDT), 23 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on The Nightly's list (updated 22 Dec), which says Fantastic Furniture emailed customers about the Yotpo breach on 22 Dec. Fantastic Furniture's own notice was not found online.",
+   "Same Yotpo incident as the other Yotpo brands. No method given, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-22",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-fantastic-furniture-yotpo",
+  "impact": "As reported: names, email addresses, order details and products purchased. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney, Fantastic Furniture's head office. Not checked against a source.",
+  "location_place": "Fantastic Furniture head office, Sydney",
+  "location_state": "NSW",
+  "method": "Fantastic Furniture told customers their details were exposed in a breach at Yotpo, its third-party reviews and marketing provider. No method given.",
+  "method_tier": "secondary",
+  "org": "Fantastic Furniture (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "The Nightly, list of Australian businesses targeted by hacks (Fantastic Furniture entry, updated 22 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
