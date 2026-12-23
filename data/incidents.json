@@ -6156,5 +6156,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 23 Dec 2026 by the scan.",
+   "Based on the ACT Courts and Tribunal's own information alert of 22 Dec. Epiq's own statement was not found.",
+   "No method given, so neither AI nor HACS is marked. The Canberra Times report (22 Dec) is paywalled and was not read; it may carry a general AI line for the wave."
+  ],
+  "checked": "2026-12-23",
+  "country": "Australia",
+  "date_reported": "2026-12-22",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-act-courts-epiq",
+  "impact": "Unknown which matters were accessed. Matters from 2025 on are unaffected; an extremely limited number from 2018 to 2024 may be, with the most from 2001 to 2008, 2011 and 2013. Transcripts may hold personal or sensitive information. ACT Courts' own websites and systems were not affected.",
+  "incident_date": "2026-12-14",
+  "location_basis": "HQ",
+  "location_city": "Canberra",
+  "location_lat": -35.2809,
+  "location_lon": 149.13,
+  "location_note": "Mapped to Canberra, seat of the ACT Courts and Tribunal. Not checked against a source.",
+  "location_place": "ACT Courts and Tribunal, Canberra",
+  "location_state": "ACT",
+  "method": "Epiq, the courts' transcription provider, reported that an unauthorised third party got into file servers supporting some of its Australian transcription services, which held ACT court files. The courts were told on 14 December. Epiq says the incident is contained. No method given.",
+  "method_tier": "primary",
+  "org": "ACT Courts and Tribunal (Epiq Australia transcripts)",
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "ACT Courts and Tribunal, information alert, 22 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.courts.act.gov.au/about-the-courts/news/actct-info-alert"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
