@@ -6286,5 +6286,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 23 Dec 2026 by the scan.",
+   "Based on ALEXANDRA's own website notice about the Yotpo breach; the page gives no publish date. The Nightly's list of December breaches also names ALEXANDRA Australia among Yotpo-linked brands. Same Yotpo incident as the other Yotpo-linked brands.",
+   "The notice gives no method, so neither AI nor HACS is counted. Its warning about scam emails, texts or calls posing as the brand is about follow-on scams, not how the breach happened."
+  ],
+  "checked": "2026-12-23",
+  "country": "Australia",
+  "date_reported": "2026-12-21",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-alexandra-australia-yotpo",
+  "impact": "Some customers' names, email addresses, phone numbers and past order details (order numbers, dates, products). ALEXANDRA says no payment card details or passwords were involved, and its own website and store were not affected.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Gold Coast",
+  "location_lat": -28.0167,
+  "location_lon": 153.4,
+  "location_note": "Mapped to the Gold Coast, where the label says it is based.",
+  "location_place": "ALEXANDRA, Gold Coast",
+  "location_state": "QLD",
+  "method": "A data breach in the systems of Yotpo, the third-party provider that runs ALEXANDRA's product reviews and rewards program. An unauthorised third party accessed a Yotpo internal system and downloaded data. Yotpo told ALEXANDRA on 10 Dec and confirmed the download on 12 Dec. No method given.",
+  "method_tier": "primary",
+  "org": "ALEXANDRA (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Organisation notice",
+    "label": "ALEXANDRA, Important notice about the Yotpo data breach",
+    "tier": "primary",
+    "url": "https://alexandraaustralia.com/pages/yotpo-data-notice"
+   },
+   {
+    "kind": "News",
+    "label": "The Nightly, Listed: Every Australian business, charity and agency hit in December's cyberattack wave (updated 22 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
