@@ -6469,5 +6469,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the union's own website notice, which has no date. A breach tracker says the site and portal have been offline since 17 Dec and first listed the notice on 23 Dec; that date is not checked against a primary source. No media report found yet.",
+   "No method given, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-australian-services-union",
+  "impact": "The union took its website and membership portal offline as a precaution. Data involved and number affected not stated.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne, where the union's national office is. Not checked against a source.",
+  "location_place": "Australian Services Union, Melbourne",
+  "location_state": "VIC",
+  "method": "The union says it is investigating a recent cyber incident and has taken its website and membership portal offline as a precaution. No method given.",
+  "method_tier": "primary",
+  "org": "Australian Services Union (ASU)",
+  "sector": "Union / not-for-profit",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Australian Services Union website notice (undated), read 24 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.asu.com.au/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
