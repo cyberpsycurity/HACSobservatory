@@ -6428,5 +6428,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the Queensland Government's own cyber response update (last updated 23 Dec 2026, 5.45pm), which says only that Nous Group advised Queensland Health of a data breach and that investigations are ongoing. No media report found yet.",
+   "Separate from the MAPLE platform incident. No method given, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-queensland-health-nous",
+  "impact": "Not disclosed. Data involved and number affected not stated.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_lat": -27.4698,
+  "location_lon": 153.0251,
+  "location_note": "Mapped to Brisbane, Queensland Health's head office. Not checked against a source.",
+  "location_place": "Queensland Health, Brisbane",
+  "location_state": "QLD",
+  "method": "Nous Group, a third-party consultancy, advised Queensland Health of a data breach. No method given.",
+  "method_tier": "primary",
+  "org": "Queensland Health (via Nous Group)",
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Queensland Government cyber response update (Nous Group entry), last updated 23 Dec 2026",
+    "tier": "primary",
+    "url": "https://cdsb.qld.gov.au/news/cyber-response"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
