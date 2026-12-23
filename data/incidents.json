@@ -6197,5 +6197,94 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 23 Dec 2026 by the scan.",
+   "Based on Nimble's own home page notice (undated) and The Nightly's list of hacked businesses, which reported it on 18 Dec. The detailed incident page was not read.",
+   "No method given, so neither AI nor HACS is marked. Data types are as The Nightly reports them."
+  ],
+  "checked": "2026-12-23",
+  "country": "Australia",
+  "date_reported": "2026-12-18",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-nimble",
+  "impact": "As reported: contact details, identity documents (passport, driver licence or photo ID), Medicare numbers, bank account numbers, salary and loan details, and for some customers hardship information. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne, Nimble's head office. Not checked against a source.",
+  "location_place": "Nimble head office, Melbourne",
+  "location_state": "VIC",
+  "method": "Nimble, a short-term consumer lender, says it recently experienced a cyber incident. No method given.",
+  "method_tier": "primary",
+  "org": "Nimble",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Nimble, Important information about a cyber incident (home page notice, undated)",
+    "tier": "primary",
+    "url": "https://nimble.com.au/"
+   },
+   {
+    "kind": "Journalism",
+    "label": "The Nightly, list of Australian businesses targeted by hacks (Nimble entry 18 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 23 Dec 2026 by the scan.",
+   "Based on The Nightly's list (updated 22 Dec), which says JB Hi-Fi emailed customers on 22 Dec. JB Hi-Fi's own notice was not found online.",
+   "Same Bazaarvoice incident as Officeworks, Bondi Sands, Miele and Designer Appliances. Separate from the earlier JB Hi-Fi commercial and education portal incident.",
+   "No method given, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-23",
+  "country": "Australia",
+  "date_reported": "2026-12-22",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-jb-hifi-bazaarvoice",
+  "impact": "As reported: names, email addresses, review nicknames, order IDs, order totals and location data derived from IP addresses. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "JB Hi-Fi head office, Southbank",
+  "location_note": "Mapped to Melbourne, JB Hi-Fi's head office.",
+  "location_state": "VIC",
+  "method": "JB Hi-Fi told customers their details may have been exposed in a breach at Bazaarvoice, its third-party ratings and reviews provider. No method given.",
+  "method_tier": "secondary",
+  "org": "JB Hi-Fi (via Bazaarvoice)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "The Nightly, list of Australian businesses targeted by hacks (JB Hi-Fi entry, updated 22 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
