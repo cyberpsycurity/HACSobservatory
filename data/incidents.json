@@ -7002,5 +7002,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-supre-skyglue",
+  "org": "Supré (via SkyGlue)",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": "2026-11-10",
+  "date_reported": "2026-12-24",
+  "method": "Card-skimming code was injected into Supré's online checkout through SkyGlue, an outside website monitoring tool, rather than by breaching Supré's site directly. The code hid the real card fields behind look-alike ones and sent what shoppers typed to the attackers. It ran from 10 Nov to 24 Dec 2026; outside researchers spotted it on 23 Dec. Supré says it has switched the tool off.",
+  "method_tier": "secondary",
+  "impact": "Full card numbers, expiry dates and security codes, plus names, emails, phone numbers and postal addresses of shoppers who paid by card. Supré has notified affected customers but hasn't said how many. Researchers found no sign that digital wallet payments were affected.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "The ABC's 24 Dec story doesn't link AI to this incident.",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Journalism (ABC News, with a Supré spokesperson)",
+    "label": "ABC News, Supré customers' card details stolen by hackers in six-week mass skimming attack, 24 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+   }
+  ],
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "A Supré spokesperson told the ABC its website is now operating securely and that affected customers were notified. The method detail comes from the ABC and outside researchers (Sansec, Scott Helme).",
+   "The ABC says shoppers were duped into typing card details into a look-alike payment window. That is a technical code injection aimed at customers, not a human-factor compromise of Supré or its supplier, so HACS isn't counted."
+  ],
+  "checked": "2026-12-24",
+  "location_basis": "HQ",
+  "location_city": "Geelong",
+  "location_state": "VIC",
+  "location_lat": -38.1499,
+  "location_lon": 144.3617,
+  "location_place": "Supré (Cotton On Group), Geelong",
+  "location_note": "Mapped to Geelong as the head office city of its owner, Cotton On Group. Not checked against a source.",
+  "wave": "au-dec-2026",
+  "demo": true
  }
 ]
