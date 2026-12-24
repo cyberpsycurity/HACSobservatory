@@ -7043,5 +7043,52 @@
   "location_note": "Mapped to Geelong as the head office city of its owner, Cotton On Group. Not checked against a source.",
   "wave": "au-dec-2026",
   "demo": true
+ },
+ {
+  "id": "2026-12-beserk",
+  "org": "Beserk",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": "2026-12-16",
+  "date_reported": "2026-12-17",
+  "method": "Unauthorised access leaked customer details, and scam emails were then sent from Beserk's own email addresses, with SMS messages about reward points pointing to the same scam websites. Beserk says it is still investigating how it happened on a technical level.",
+  "method_tier": "primary",
+  "impact": "Customer details were leaked; Beserk says no bank or payment details were accessed. Customers received a scam email titled 'Your Christmas gift delivery requires your address update' and scam SMS messages, and were told to assume malware if they clicked.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Official statement (company website notice)",
+    "label": "Beserk, Beserk Cybersecurity Incident, 17 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.beserk.com.au/blogs/news/beserk-cybersecurity-incident"
+   },
+   {
+    "kind": "Journalism (AAP, Samantha Lock)",
+    "label": "Yahoo News Australia (AAP), Small businesses battle to survive wave of cyberattacks, 24 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/small-businesses-battle-survive-wave-163000463.html"
+   }
+  ],
+  "caveats": [
+   "Added 25 Dec 2026 by the scan; Beserk's own notice is dated 17 Dec but earlier scans missed it. AAP named it on 24 Dec.",
+   "The phishing emails and SMS were sent to customers after the breach, using Beserk's own addresses. How the attackers got in is not stated, so no human-aspects entry method is recorded; the follow-on phishing of customers is noted here for the editor to judge.",
+   "Incident date taken from the notice's reference to the scam email sent 'last night'."
+  ],
+  "checked": "2026-12-25",
+  "demo": true,
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_state": "QLD",
+  "location_lat": -27.4698,
+  "location_lon": 153.0251,
+  "location_place": "Brisbane",
+  "location_note": "Mapped to Brisbane, where AAP places the retailer.",
+  "wave": "au-dec-2026"
  }
 ]
