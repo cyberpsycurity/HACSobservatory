@@ -1,0 +1,125 @@
+{
+ "window": "Australian incidents first reported 4 Jun to 3 Dec 2026",
+ "total": {
+  "n": 71,
+  "ai_mentioned": 8,
+  "ai_confirmed": 5,
+  "hacs_mentioned": 7,
+  "hacs_confirmed": 5
+ },
+ "by_month": {
+  "2026-06": {
+   "n": 10,
+   "ai_mentioned": 0,
+   "ai_confirmed": 0,
+   "hacs_mentioned": 2,
+   "hacs_confirmed": 2
+  },
+  "2026-07": {
+   "n": 9,
+   "ai_mentioned": 1,
+   "ai_confirmed": 0,
+   "hacs_mentioned": 2,
+   "hacs_confirmed": 2
+  },
+  "2026-08": {
+   "n": 9,
+   "ai_mentioned": 2,
+   "ai_confirmed": 1,
+   "hacs_mentioned": 0,
+   "hacs_confirmed": 0
+  },
+  "2026-09": {
+   "n": 13,
+   "ai_mentioned": 1,
+   "ai_confirmed": 1,
+   "hacs_mentioned": 0,
+   "hacs_confirmed": 0
+  },
+  "2026-10": {
+   "n": 14,
+   "ai_mentioned": 2,
+   "ai_confirmed": 1,
+   "hacs_mentioned": 2,
+   "hacs_confirmed": 1
+  },
+  "2026-11": {
+   "n": 15,
+   "ai_mentioned": 2,
+   "ai_confirmed": 2,
+   "hacs_mentioned": 1,
+   "hacs_confirmed": 0
+  },
+  "2026-12": {
+   "n": 1,
+   "ai_mentioned": 0,
+   "ai_confirmed": 0,
+   "hacs_mentioned": 0,
+   "hacs_confirmed": 0
+  }
+ },
+ "ai_rows": [
+  [
+   "Downies Collectables",
+   "mentioned"
+  ],
+  [
+   "Hachette Australia (Alliance Distribution Services)",
+   "mentioned"
+  ],
+  [
+   "Tixel",
+   "confirmed"
+  ],
+  [
+   "Services Australia (Medicare Statistics Reporting Service)",
+   "confirmed"
+  ],
+  [
+   "NSW National Parks and Wildlife Service",
+   "confirmed"
+  ],
+  [
+   "Virtual Ideas",
+   "mentioned"
+  ],
+  [
+   "Coles Group",
+   "confirmed"
+  ],
+  [
+   "Kinatico (Cited platform)",
+   "confirmed"
+  ]
+ ],
+ "hacs_rows": [
+  [
+   "University of Western Australia",
+   "confirmed"
+  ],
+  [
+   "Commonwealth Bank (EY graduate on secondment)",
+   "confirmed"
+  ],
+  [
+   "GO2 Health",
+   "confirmed"
+  ],
+  [
+   "Northern Sydney Local Health District",
+   "confirmed"
+  ],
+  [
+   "Older Persons Advocacy Network (OPAN)",
+   "confirmed"
+  ],
+  [
+   "RMS Cloud (hotel and holiday park booking platform)",
+   "mentioned"
+  ],
+  [
+   "Bookeasy (Queensland National Parks Booking Service and others)",
+   "mentioned"
+  ]
+ ]
+}

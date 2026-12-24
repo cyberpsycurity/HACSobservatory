@@ -126,6 +126,44 @@
   "location_note": "Approximate; head office cities were not individually checked for the baseline."
  },
  {
+  "id": "2026-06-productivity-commission",
+  "org": "Productivity Commission",
+  "sector": "Government",
+  "country": "Australia",
+  "incident_date": "2026-06-09",
+  "date_reported": "2026-06-10",
+  "method": "A previously undetected vulnerability on the Commission's website was exploited by a third party to send emails that appeared to come from a PC address, per the Commission.",
+  "impact": "Unsolicited emails sent to some members of the public and journalists; the PC found no evidence the recipients' details came from its records.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "label": "Cyber Daily, 16 Jun 2026",
+    "url": "https://www.cyberdaily.au/security/13759-exclusive-hacker-uses-productivity-commission-breach-to-bully-journos",
+    "tier": "secondary",
+    "kind": "Journalism"
+   }
+  ],
+  "caveats": [
+   "The emails harassed journalists rather than seeking money or logins, so no human factor is coded."
+  ],
+  "checked": "2026-12-24",
+  "demo": true,
+  "wave": "au-baseline-jun-dec-2026",
+  "location_city": "Canberra",
+  "location_state": "ACT",
+  "location_basis": "HQ",
+  "location_lat": -35.28,
+  "location_lon": 149.13,
+  "location_note": "Approximate; head office cities were not individually checked for the baseline."
+ },
+ {
   "id": "2026-06-mackay-sugar",
   "org": "Mackay Sugar",
   "sector": "Agriculture and manufacturing",
@@ -159,6 +197,51 @@
   "location_basis": "incident",
   "location_lat": -21.14,
   "location_lon": 149.19,
+  "location_note": "Approximate; head office cities were not individually checked for the baseline."
+ },
+ {
+  "id": "2026-06-ric-publications",
+  "org": "R.I.C Publications",
+  "sector": "Education publishing",
+  "country": "Australia",
+  "incident_date": "2026-05-30",
+  "date_reported": "2026-06-11",
+  "method": "An unauthorised email was sent through an automated email function on the company's website, per a company spokesperson; a threat actor later posted customer records online. How the data was obtained is not stated.",
+  "impact": "More than 110,000 customer records allegedly posted to a hacking forum.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "label": "Cyber Daily, 11 Jun 2026",
+    "url": "https://www.cyberdaily.au/security/13728-exclusive-aussie-educational-publisher-r-i-c-publications-investigating-breach-after-customer-data-published-online",
+    "tier": "secondary",
+    "kind": "Journalism"
+   },
+   {
+    "label": "Insurance Business, 11 Jun 2026",
+    "url": "https://www.insurancebusinessmag.com/au/news/cyber/two-education-breaches-put-australian-cyber-insurance-in-the-spotlight-578575.aspx",
+    "tier": "secondary",
+    "kind": "Journalism"
+   }
+  ],
+  "caveats": [
+   "Weak confirmation: the company confirmed the unauthorised email but was still investigating the data claims.",
+   "Its warning about phishing is advice after the event, not counted."
+  ],
+  "checked": "2026-12-24",
+  "demo": true,
+  "wave": "au-baseline-jun-dec-2026",
+  "location_city": "Perth",
+  "location_state": "WA",
+  "location_basis": "HQ",
+  "location_lat": -31.89,
+  "location_lon": 115.81,
   "location_note": "Approximate; head office cities were not individually checked for the baseline."
  },
  {
@@ -264,6 +347,63 @@
   ],
   "caveats": [],
   "checked": "2026-12-14",
+  "demo": true,
+  "wave": "au-baseline-jun-dec-2026",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_basis": "HQ",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Approximate; head office cities were not individually checked for the baseline."
+ },
+ {
+  "id": "2026-06-cba-ey-insider",
+  "org": "Commonwealth Bank (EY graduate on secondment)",
+  "sector": "Financial services",
+  "country": "Australia",
+  "incident_date": "2026",
+  "date_reported": "2026-06-30",
+  "method": "An EY graduate seconded to the Commonwealth Bank allegedly accessed the Prime Minister's personal banking data without authorisation, with a second man charged with facilitating it, per the AFP.",
+  "impact": "A federal parliamentarian's personal banking data.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": false,
+   "confirmed": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [
+   {
+    "type": "insider",
+    "status": "confirmed",
+    "note": "The AFP charged an EY graduate working at CBA with accessing restricted personal banking data without authorisation; EY says the employee is no longer with the firm.",
+    "source": {
+     "label": "ACS Information Age, 1 Jul 2026",
+     "url": "https://ia.acs.org.au/article/2026/ey-grad-charged-for-allegedly-accessing-pm-s-bank-data.html",
+     "tier": "secondary",
+     "kind": "Journalism"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "label": "ACS Information Age, 1 Jul 2026",
+    "url": "https://ia.acs.org.au/article/2026/ey-grad-charged-for-allegedly-accessing-pm-s-bank-data.html",
+    "tier": "secondary",
+    "kind": "Journalism"
+   },
+   {
+    "label": "The New Daily, 30 Jun 2026",
+    "url": "https://www.thenewdaily.com.au/news/crime-news/2026/06/30/accounting-grad-albanese-bank",
+    "tier": "secondary",
+    "kind": "Journalism"
+   }
+  ],
+  "caveats": [
+   "The charges were laid on 6 May but first reported on 30 Jun 2026. The charges are allegations.",
+   "Coded the same way as the Northern Sydney Local Health District insider row."
+  ],
+  "checked": "2026-12-24",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",
   "location_city": "Sydney",
@@ -467,6 +607,58 @@
   "location_basis": "HQ",
   "location_lat": -33.87,
   "location_lon": 151.21,
+  "location_note": "Approximate; head office cities were not individually checked for the baseline."
+ },
+ {
+  "id": "2026-07-downies-collectables",
+  "org": "Downies Collectables",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": "2026-07-06",
+  "date_reported": "2026-07-23",
+  "method": "Data in its IT system was accessed and removed without authorisation by a cyber criminal, per Downies; the Settra group claimed it. No method given.",
+  "impact": "Company data taken; the group attempted extortion.",
+  "method_tier": "primary",
+  "ai": {
+   "mentioned": true,
+   "confirmed": false,
+   "note": "Cyber Daily says Settra's summary of the stolen data appeared to be AI-generated. Downies has not said AI was used.",
+   "sources": [
+    {
+     "label": "Cyber Daily, 4 Aug 2026",
+     "url": "https://www.cyberdaily.au/security/13996-exclusive-downies-collectibles-continues-to-respond-to-ransomware-incident",
+     "tier": "secondary",
+     "kind": "Journalism"
+    }
+   ]
+  },
+  "human": [],
+  "sources": [
+   {
+    "label": "Cyber Daily, 23 Jul 2026",
+    "url": "https://www.cyberdaily.au/security/13945-exclusive-downies-collectables-investigating-darkweb-claims",
+    "tier": "secondary",
+    "kind": "Journalism"
+   },
+   {
+    "label": "Cyber Daily, 4 Aug 2026",
+    "url": "https://www.cyberdaily.au/security/13996-exclusive-downies-collectibles-continues-to-respond-to-ransomware-incident",
+    "tier": "secondary",
+    "kind": "Journalism"
+   }
+  ],
+  "caveats": [
+   "First reported 23 Jul as an investigation into claims; Downies' confirmation that data was taken is in the 4 Aug report.",
+   "AI mentioned on the same basis as Virtual Ideas."
+  ],
+  "checked": "2026-12-24",
+  "demo": true,
+  "wave": "au-baseline-jun-dec-2026",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_basis": "HQ",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
   "location_note": "Approximate; head office cities were not individually checked for the baseline."
  },
  {
@@ -1486,7 +1678,7 @@
   "sector": "Financial services",
   "country": "Australia",
   "incident_date": "2026-10",
-  "date_reported": "2026-10-06",
+  "date_reported": "2026-10-02",
   "method": "A cyber criminal accessed some client and non-client data, per OFX's ASX statement. No method given.",
   "impact": "Client and job applicant data; no access to funds found.",
   "method_tier": "primary",
@@ -1503,12 +1695,19 @@
     "url": "https://www.cyberdaily.au/security/14269-asx-listed-fintech-firm-discloses-cyber-incident-impacting-client-data",
     "tier": "secondary",
     "kind": "Journalism"
+   },
+   {
+    "label": "Market Index listing of OFX's ASX announcement 'Cybersecurity incident', 2 Oct 2026",
+    "url": "https://www.marketindex.com.au/asx/ofx/announcements/cybersecurity-incident-2A1701353",
+    "tier": "secondary",
+    "kind": "Stock exchange notice listing"
    }
   ],
   "caveats": [
-   "The live data has a separate OFX row reported 11 Dec."
+   "The live data has a separate OFX row reported 11 Dec.",
+   "Reported date set to the ASX release of 2 Oct 2026 in the 24 Dec recount (was 6 Oct)."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-24",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",
   "location_city": "Sydney",
@@ -1642,7 +1841,19 @@
    "note": "",
    "sources": []
   },
-  "human": [],
+  "human": [
+   {
+    "type": "phishing",
+    "status": "confirmed",
+    "note": "OPAN says an unauthorised email asking for donations, which did not come from OPAN, was sent to its mailing list through its own mailing system; it reported this to the National Anti-Scam Centre.",
+    "source": {
+     "label": "OPAN cyber incident update, 12 Oct 2026",
+     "url": "https://opan.org.au/2026/10/12/cyber-incident-update/",
+     "tier": "primary",
+     "kind": "Organisation statement"
+    }
+   }
+  ],
   "sources": [
    {
     "label": "OPAN cyber incident update, 12 Oct 2026",
@@ -1652,9 +1863,9 @@
    }
   ],
   "caveats": [
-   "The scam email itself is the attack's output, not a stated cause of the access, so no human factor is coded."
+   "Judgement call (recount 24 Dec 2026): the incident itself was a scam appeal aimed at people on the mailing list, so it is coded as phishing confirmed. OPAN does not say how its mailing system was misused."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-24",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",
   "location_city": "Brisbane",
@@ -1944,8 +2155,8 @@
   "human": [
    {
     "type": "phishing",
-    "status": "confirmed",
-    "note": "RMS Cloud confirms phishing messages using genuine booking information were sent to guests.",
+    "status": "mentioned",
+    "note": "RMS Cloud says it is investigating phishing messages that reference genuine booking information, but does not say the details came from its breach.",
     "source": {
      "label": "Insurance Business, 27 Oct 2026",
      "url": "https://www.insurancebusinessmag.com/au/news/cyber/booking-platform-hack-exposes-thirdparty-cyber-risk-across-australian-tourism-sector-595078.aspx",
@@ -1969,10 +2180,10 @@
    }
   ],
   "caveats": [
-   "Judgement call: the phishing came after the breach, aimed at guests using stolen booking data. It is coded as confirmed because the phishing campaign is part of the attack, not just advice to watch out. Change to none if only the break-in method should count.",
+   "Recoded to mentioned in the 24 Dec 2026 recount to match Bookeasy, which rests on the same kind of evidence: neither company says the scam messages came from its breach, and the phishing came after the breach rather than as the way in.",
    "Qantas Hotels and Capella Sydney guests got similar WhatsApp phishing in September (Qantas confirmed phishing attempts); no source links that to RMS, and no system breach was confirmed, so it is not a separate row."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-24",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",
   "location_city": "Melbourne",
@@ -2240,9 +2451,9 @@
    }
   ],
   "caveats": [
-   "Unlike RMS Cloud, the notice stops short of saying the scams used the stolen data, so this is mentioned, not confirmed."
+   "The notice says some scam messages refer to genuine booking details but stops short of saying they used the stolen data, so this is mentioned, not confirmed. RMS Cloud is coded the same way."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-24",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",
   "location_city": "Brisbane",
@@ -2503,44 +2714,6 @@
   "location_note": "Approximate; head office cities were not individually checked for the baseline."
  },
  {
-  "id": "2026-11-peninsula-energy",
-  "org": "Peninsula Energy",
-  "sector": "Mining and energy",
-  "country": "Australia",
-  "incident_date": "2026-11",
-  "date_reported": "2026-11-25",
-  "method": "A cyber incident at its Lance uranium project in Wyoming, apparently confined to plant and wellfield operating systems, per the company. No method given.",
-  "impact": "Lance operations suspended; corporate systems unaffected.",
-  "method_tier": "primary",
-  "ai": {
-   "mentioned": false,
-   "confirmed": false,
-   "note": "",
-   "sources": []
-  },
-  "human": [],
-  "sources": [
-   {
-    "label": "Reuters factbox 'Australian cyber breaches mount in 2026', as carried by The Standard",
-    "url": "https://thestandard.com.hk/world/article/351105/Australian-cyber-breaches-mount-in-2026",
-    "tier": "secondary",
-    "kind": "Journalism"
-   }
-  ],
-  "caveats": [
-   "Perth-headquartered and ASX-listed, but the affected site is in the US."
-  ],
-  "checked": "2026-12-14",
-  "demo": true,
-  "wave": "au-baseline-jun-dec-2026",
-  "location_city": "Perth",
-  "location_state": "WA",
-  "location_basis": "HQ",
-  "location_lat": -31.95,
-  "location_lon": 115.86,
-  "location_note": "Approximate; head office cities were not individually checked for the baseline."
- },
- {
   "id": "2026-11-flight-centre",
   "org": "Flight Centre Travel Group",
   "sector": "Travel",
@@ -2590,23 +2763,29 @@
   "incident_date": "2026-11",
   "date_reported": "2026-11-27",
   "method": "Unauthorised access to its legacy Cited platform, which the company describes as limited external AI agent activity.",
-  "impact": "Personal data of at least 13 people, per the company.",
+  "impact": "Personal details of 13 people, the same plus passport or licence numbers for 19, and contact details for 288, per the company.",
   "method_tier": "primary",
   "ai": {
    "mentioned": true,
    "confirmed": true,
-   "note": "Kinatico describes the incident as 'limited external AI agent activity on its legacy Cited platform' (as summarised by Reuters).",
+   "note": "Kinatico's ASX notice describes 'limited external AI agent driven activity within one of Kinatico's legacy solutions, Cited'.",
    "sources": [
     {
-     "label": "Reuters factbox 'Australian cyber breaches mount in 2026', as carried by The Standard",
-     "url": "https://thestandard.com.hk/world/article/351105/Australian-cyber-breaches-mount-in-2026",
-     "tier": "secondary",
-     "kind": "Journalism"
+     "label": "Kinatico ASX announcement, 27 Nov 2026",
+     "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+     "tier": "primary",
+     "kind": "Stock exchange notice"
     }
    ]
   },
   "human": [],
   "sources": [
+   {
+    "label": "Kinatico ASX announcement, 27 Nov 2026",
+    "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+    "tier": "primary",
+    "kind": "Stock exchange notice"
+   },
    {
     "label": "Reuters factbox 'Australian cyber breaches mount in 2026', as carried by The Standard",
     "url": "https://thestandard.com.hk/world/article/351105/Australian-cyber-breaches-mount-in-2026",
@@ -2615,9 +2794,9 @@
    }
   ],
   "caveats": [
-   "The AI wording is Reuters' summary of the company's statement; the ASX notice itself was not read."
+   "The closing notice of 2 Dec 2026 does not repeat the AI wording."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-24",
   "demo": true,
   "wave": "au-baseline-jun-dec-2026",
   "location_city": "Perth",

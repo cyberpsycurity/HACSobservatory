@@ -154,7 +154,7 @@ is ahead. After the deadline it counts only incidents reported up to 31 December
 ## Six-month baseline ("Before the wave")
 
 A fixed comparison set of Australian attacks first reported from 4 June to 3 December 2026, the six
-months before the wave. It is coded once, on 14 December 2026, under the same rules as the live data,
+months before the wave. It was coded on 14 December 2026 and rechecked on 24 December 2026, under the same rules as the live data,
 and kept in its own file, `data/baseline-6mo.json`, with `"wave": "au-baseline-jun-dec-2026"`. The
 scan does not change it. The page draws it as a second bar under the live one, on the same scale
 (twice its own number of attacks).
@@ -165,15 +165,23 @@ scan does not change it. The page draws it as a second bar under the live one, o
   old attacks, misdelivery or procedural errors, overseas firms with no confirmed Australian impact,
   and attacks already in the live data.
 - **Judgement calls:** UWA (credential misuse confirmed: credentials exposed online by UWA's own
-  error), Northern Sydney LHD (insider confirmed), RMS Cloud (phishing confirmed: stolen booking
-  details used in messages to guests), Bookeasy (phishing mentioned only), Tixel (AI confirmed on
-  the word of its breached analytics provider) and Kinatico (AI confirmed from a news summary of its
-  statement; the company notice itself was not read). Coles was marked AI confirmed on 18 December
+  error), Northern Sydney LHD (insider confirmed), RMS Cloud and Bookeasy (phishing mentioned: neither
+  company says the scam messages came from its breach), OPAN (phishing confirmed: the incident was a
+  scam appeal sent through its mailing system), Commonwealth Bank (insider confirmed: an EY graduate on
+  secondment, charged by the AFP), Downies Collectables (AI mentioned: the criminals' data summary
+  appeared AI-generated), Tixel (AI confirmed on
+  the word of its breached analytics provider) and Kinatico (AI confirmed: its ASX notice of 27 November 2026 cites "limited external AI agent driven
+  activity"). Coles was marked AI confirmed on 18 December
   2026, at the editor's call, after the ABC reported unnamed sources saying AI appeared to play a
   crucial role in its November hack; Coles declined to comment.
 - **Likely gaps:** several news sites block automated reading, and small organisations that never
   confirmed an attack are left out by design, so the true count is higher. Coverage before the wave
   was thinner and less focused on AI, so "mentioned" figures are not fully like for like.
+
+The 24 December recheck rebuilt the set from Cyber Daily's dated archive, ASX announcements,
+organisations' own notices and government reports. It added the Productivity Commission, R.I.C
+Publications, the Commonwealth Bank insider case and Downies Collectables, and removed Peninsula
+Energy (the attack hit its US plant). `build/baseline/README.md` lists every change.
 
 `build/baseline/rows.py` holds the rows and `build/baseline/build_baseline.py` rebuilds the file.
 

@@ -162,10 +162,11 @@ add(id="2026-10-nsw-npws-openai-agent",org="NSW National Parks and Wildlife Serv
  ai=(True,True,"The NSW Government says the access was by an OpenAI agent and was validated by OpenAI.",[0]),
  src=[("iTnews, 4 Oct 2026 (quoting the NSW Government)","https://www.itnews.com.au/news/nsw-national-parks-web-app-accessed-by-openai-agent-629402","secondary","Journalism")],
  cav=["iTnews notes it is unclear how the agent misbehaved, since it reportedly reached only public information."],loc=("Sydney","NSW","HQ",-33.87,151.21))
-add(id="2026-10-ofx",org="OFX Group",sector="Financial services",rep="2026-10-06",inc="2026-10",
+add(id="2026-10-ofx",org="OFX Group",sector="Financial services",rep="2026-10-02",inc="2026-10",
  method="A cyber criminal accessed some client and non-client data, per OFX's ASX statement. No method given.",impact="Client and job applicant data; no access to funds found.",tier="primary",
- src=[("Cyber Daily, 7 Oct 2026","https://www.cyberdaily.au/security/14269-asx-listed-fintech-firm-discloses-cyber-incident-impacting-client-data","secondary","Journalism")],
- cav=["The live data has a separate OFX row reported 11 Dec."],loc=("Sydney","NSW","HQ",-33.87,151.21))
+ src=[("Cyber Daily, 7 Oct 2026","https://www.cyberdaily.au/security/14269-asx-listed-fintech-firm-discloses-cyber-incident-impacting-client-data","secondary","Journalism"),
+      ("Market Index listing of OFX's ASX announcement 'Cybersecurity incident', 2 Oct 2026","https://www.marketindex.com.au/asx/ofx/announcements/cybersecurity-incident-2A1701353","secondary","Stock exchange notice listing")],
+ cav=["The live data has a separate OFX row reported 11 Dec.","Reported date set to the ASX release of 2 Oct 2026 in the 24 Dec recount (was 6 Oct)."],checked="2026-12-24",loc=("Sydney","NSW","HQ",-33.87,151.21))
 add(id="2026-10-mandurah-ses",org="Mandurah State Emergency Service",sector="Emergency services",rep="2026-10-13",inc="2026-10",
  method="Unauthorised access to one server, per the unit (notified by the WA Office of Digital Government on 5 Oct); The Gentlemen ransomware group listed it.",impact="Pre-2022 historical records, some published online.",tier="primary",
  src=[("Cyber Daily, 14 Oct 2026","https://www.cyberdaily.au/security/14294-exclusive-mandurah-ses-confirms-operations-unaffected-by-ransomware-attack","secondary","Journalism")],
@@ -184,8 +185,9 @@ add(id="2026-10-icon-cancer-centre",org="Icon Oncology Group",sector="Healthcare
  cav=[],loc=("Brisbane","QLD","HQ",-27.47,153.03))
 add(id="2026-10-opan",org="Older Persons Advocacy Network (OPAN)",sector="Community services",rep="2026-10-12",inc="2026-09-11",
  method="A fake donation appeal was sent to OPAN's mailing list through its third-party mailing system, per OPAN. It has not said how the system was misused.",impact="Mailing list recipients received a scam appeal.",tier="primary",
+ human=[("phishing","confirmed","OPAN says an unauthorised email asking for donations, which did not come from OPAN, was sent to its mailing list through its own mailing system; it reported this to the National Anti-Scam Centre.",0)],
  src=[("OPAN cyber incident update, 12 Oct 2026","https://opan.org.au/2026/10/12/cyber-incident-update/","primary","Organisation statement")],
- cav=["The scam email itself is the attack's output, not a stated cause of the access, so no human factor is coded."],loc=("Brisbane","QLD","HQ",-27.47,153.03))
+ cav=["Judgement call (recount 24 Dec 2026): the incident itself was a scam appeal aimed at people on the mailing list, so it is coded as phishing confirmed. OPAN does not say how its mailing system was misused."],checked="2026-12-24",loc=("Brisbane","QLD","HQ",-27.47,153.03))
 add(id="2026-10-poole-group",org="Poole Group",sector="Construction and engineering",rep="2026-10-15",inc="2026-10",
  method="Cyber incident affecting part of its IT environment, per a spokesperson; LockBit listed it. No method given.",impact="Part of the IT environment; contained.",tier="primary",
  src=[("Cyber Daily, 16 Oct 2026","https://www.cyberdaily.au/security/14307-exclusive-poole-group-investigating-lockbit-ransomware-attack","secondary","Journalism")],
@@ -210,10 +212,10 @@ add(id="2026-10-bathurst-rsl",org="Bathurst RSL Club",sector="Hospitality",rep="
 add(id="2026-10-rms-cloud",org="RMS Cloud (hotel and holiday park booking platform)",sector="Technology (hospitality software)",rep="2026-10-27",inc="2026-10",
  method="Guest names, contacts and booking details were accessed at RMS Cloud; scammers then used the real booking details in WhatsApp, SMS and email messages asking guests for card details, per RMS Cloud and BIG4. How RMS was breached is not stated.",
  impact="Guests of BIG4, Reflections, G'day Parks and others; 62 scam reports to the National Anti-Scam Centre in three days.",tier="primary",
- human=[("phishing","confirmed","RMS Cloud confirms phishing messages using genuine booking information were sent to guests.",0)],
+ human=[("phishing","mentioned","RMS Cloud says it is investigating phishing messages that reference genuine booking information, but does not say the details came from its breach.",0)],
  src=[("Insurance Business, 27 Oct 2026","https://www.insurancebusinessmag.com/au/news/cyber/booking-platform-hack-exposes-thirdparty-cyber-risk-across-australian-tourism-sector-595078.aspx","secondary","Journalism"),
-      ("The Nightly, 29 Oct 2026","https://thenightly.com.au/australia/australian-travellers-targeted-in-sophisticated-hotel-booking-scam-after-rms-cloud-cyberattack-c-23086663","secondary","Journalism")],
- cav=["Judgement call: the phishing came after the breach, aimed at guests using stolen booking data. It is coded as confirmed because the phishing campaign is part of the attack, not just advice to watch out. Change to none if only the break-in method should count.",
+      ("The Nightly, 29 Oct 2026","https://thenightly.com.au/australia/australian-travellers-targeted-in-sophisticated-hotel-booking-scam-after-rms-cloud-cyberattack-c-23086663","secondary","Journalism")],checked="2026-12-24",
+ cav=["Recoded to mentioned in the 24 Dec 2026 recount to match Bookeasy, which rests on the same kind of evidence: neither company says the scam messages came from its breach, and the phishing came after the breach rather than as the way in.",
       "Qantas Hotels and Capella Sydney guests got similar WhatsApp phishing in September (Qantas confirmed phishing attempts); no source links that to RMS, and no system breach was confirmed, so it is not a separate row."],loc=("Melbourne","VIC","HQ",-37.81,144.96))
 FB=("Reuters factbox 'Australian cyber breaches mount in 2026', as carried by The Standard","https://thestandard.com.hk/world/article/351105/Australian-cyber-breaches-mount-in-2026","secondary","Journalism")
 add(id="2026-08-oz-hair-and-beauty",org="Oz Hair and Beauty",sector="Retail",rep="2026-08-18",inc="2026-08",
@@ -264,7 +266,7 @@ add(id="2026-11-bookeasy-qpws",org="Bookeasy (Queensland National Parks Booking 
  method="An unauthorised third party accessed Bookeasy's booking platform between 28 Oct and 1 Nov and took booking information, per the Queensland Parks and Wildlife Service. No method given.",impact="Customer contact and booking details; no card or ID details, per QPWS.",tier="primary",
  human=[("phishing","mentioned","QPWS says customers have received fake invoices and scam emails, texts and WhatsApp messages that refer to their bookings, but does not firmly link them to the stolen data.",0)],
  src=[("Queensland Parks and Wildlife Service security update","https://parks.qld.gov.au/contactus/important-security-update","primary","Government statement")],
- cav=["Unlike RMS Cloud, the notice stops short of saying the scams used the stolen data, so this is mentioned, not confirmed."],loc=("Brisbane","QLD","notice",-27.47,153.03))
+ cav=["The notice says some scam messages refer to genuine booking details but stops short of saying they used the stolen data, so this is mentioned, not confirmed. RMS Cloud is coded the same way."],checked="2026-12-24",loc=("Brisbane","QLD","notice",-27.47,153.03))
 add(id="2026-11-vcaa",org="Victorian Curriculum and Assessment Authority",sector="Government (education)",rep="2026-11-12",inc="2026-11-12",
  method="The VCAA homepage was defaced, per its CEO. The attacker's claims about stolen exams and printer providers are unverified and rejected by the VCAA.",impact="Website defaced; no evidence of exam papers or sensitive data accessed, per the VCAA.",tier="primary",
  src=[("Cyber Daily, 12 Nov 2026","https://www.cyberdaily.au/security/14436-breached-hacker-defaces-vcaa-website-says-exams-sold-to-students","secondary","Journalism")],
@@ -291,18 +293,38 @@ add(id="2026-11-tca-accountants",org="TCA Accountants and Bookkeepers",sector="P
  method="The firm confirmed an incident after the HYFLOCK ransomware group listed it. No method given.",impact="Client data claimed by the group.",tier="primary",
  src=[("Cyber Daily, Nov 2026","https://www.cyberdaily.au/security/14487-exclusive-darwin-based-accountancy-firm-listed-by-hyflock-ransomware","secondary","Journalism")],
  cav=[],loc=("Darwin","NT","HQ",-12.46,130.84))
-add(id="2026-11-peninsula-energy",org="Peninsula Energy",sector="Mining and energy",rep="2026-11-25",inc="2026-11",
- method="A cyber incident at its Lance uranium project in Wyoming, apparently confined to plant and wellfield operating systems, per the company. No method given.",impact="Lance operations suspended; corporate systems unaffected.",tier="primary",
- src=[FB],cav=["Perth-headquartered and ASX-listed, but the affected site is in the US."],loc=("Perth","WA","HQ",-31.95,115.86))
 add(id="2026-11-flight-centre",org="Flight Centre Travel Group",sector="Travel",rep="2026-11-26",inc="2026-11",
  method="Unusual activity in a third-party accommodation booking system, per Flight Centre. No method given.",impact="Possibly a significant number of customer records.",tier="primary",
  src=[("Cyber Daily, Nov 2026","https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted","secondary","Journalism"),FB],
  cav=[],loc=("Brisbane","QLD","HQ",-27.47,153.03))
 add(id="2026-11-kinatico",org="Kinatico (Cited platform)",sector="Technology (employment screening)",rep="2026-11-27",inc="2026-11",
- method="Unauthorised access to its legacy Cited platform, which the company describes as limited external AI agent activity.",impact="Personal data of at least 13 people, per the company.",tier="primary",
- ai=(True,True,"Kinatico describes the incident as 'limited external AI agent activity on its legacy Cited platform' (as summarised by Reuters).",[0]),
- src=[FB],cav=["The AI wording is Reuters' summary of the company's statement; the ASX notice itself was not read."],loc=("Perth","WA","HQ",-31.95,115.86))
+ method="Unauthorised access to its legacy Cited platform, which the company describes as limited external AI agent activity.",impact="Personal details of 13 people, the same plus passport or licence numbers for 19, and contact details for 288, per the company.",tier="primary",
+ ai=(True,True,"Kinatico's ASX notice describes 'limited external AI agent driven activity within one of Kinatico's legacy solutions, Cited'.",[0]),
+ src=[("Kinatico ASX announcement, 27 Nov 2026","https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf","primary","Stock exchange notice"),FB],cav=["The closing notice of 2 Dec 2026 does not repeat the AI wording."],checked="2026-12-24",loc=("Perth","WA","HQ",-31.95,115.86))
 add(id="2026-12-lorna-jane",org="Lorna Jane",sector="Retail",rep="2026-12-01",inc="2026-11",
  method="An unauthorised party accessed customer information stored by a third-party provider, per Lorna Jane's email to customers. No method given.",impact="Names, contact details and purchase history; payment details appear safe.",tier="primary",
  src=[("Your Life Choices, 1 Dec 2026","https://www.yourlifechoices.com.au/retail/shopped-with-this-activewear-brand-watch-for-convincing-scam-texts/","secondary","Journalism")],
  cav=["Weak source: a consumer news site retelling the company's email.","The warning about scam texts is advice after the event, not counted."],loc=("Brisbane","QLD","HQ",-27.47,153.03))
+
+# Added in the independent recount, 24 Dec 2026
+add(id="2026-06-productivity-commission",org="Productivity Commission",sector="Government",rep="2026-06-10",inc="2026-06-09",
+ method="A previously undetected vulnerability on the Commission's website was exploited by a third party to send emails that appeared to come from a PC address, per the Commission.",impact="Unsolicited emails sent to some members of the public and journalists; the PC found no evidence the recipients' details came from its records.",tier="primary",
+ src=[("Cyber Daily, 16 Jun 2026","https://www.cyberdaily.au/security/13759-exclusive-hacker-uses-productivity-commission-breach-to-bully-journos","secondary","Journalism")],
+ cav=["The emails harassed journalists rather than seeking money or logins, so no human factor is coded."],checked="2026-12-24",loc=("Canberra","ACT","HQ",-35.28,149.13))
+add(id="2026-06-ric-publications",org="R.I.C Publications",sector="Education publishing",rep="2026-06-11",inc="2026-05-30",
+ method="An unauthorised email was sent through an automated email function on the company's website, per a company spokesperson; a threat actor later posted customer records online. How the data was obtained is not stated.",impact="More than 110,000 customer records allegedly posted to a hacking forum.",tier="primary",
+ src=[("Cyber Daily, 11 Jun 2026","https://www.cyberdaily.au/security/13728-exclusive-aussie-educational-publisher-r-i-c-publications-investigating-breach-after-customer-data-published-online","secondary","Journalism"),
+      ("Insurance Business, 11 Jun 2026","https://www.insurancebusinessmag.com/au/news/cyber/two-education-breaches-put-australian-cyber-insurance-in-the-spotlight-578575.aspx","secondary","Journalism")],
+ cav=["Weak confirmation: the company confirmed the unauthorised email but was still investigating the data claims.","Its warning about phishing is advice after the event, not counted."],checked="2026-12-24",loc=("Perth","WA","HQ",-31.89,115.81))
+add(id="2026-06-cba-ey-insider",org="Commonwealth Bank (EY graduate on secondment)",sector="Financial services",rep="2026-06-30",inc="2026",
+ method="An EY graduate seconded to the Commonwealth Bank allegedly accessed the Prime Minister's personal banking data without authorisation, with a second man charged with facilitating it, per the AFP.",impact="A federal parliamentarian's personal banking data.",tier="primary",
+ human=[("insider","confirmed","The AFP charged an EY graduate working at CBA with accessing restricted personal banking data without authorisation; EY says the employee is no longer with the firm.",0)],
+ src=[("ACS Information Age, 1 Jul 2026","https://ia.acs.org.au/article/2026/ey-grad-charged-for-allegedly-accessing-pm-s-bank-data.html","secondary","Journalism"),
+      ("The New Daily, 30 Jun 2026","https://www.thenewdaily.com.au/news/crime-news/2026/06/30/accounting-grad-albanese-bank","secondary","Journalism")],
+ cav=["The charges were laid on 6 May but first reported on 30 Jun 2026. The charges are allegations.","Coded the same way as the Northern Sydney Local Health District insider row."],checked="2026-12-24",loc=("Sydney","NSW","HQ",-33.87,151.21))
+add(id="2026-07-downies-collectables",org="Downies Collectables",sector="Retail",rep="2026-07-23",inc="2026-07-06",
+ method="Data in its IT system was accessed and removed without authorisation by a cyber criminal, per Downies; the Settra group claimed it. No method given.",impact="Company data taken; the group attempted extortion.",tier="primary",
+ ai=(True,False,"Cyber Daily says Settra's summary of the stolen data appeared to be AI-generated. Downies has not said AI was used.",[1]),
+ src=[("Cyber Daily, 23 Jul 2026","https://www.cyberdaily.au/security/13945-exclusive-downies-collectables-investigating-darkweb-claims","secondary","Journalism"),
+      ("Cyber Daily, 4 Aug 2026","https://www.cyberdaily.au/security/13996-exclusive-downies-collectibles-continues-to-respond-to-ransomware-incident","secondary","Journalism")],
+ cav=["First reported 23 Jul as an investigation into claims; Downies' confirmation that data was taken is in the 4 Aug report.","AI mentioned on the same basis as Virtual Ideas."],checked="2026-12-24",loc=("Melbourne","VIC","HQ",-37.81,144.96))

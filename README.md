@@ -33,7 +33,7 @@ The full rules are in [METHOD.md](METHOD.md).
   number of incidents, so each side reaches the middle line when every incident counts, and the
   bar grows as incidents are added.
 - **Before the wave:** a second, fixed bar under the first shows the same four figures for the
-  68 Australian attacks first reported from 4 June to 3 December 2026, for comparison. It uses
+  71 Australian attacks first reported from 4 June to 3 December 2026, for comparison. It uses
   the same rules, colours and scale. Coverage was thinner then, so the confirmed figures are the
   fairer comparison.
 - **What officials have said:** general comments by government bodies about the wave. These are

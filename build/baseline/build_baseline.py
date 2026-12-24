@@ -17,7 +17,7 @@ for k in sorted(R,key=lambda r:(r['rep'],r['id'])):
     else:
         row["ai"]={"mentioned":False,"confirmed":False,"note":"","sources":[]}
     row["human"]=[{"type":t,"status":st,"note":n,"source":src[i]} for (t,st,n,i) in k.get('human',[])]
-    row["sources"]=src; row["caveats"]=k.get('cav',[]); row["checked"]="2026-12-14"; row["demo"]=True
+    row["sources"]=src; row["caveats"]=k.get('cav',[]); row["checked"]=k.get("checked","2026-12-14"); row["demo"]=True
     row["wave"]="au-baseline-jun-dec-2026"
     c,st,b,la,lo=k['loc']
     row.update(location_city=c,location_state=st,location_basis=b,location_lat=la,location_lon=lo,
