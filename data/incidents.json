@@ -6919,5 +6919,46 @@
   "location_place": "Sunshine Coast HHS",
   "location_state": "QLD",
   "location_note": "Mapped to the Sunshine Coast, one of the two notified health services."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Matchworks' own notice does not say how the breach happened. Its mentions of phishing and of AI making scams more convincing are warnings about follow-on scams, not about this breach, so neither AI nor HACS is marked.",
+   "A ransomware site's claim of 7,085 files, reported by Guardian Australia, is unverified. The Guardian article itself was not read here; details of it come from reports quoting it."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-matchworks",
+  "impact": "A number of files were accessed. A notice to one client listed name, email, date of birth, government ID, medical and allowance information. Matchworks says it is still assessing the files and will contact affected people. The federal employment department says it is working with Matchworks on scope and impact.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Geelong",
+  "location_lat": -38.1499,
+  "location_lon": 144.3617,
+  "location_note": "Mapped to Geelong (Highton), the head office address on Matchworks' own website.",
+  "location_place": "Matchworks, Highton (Geelong)",
+  "location_state": "VIC",
+  "method": "Unauthorised access to files. Matchworks' notice says it 'has been the target of a data breach' and does not say how.",
+  "method_tier": "primary",
+  "org": "Matchworks (GenU, employment services provider)",
+  "sector": "Government services (outsourced employment services)",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Matchworks website notice, 23 Dec 2026: Data breach",
+    "tier": "primary",
+    "url": "https://www.matchworks.com.au/news/data-breach-december-2026/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
