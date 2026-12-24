@@ -7090,5 +7090,147 @@
   "location_place": "Brisbane",
   "location_note": "Mapped to Brisbane, where AAP places the retailer.",
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 25 Dec 2026 by the scan.",
+   "Wesfarmers Health's own notice does not say how access happened. Its advice to watch for unexpected emails, texts and calls is a warning about follow-on scams, not about this breach, so neither AI nor HACS is marked."
+  ],
+  "checked": "2026-12-25",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-priceline-pulse-rewards",
+  "impact": "Records of a small number of Pulse Rewards members may have been accessed: names, emails, gender, addresses, mobile numbers, dates of birth, member numbers and voucher details. Wesfarmers Health says no passwords, card details or health information were compromised. Pulse Rewards was limited to in-store use and the Priceline Pharmacy app taken offline.",
+  "incident_date": "2026-12-17",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne as Wesfarmers Health's base, not checked against a source.",
+  "location_place": "Wesfarmers Health, Melbourne",
+  "location_state": "VIC",
+  "method": "Unauthorised access to the Pulse Rewards loyalty program on 17 Dec 2026. The notice does not say how.",
+  "method_tier": "primary",
+  "org": "Priceline Pharmacy (Wesfarmers Health, Pulse Rewards)",
+  "sector": "Retail pharmacy",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Priceline Pharmacy newsroom, 23 Dec 2026: Cyber security incident",
+    "tier": "primary",
+    "url": "https://www.priceline.com.au/newsroom/cyber-security-incident"
+   },
+   {
+    "kind": "Official statement",
+    "label": "Wesfarmers Health, Cyber security incident",
+    "tier": "primary",
+    "url": "https://www.wesfarmershealth.com.au/wesfarmers-health-cyber-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 25 Dec 2026 by the scan.",
+   "IPC Health's own notice does not say how access happened. It warns clients about calls or messages from people claiming to be IT support or IPC Health; that is a warning about follow-on scams, not a stated method, so HACS is not marked.",
+   "Date reported is when the notice was found; the notice itself gives only the incident date."
+  ],
+  "checked": "2026-12-25",
+  "country": "Australia",
+  "date_reported": "2026-12-24",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-ipc-health",
+  "impact": "Some files containing personal information were downloaded. IPC Health says electronic records and client information systems were not compromised, and it will contact affected people if needed.",
+  "incident_date": "2026-12-10",
+  "location_basis": "HQ",
+  "location_city": "Melbourne (western suburbs)",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne; IPC Health is a community health service in Melbourne's west. Not checked against a head office address.",
+  "location_place": "IPC Health, western Melbourne",
+  "location_state": "VIC",
+  "method": "Unauthorised access to internal information on 10 Dec 2026; some files were downloaded. The notice does not say how.",
+  "method_tier": "primary",
+  "org": "IPC Health (community health service)",
+  "sector": "Health",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "IPC Health website notice: Cyber incident",
+    "tier": "primary",
+    "url": "https://www.ipchealth.com.au/"
+   }
+  ],
+  "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": true,
+   "label": "ARTEX AI agents",
+   "mentioned": true,
+   "note": "Papinelle's notice names Triple Whale as the supplier breached. Triple Whale's own incident update says 'The attack was carried out by AI agents using the ARTEX framework'. That is the supplier's statement, not Papinelle's, and not an independent finding. Same basis as the Scanlan Theodore row.",
+   "sources": [
+    {
+     "kind": "Company statement",
+     "label": "Triple Whale, An update on the Triple Whale security incident, 3 Dec 2026",
+     "tier": "primary",
+     "url": "https://www.triplewhale.com/blog/security-incident-update"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 25 Dec 2026 by the scan.",
+   "AI confirmation comes from the supplier's statement, not from Papinelle.",
+   "Papinelle's advice to watch for unexpected emails, texts and calls is a warning about follow-on scams, not a method, so HACS is not marked."
+  ],
+  "checked": "2026-12-25",
+  "country": "Australia",
+  "date_reported": "2026-12-24",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-papinelle-triple-whale",
+  "impact": "Customer records from the Australian online store were copied: names, home and mailing addresses, emails, phone numbers, customer segment and total spend. Papinelle says passwords, bank and card details were not involved, and it has ended its agreement with Triple Whale.",
+  "incident_date": "2026-10-30",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as the label's home city, not checked against a source.",
+  "location_place": "Papinelle head office",
+  "location_state": "NSW",
+  "method": "An unauthorised party exploited a vulnerability at US analytics supplier Triple Whale and used its link to Papinelle's Shopify store to copy customer records. Triple Whale says the attack was carried out by AI agents using the ARTEX framework.",
+  "method_tier": "primary",
+  "org": "Papinelle (via supplier Triple Whale)",
+  "sector": "Fashion retail",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Papinelle FAQ notice, 24 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.papinelle.com/pages/faq"
+   },
+   {
+    "kind": "Company statement",
+    "label": "Triple Whale, An update on the Triple Whale security incident, 3 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.triplewhale.com/blog/security-incident-update"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
