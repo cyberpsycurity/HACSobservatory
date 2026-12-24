@@ -6510,5 +6510,134 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "wave": "au-dec-2026",
+  "id": "2026-12-fair-go-finance",
+  "org": "Fair Go Finance",
+  "sector": "Financial services",
+  "date_reported": "2026-12-15",
+  "method": "Fair Go Finance, a consumer lender, says it detected unauthorised activity in part of its IT environment and an unauthorised external party accessed some systems holding customer information. It took some systems offline while it investigated. No method given.",
+  "method_tier": "primary",
+  "impact": "As stated: contact details and dates of birth, passport, driver licence and Medicare scans and numbers, bank account numbers, salary and loan details, and for some customers health information from hardship requests. Number affected not disclosed.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan. Earlier scans missed it.",
+   "Based on Fair Go Finance's own website notice, last updated 15 Dec 2026; date_reported uses that date. A breach tracker first listed it on 19 Dec. No media report found yet.",
+   "The notice's warnings about phishing and impersonation scams are advice to customers, not a stated cause. No method given, so neither AI nor HACS is marked."
+  ],
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Fair Go Finance, cyber incident notice (last updated 15 Dec 2026)",
+    "tier": "primary",
+    "url": "https://www.fairgofinance.com.au/legal-and-compliance/cyber-incident/"
+   }
+  ],
+  "location_city": "Perth",
+  "location_state": "WA",
+  "location_lat": -31.9523,
+  "location_lon": 115.8613,
+  "location_place": "Fair Go Finance, Perth",
+  "location_note": "Mapped to Perth from the St Georges Terrace postal address on its notice."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "wave": "au-dec-2026",
+  "id": "2026-12-dr-dough-yotpo",
+  "org": "Dr. Dough (via Yotpo)",
+  "sector": "Retail",
+  "date_reported": "2026-12-18",
+  "method": "Dr. Dough says someone gained unauthorised access to Yotpo, its third-party rewards and reviews provider, and downloaded customer data. Its own website was not affected. No method given.",
+  "method_tier": "primary",
+  "impact": "As stated: names, email addresses and phone numbers, and for some customers possibly order IDs, dates and products. Payment details, passwords, dates of birth and delivery addresses not included. Number affected not disclosed.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan. Earlier scans had it only as a tracker lead.",
+   "Based on Dr. Dough's own website notice, last updated 18 Dec 2026, and The Nightly's list.",
+   "Same Yotpo incident as the other Yotpo brands. No method given, so neither AI nor HACS is marked."
+  ],
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Dr. Dough, Yotpo security incident notice (updated 18 Dec 2026)",
+    "tier": "primary",
+    "url": "https://drdoughdonuts.com/pages/yotpo-security-incident"
+   },
+   {
+    "kind": "Journalism",
+    "label": "The Nightly, list of Australian businesses targeted by hacks (Dr. Dough entry, updated 23 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_place": "Dr. Dough, Sydney",
+  "location_note": "Mapped to Sydney, where its notice points (Sydney delivery areas). Not checked against a stated address."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "location_basis": "HQ",
+  "wave": "au-dec-2026",
+  "id": "2026-12-boori-yotpo",
+  "org": "Boori (via Yotpo)",
+  "sector": "Retail",
+  "date_reported": "2026-12-22",
+  "method": "Boori customers' details were exposed in the breach at Yotpo, its third-party marketing provider. No method given.",
+  "method_tier": "secondary",
+  "impact": "As reported: names, email addresses, phone numbers, addresses, order numbers and products ordered. Number affected not disclosed.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan. Earlier scans missed it.",
+   "Based on The Nightly's list (Boori entry); a breach tracker dates it 22 Dec. Boori's own notice was not found online.",
+   "Same Yotpo incident as the other Yotpo brands. No method given, so neither AI nor HACS is marked."
+  ],
+  "sources": [
+   {
+    "kind": "Journalism",
+    "label": "The Nightly, list of Australian businesses targeted by hacks (Boori entry, updated 23 Dec 2026)",
+    "tier": "secondary",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_place": "Boori head office, Sydney",
+  "location_note": "Mapped to Sydney, Boori's head office. Not checked against a source."
  }
 ]
