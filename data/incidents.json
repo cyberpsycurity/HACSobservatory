@@ -6680,5 +6680,67 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": true,
+   "label": "general AI commentary",
+   "note": "The same ABC article reports Home Affairs Minister Tony Burke saying cyber criminals use tools including AI to exploit existing vulnerabilities. Nobody links AI to this breach.",
+   "sources": [
+    {
+     "kind": "Journalism (ABC News, Nicole Asher)",
+     "label": "ABC News, Patient data stolen from University of Melbourne dental clinic by former staff, 24 Dec 2026",
+     "tier": "secondary",
+     "url": "https://abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "The clinic says 'This is not a cyber attack': two former employees copied and removed patient information. It is recorded because it is a reported data breach in the current wave and insider misuse is a human-aspects risk.",
+   "Number of patients affected and what was taken are not yet known; the clinic's own notice was not found online."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-24",
+  "demo": true,
+  "human": [
+   {
+    "label": "former staff took data",
+    "note": "The clinic says two former employees copied and removed patient information without authorisation. Melbourne Teaching Health Clinics chief executive Andrina Romano is quoted on the breach.",
+    "source": {
+     "kind": "Official statement reported by journalism (clinic statement and CEO)",
+     "label": "ABC News, Patient data stolen from University of Melbourne dental clinic by former staff, 24 Dec 2026",
+     "tier": "secondary",
+     "url": "https://abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"
+    },
+    "status": "confirmed",
+    "type": "insider"
+   }
+  ],
+  "id": "2026-12-melbourne-dental-clinic",
+  "impact": "Patient information was copied and removed; the clinic says it is now contained and a detailed review is under way to confirm what was involved and who is affected. Patients were emailed and the OAIC was notified. The ABC says there's no suggestion the data was taken for sale or criminal use.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8001,
+  "location_lon": 144.9671,
+  "location_note": "Mapped to Carlton, Melbourne, where the ABC places the clinic.",
+  "location_place": "Melbourne Dental Clinic, Carlton",
+  "location_state": "VIC",
+  "method": "Insider: two former employees made unauthorised copies of patient information and removed it. The clinic says it was not a cyber attack.",
+  "method_tier": "secondary",
+  "org": "Melbourne Dental Clinic (University of Melbourne)",
+  "sector": "Health",
+  "sources": [
+   {
+    "kind": "Official statement reported by journalism (clinic statement and CEO)",
+    "label": "ABC News, Patient data stolen from University of Melbourne dental clinic by former staff, 24 Dec 2026",
+    "tier": "secondary",
+    "url": "https://abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
