@@ -6639,5 +6639,46 @@
   "location_lon": 151.2093,
   "location_place": "Boori head office, Sydney",
   "location_note": "Mapped to Sydney, Boori's head office. Not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on Praemium's ASX announcement of 24 Dec 2026 ('Important update regarding security incident for Powerwrap') as carried by Reuters and market news services; the ASX document itself was not read directly.",
+   "Compromised credentials are named but not how they were obtained, so HACS is not marked."
+  ],
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-24",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-praemium-powerwrap",
+  "impact": "Names, contact details, dates of birth and account information may be involved. Praemium says the environment is separate from its main investment platform and it has found no evidence client funds were accessed. Reported to the OAIC.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne, Praemium's head office. Not checked against a source.",
+  "location_place": "Praemium, Melbourne",
+  "location_state": "VIC",
+  "method": "Unauthorised access to a secondary AWS-hosted data environment used for Powerwrap, using access credentials that Praemium says were compromised. How the credentials were obtained is not stated.",
+  "method_tier": "primary",
+  "org": "Praemium (Powerwrap)",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "News report",
+    "label": "Reuters via MarketScreener, 24 Dec 2026 (AEDT): Praemium's wealth management platform hit by cyberattack",
+    "tier": "secondary",
+    "url": "https://www.marketscreener.com/news/australia-s-praemium-s-wealth-management-platform-hit-by-cyberattack-ce7959dad181f723"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
