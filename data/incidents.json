@@ -6742,5 +6742,182 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [
+   {
+    "label": "impersonated IT help desk",
+    "note": "The Queensland Government's own update says an unauthorised person accessed the supplier's Microsoft SharePoint after impersonating its IT help desk.",
+    "source": {
+     "kind": "Official statement",
+     "label": "Queensland Government cyber response update (Queensland Health third-party incidents), last updated 23 Dec 2026",
+     "tier": "primary",
+     "url": "https://cdsb.qld.gov.au/news/cyber-response"
+    },
+    "status": "confirmed",
+    "type": "social_engineering"
+   }
+  ],
+  "incident_date": "2026-12-12",
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Queensland Government cyber response update (Queensland Health third-party incidents), last updated 23 Dec 2026",
+    "tier": "primary",
+    "url": "https://cdsb.qld.gov.au/news/cyber-response"
+   }
+  ],
+  "wave": "au-dec-2026",
+  "method_tier": "primary",
+  "location_basis": "HQ",
+  "id": "2026-12-queensland-health-iag",
+  "org": "Queensland Health (via IAG infrastructure advisory service)",
+  "method": "An unauthorised person got into the supplier's Microsoft SharePoint after impersonating its IT help desk.",
+  "impact": "Some files held Queensland Health staff work email addresses and phone numbers. Fewer than 20 staff affected, all notified.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the Queensland Government's own cyber response update (last updated 23 Dec 2026, 5.45pm). Identified 12 Dec. Earlier scans missed this entry.",
+   "The update names the supplier only as IAG, a third-party infrastructure advisory service. HACS confirmed on the government's own statement; AI not mentioned."
+  ],
+  "location_city": "Brisbane",
+  "location_lat": -27.4698,
+  "location_lon": 153.0251,
+  "location_place": "Queensland Health, Brisbane",
+  "location_state": "QLD",
+  "location_note": "Mapped to Brisbane, Queensland Health's head office; the supplier's location isn't given."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "incident_date": "2026-12-21",
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Queensland Government cyber response update (Queensland Health third-party incidents), last updated 23 Dec 2026",
+    "tier": "primary",
+    "url": "https://cdsb.qld.gov.au/news/cyber-response"
+   }
+  ],
+  "wave": "au-dec-2026",
+  "method_tier": "primary",
+  "location_basis": "HQ",
+  "id": "2026-12-queensland-health-learning-on-line",
+  "org": "Queensland Health (Learning On-Line staff training platform)",
+  "method": "Supplier incident on the staff training platform, detected and reported to Queensland Health on 21 Dec. No method given.",
+  "impact": "29,267 Hospital and Health Service staff records: names, payroll numbers and work email addresses. The platform holds no patient records.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the Queensland Government's own cyber response update (last updated 23 Dec 2026, 5.45pm). Earlier scans missed this entry.",
+   "No method given, so neither AI nor HACS is marked."
+  ],
+  "location_city": "Brisbane",
+  "location_lat": -27.4698,
+  "location_lon": 153.0251,
+  "location_place": "Queensland Health, Brisbane",
+  "location_state": "QLD",
+  "location_note": "Mapped to Brisbane, Queensland Health's head office."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Queensland Government cyber response update (Queensland Health third-party incidents), last updated 23 Dec 2026",
+    "tier": "primary",
+    "url": "https://cdsb.qld.gov.au/news/cyber-response"
+   }
+  ],
+  "wave": "au-dec-2026",
+  "method_tier": "primary",
+  "location_basis": "HQ",
+  "id": "2026-12-queensland-health-optml",
+  "org": "Queensland Health (OpTML travel management system)",
+  "method": "Supplier incident on the patient and staff travel management system used by Cairns and Hinterland and Torres and Cape HHSs; Queensland Health notified 18 Dec. No method given.",
+  "impact": "Vendor reports no evidence patient records were obtained, but extraction of patient or staff information hasn't been ruled out. Investigation ongoing.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the Queensland Government's own cyber response update (last updated 23 Dec 2026, 5.45pm). Earlier scans missed this entry.",
+   "No method given, so neither AI nor HACS is marked."
+  ],
+  "location_city": "Cairns",
+  "location_lat": -16.9186,
+  "location_lon": 145.7781,
+  "location_place": "Cairns and Hinterland HHS, Cairns",
+  "location_state": "QLD",
+  "location_note": "Mapped to Cairns, where the affected health services are based."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "checked": "2026-12-24",
+  "country": "Australia",
+  "date_reported": "2026-12-23",
+  "demo": true,
+  "human": [],
+  "incident_date": null,
+  "sector": "Health",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "Queensland Government cyber response update (Queensland Health third-party incidents), last updated 23 Dec 2026",
+    "tier": "primary",
+    "url": "https://cdsb.qld.gov.au/news/cyber-response"
+   }
+  ],
+  "wave": "au-dec-2026",
+  "method_tier": "primary",
+  "location_basis": "HQ",
+  "id": "2026-12-everlight-radiology",
+  "org": "Everlight Radiology (Queensland Health supplier)",
+  "method": "Breach at a third-party radiology provider to several Hospital and Health Services. No method given.",
+  "impact": "Names, addresses, dates of birth and Medicare details of 15 patients; Sunshine Coast and Gold Coast HHSs were notified. Investigation ongoing.",
+  "caveats": [
+   "Added 24 Dec 2026 by the scan.",
+   "Based on the Queensland Government's own cyber response update (last updated 23 Dec 2026, 5.45pm). No statement from Everlight Radiology found.",
+   "No method given, so neither AI nor HACS is marked."
+  ],
+  "location_city": "Sunshine Coast",
+  "location_lat": -26.65,
+  "location_lon": 153.0667,
+  "location_place": "Sunshine Coast HHS",
+  "location_state": "QLD",
+  "location_note": "Mapped to the Sunshine Coast, one of the two notified health services."
  }
 ]
