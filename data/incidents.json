@@ -5872,15 +5872,16 @@
   },
   "caveats": [
    "Added 22 Dec 2026 by the scan from Dicker Data's own update (21 Dec) and ARN's report.",
-   "Stolen credentials are the stated way in, but neither source says how they were stolen, so HACS is not marked."
+   "Stolen credentials are the stated way in, but neither source says how they were stolen, so HACS is not marked.",
+   "Impact figures corrected 25 Dec 2026 to 62 tenancies and 53 partners, as Dicker Data's own update now reads."
   ],
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "country": "Australia",
   "date_reported": "2026-12-21",
   "demo": true,
   "human": [],
   "id": "2026-12-dicker-data",
-  "impact": "57 Microsoft tenancies managed by 48 partners were targeted and several accessed. Dicker Data says it has found no evidence so far that data was stolen or lost.",
+  "impact": "62 Microsoft tenancies managed by 53 partners were targeted and several accessed. Dicker Data says it has found no evidence so far that data was stolen or lost.",
   "incident_date": "2026-12-19",
   "location_basis": "HQ",
   "location_city": "Kurnell",
@@ -7282,5 +7283,53 @@
   "location_lat": -28.0333,
   "location_lon": 153.4333,
   "location_note": "Mapped to Broadbeach on the Gold Coast, the main business postcode (4218) on the Australian Business Register for Entertainment Publications of Australia Pty Ltd."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 25 Dec 2026 by the scan; earlier scans missed it.",
+   "Based on Canberra Health Services' own notice of 24 Dec. It says a single Everlight staff account was accessed without authorisation, but not how, so neither AI nor human aspects is recorded.",
+   "A Canberra Times headline says more than 380 Canberra patients were affected; the article couldn't be read here, so that figure isn't confirmed.",
+   "Same supplier as the Everlight Radiology (Queensland Health supplier) row; recorded separately as a different affected health service, as with the Queensland Health supplier rows."
+  ],
+  "checked": "2026-12-25",
+  "country": "Australia",
+  "date_reported": "2026-12-24",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-canberra-health-services-everlight",
+  "impact": "Some personal and clinical information of medical imaging patients at Canberra Hospital and North Canberra Hospital from 2019 to 2025. Number affected not given in the notice; patients to be contacted over the coming weeks.",
+  "incident_date": "2026-12-07",
+  "location_basis": "Site",
+  "location_city": "Canberra",
+  "location_lat": -35.2809,
+  "location_lon": 149.13,
+  "location_note": "Mapped to Canberra city centre, where the affected hospitals' health service is based.",
+  "location_place": "Canberra Health Services",
+  "location_state": "ACT",
+  "method": "Unauthorised access to a single staff account at Everlight Radiology, an outside medical imaging provider, on 7 Dec, per Canberra Health Services. Everlight says the account is secured and the incident contained. How the account was accessed has not been stated.",
+  "method_tier": "primary",
+  "org": "Canberra Health Services (via Everlight Radiology)",
+  "sector": "Health",
+  "sources": [
+   {
+    "kind": "Official statement (health service's own website notice)",
+    "label": "Canberra Health Services, Everlight Radiology Cyber Security Incident, 24 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+   },
+   {
+    "kind": "Journalism (headline only; article not readable here)",
+    "label": "Canberra Times, Everlight Radiology breach affects over 380 Canberra patients, Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
