@@ -7235,5 +7235,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-entertainment-rewards",
+  "org": "Entertainment Rewards (Entertainment Membership)",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": null,
+  "date_reported": "2026-12-24",
+  "method": "A cyber attack exposed member data, which the company reported on 24 Dec. How the attackers got in has not been stated.",
+  "method_tier": "secondary",
+  "impact": "Members' names, email addresses, phone numbers, postal addresses, order histories and dates of birth, as reported. A tracker summarising the company's notice says card payment details and passwords were not affected; that wasn't confirmed here.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "caveats": [
+   "Added 25 Dec 2026 by the scan; earlier scans missed it.",
+   "Guardian Australia's 24 Dec report (blocked to direct reading here) was read only in a republished copy, which says Entertainment.com.au reported the attack on Thursday 24 Dec.",
+   "The company's own notice page ('Cyber Incident - What You Need to Know') exists, but its text didn't load here, so no detail is taken from it directly. No method given, so neither AI nor human aspects is recorded."
+  ],
+  "sources": [
+   {
+    "kind": "Official statement (company website notice; text not readable here)",
+    "label": "Entertainment, Cyber Incident - What You Need to Know, Dec 2026",
+    "tier": "primary",
+    "url": "https://www.entertainment.com.au/cyber-incident"
+   },
+   {
+    "kind": "Journalism (Guardian Australia, republished copy)",
+    "label": "Guardian Australia via finwire, Cyber breach of employment services provider includes jobseekers' medical data, 24 Dec 2026",
+    "tier": "secondary",
+    "url": "https://finwire.io/news/world-news/cyber-breach-of-employment-services-provider-includes-jobseekers-medical-data"
+   }
+  ],
+  "checked": "2026-12-25",
+  "demo": true,
+  "wave": "au-dec-2026",
+  "location_basis": "HQ",
+  "location_city": "Gold Coast",
+  "location_place": "Broadbeach, Gold Coast",
+  "location_state": "QLD",
+  "location_lat": -28.0333,
+  "location_lon": 153.4333,
+  "location_note": "Mapped to Broadbeach on the Gold Coast, the main business postcode (4218) on the Australian Business Register for Entertainment Publications of Australia Pty Ltd."
  }
 ]
