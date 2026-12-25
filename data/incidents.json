@@ -7338,5 +7338,60 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 26 Dec 2026 by the scan. Earlier scans missed it.",
+   "Based on the university's own incident page (updates 22, 23 and 24 Dec 2026), which counts as an official statement. No mainstream media report of the method was found yet.",
+   "HACS confirmed on the university's own words. The page doesn't mention AI, so AI is neither.",
+   "A ransomware group's leak-site claim about the university was seen only on tracker sites and isn't relied on here."
+  ],
+  "checked": "2026-12-26",
+  "country": "Australia",
+  "date_reported": "2026-12-22",
+  "demo": true,
+  "human": [
+   {
+    "label": "impersonated IT staff on Teams",
+    "note": "The university's own incident page says attackers impersonated University IT staff during a Microsoft Teams call, got into one staff account, and then extracted 14,861 records. It calls it a social engineering attack.",
+    "source": {
+     "kind": "Official statement",
+     "label": "University of Queensland, Cyber security incident response page, updated 24 Dec 2026",
+     "tier": "primary",
+     "url": "https://about.uq.edu.au/safety-and-security/incident-response"
+    },
+    "status": "confirmed",
+    "type": "social_engineering"
+   }
+  ],
+  "id": "2026-12-university-of-queensland",
+  "impact": "14,861 records extracted through one staff account, which has been secured. Experts are still working out what the records hold; affected staff and students will be contacted.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_lat": -27.4975,
+  "location_lon": 153.0137,
+  "location_note": "Mapped to the St Lucia campus, Brisbane, the university's main campus.",
+  "location_place": "University of Queensland, St Lucia campus",
+  "location_state": "QLD",
+  "method": "Attackers impersonated University IT staff during a Microsoft Teams call, gained access to a single staff account and extracted 14,861 records. The university calls it a social engineering attack.",
+  "method_tier": "primary",
+  "org": "University of Queensland",
+  "sector": "Education",
+  "sources": [
+   {
+    "kind": "Official statement",
+    "label": "University of Queensland, Cyber security incident response page, updated 24 Dec 2026",
+    "tier": "primary",
+    "url": "https://about.uq.edu.au/safety-and-security/incident-response"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
