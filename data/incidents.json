@@ -7077,7 +7077,7 @@
   ],
   "caveats": [
    "Added 25 Dec 2026 by the scan; Beserk's own notice is dated 17 Dec but earlier scans missed it. AAP named it on 24 Dec.",
-   "The phishing emails and SMS were sent to customers after the breach, using Beserk's own addresses. How the attackers got in is not stated, so no human-aspects entry method is recorded; the follow-on phishing of customers is noted here for the editor to judge.",
+   "The phishing emails and SMS were sent to customers after the breach, using Beserk's own addresses. How the attackers got in is not stated, so no human-aspects entry method is recorded. At the editor's request (25 Dec 2026) the follow-on phishing is shown in its own colour but not counted as HACS.",
    "Incident date taken from the notice's reference to the scam email sent 'last night'."
   ],
   "checked": "2026-12-25",
@@ -7089,7 +7089,10 @@
   "location_lon": 153.0251,
   "location_place": "Brisbane",
   "location_note": "Mapped to Brisbane, where AAP places the retailer.",
-  "wave": "au-dec-2026"
+  "wave": "au-dec-2026",
+  "followon_phishing": {
+   "note": "Customers were sent scam emails and texts from Beserk's own addresses after the breach. That came after the attack, so it is shown in its own colour but not counted as a human factor."
+  }
  },
  {
   "ai": {

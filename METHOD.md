@@ -50,6 +50,10 @@ treated as confirmation.
 - Ads and sidebars.
 - The cause of a different named incident mentioned in a round-up.
 - Advice to watch for scams or phishing after a breach.
+- Phishing of customers that follows a breach, when nothing says it was how the attackers got in.
+  These rows keep a human-factor status of none but carry a `followon_phishing` note, and the page
+  shows them in amber ("phished after the breach") in the list, the day-by-day chart and the
+  incident card. They are not counted in the four figures.
 
 AI being tricked by attackers counts as AI involvement, not as a human-factor risk.
 
