@@ -7013,7 +7013,7 @@
   "date_reported": "2026-12-24",
   "method": "Card-skimming code was injected into Supré's online checkout through SkyGlue, an outside website monitoring tool, rather than by breaching Supré's site directly. The code hid the real card fields behind look-alike ones and sent what shoppers typed to the attackers. It ran from 10 Nov to 24 Dec 2026; outside researchers spotted it on 23 Dec. Supré says it has switched the tool off.",
   "method_tier": "secondary",
-  "impact": "Full card numbers, expiry dates and security codes, plus names, emails, phone numbers and postal addresses of shoppers who paid by card. Supré has notified affected customers but hasn't said how many. Researchers found no sign that digital wallet payments were affected.",
+  "impact": "Full card numbers, expiry dates and security codes, plus names, emails, phone numbers and postal addresses of shoppers who paid by card. Supré says 32,462 customers may be affected and it notified them on 24 Dec. Researchers found no sign that digital wallet payments were affected.",
   "ai": {
    "confirmed": false,
    "mentioned": false,
@@ -7027,14 +7027,21 @@
     "label": "ABC News, Supré customers' card details stolen by hackers in six-week mass skimming attack, 24 Dec 2026",
     "tier": "secondary",
     "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+   },
+   {
+    "kind": "Journalism (AAP, with a Supré spokesperson)",
+    "label": "1News (AAP), Card details stolen in major hack on popular Australian label, 25 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/"
    }
   ],
   "caveats": [
    "Added 24 Dec 2026 by the scan.",
    "A Supré spokesperson told the ABC its website is now operating securely and that affected customers were notified. The method detail comes from the ABC and outside researchers (Sansec, Scott Helme).",
-   "The ABC says shoppers were duped into typing card details into a look-alike payment window. That is a technical code injection aimed at customers, not a human-factor compromise of Supré or its supplier, so HACS isn't counted."
+   "The ABC says shoppers were duped into typing card details into a look-alike payment window. That is a technical code injection aimed at customers, not a human-factor compromise of Supré or its supplier, so HACS isn't counted.",
+   "25 Dec evening scan: AAP's 25 Dec story (read via 1News) gives the figure of 32,462 customers and says Supré has told the OAIC and the ACSC. No new method detail; it doesn't link AI to this incident."
   ],
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "location_basis": "HQ",
   "location_city": "Geelong",
   "location_state": "VIC",
