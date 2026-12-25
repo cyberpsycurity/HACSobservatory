@@ -7393,5 +7393,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-electrolux-australia",
+  "org": "Electrolux Australia (with Westinghouse, AEG, Beefeater, Unilux stores)",
+  "sector": "Retail",
+  "country": "Australia",
+  "incident_date": "2026-11-30",
+  "date_reported": "2026-12-25",
+  "method": "Card-skimming code was hidden on the checkout of five online stores that share one shopping platform (Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ and Unilux). It intermittently showed a look-alike payment window to capture card details, then swapped in the real one. The code was on the Westinghouse site since at least 30 Nov and was still live on 25 Dec. How it got onto the platform hasn't been stated.",
+  "method_tier": "secondary",
+  "impact": "Electrolux has switched off payments on all five sites as a precaution. It hasn't said whether any card details were taken or how many shoppers were affected.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "The ABC's 25 Dec story doesn't link AI to this incident.",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Journalism (ABC News, with an Electrolux Group statement)",
+    "label": "ABC News, card-skimming attack confirmed on Electrolux Australia websites, 25 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+   }
+  ],
+  "caveats": [
+   "Added 26 Dec 2026 by the scan.",
+   "Electrolux Group told the ABC it is investigating and has stopped access to the payment gateways on all sites. The method detail comes from outside researchers (Scott Helme, and Dvuln, which verified a live skimmer with test card details).",
+   "The look-alike payment window is code injected to fool shoppers, not a human-factor compromise of Electrolux or its platform, so HACS isn't counted (same basis as Supré).",
+   "A 26 Dec Nine story on the same incident couldn't be read here."
+  ],
+  "checked": "2026-12-26",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_state": "NSW",
+  "location_place": "Electrolux Australia head office, Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney as Electrolux Australia's head office city. Not checked against a source.",
+  "demo": true,
+  "wave": "au-dec-2026"
  }
 ]
