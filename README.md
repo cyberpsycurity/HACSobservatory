@@ -62,7 +62,7 @@ investigation, so codes can change as new statements come out.
 | `data/incidents.json` | One record per incident |
 | `data/baseline-6mo.json` | The fixed six-month comparison set, 4 June to 3 December 2026 |
 | `METHOD.md` | Coding rules, sources policy and record format |
-| `build/` | Scripts that produced the first data set and the baseline (records of the build) |
+| `build/` | Scripts that produced the first data set and the baseline (records of the build), and `seo_counts.py`, which writes the current incident count into the page's static text and the sitemap date at each data update |
 | `docs/build-chat.md` | The conversation in which the observatory was designed and built |
 
 ## To view it locally
