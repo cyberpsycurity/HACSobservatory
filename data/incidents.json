@@ -7435,5 +7435,53 @@
   "location_note": "Mapped to Sydney as Electrolux Australia's head office city. Not checked against a source.",
   "demo": true,
   "wave": "au-dec-2026"
+ },
+ {
+  "id": "2026-12-officeworks-fujifilm",
+  "org": "Officeworks (via Fujifilm photo printing)",
+  "sector": "Retail",
+  "country": "Australia",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "date_reported": "2026-12-25",
+  "incident_date": null,
+  "checked": "2026-12-26",
+  "method": "Officeworks says FUJIFILM Reimagine, its photo printing provider, told it of unauthorised third-party access to Fujifilm's systems. No method given. Fujifilm had suspended photo printing at Officeworks, Big W and Harvey Norman from 11 Dec, calling it a precaution while it investigated.",
+  "method_tier": "primary",
+  "impact": "Fujifilm advised that some Officeworks customers' email addresses and phone numbers may have been accessed. Officeworks says no card or other payment details were affected. Number affected not disclosed.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "Neither the Officeworks statement nor the earlier outage coverage links AI to this incident.",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Company notice",
+    "label": "Officeworks, statement on Fujifilm photo printing incident (undated)",
+    "tier": "primary",
+    "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf"
+   },
+   {
+    "kind": "Journalism (trade press)",
+    "label": "Office Products News, Officeworks impacted by cyber attack, 14 Dec 2026 (photo printing outage, Fujifilm statement)",
+    "tier": "secondary",
+    "url": "https://www.officeproductsnews.com.au/node/3295"
+   }
+  ],
+  "caveats": [
+   "Added 26 Dec 2026 by the scan. The Officeworks notice is undated; date_reported is when trackers first saw it (25 Dec).",
+   "Separate from the Officeworks Bazaarvoice and Moorup incidents. Big W and Harvey Norman used the same Fujifilm service, but no statement found says their customers' data was affected.",
+   "Earlier coverage (from 11 Dec) described only an outage or 'technical issue'; this is the first statement found that says data may have been accessed.",
+   "The notice's scam warning is advice to customers, not the attack method."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_state": "VIC",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_place": "Officeworks head office, Bentleigh",
+  "location_note": "Mapped to Melbourne; head office is in Bentleigh in Melbourne's south-east. Not checked against a source."
  }
 ]
