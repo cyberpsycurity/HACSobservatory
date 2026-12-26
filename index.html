@@ -142,6 +142,16 @@ footer p{max-width:80ch}
 .btn:hover,.btn:focus-visible{background:#1d47c8;color:#fff}
 #loop .lp{display:flex;flex-wrap:wrap;align-items:center;gap:20px 36px;margin-top:16px}
 #loop .lp p{margin:0 0 12px;max-width:52ch}
+#join form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;max-width:760px;margin-top:16px}
+#join label{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--soft)}
+#join input,#join textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-height:44px}
+#join textarea{resize:vertical}
+#join .full{grid-column:1/-1}
+#join .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#join .fine{font-size:14px;color:var(--soft);margin:0}
+#join button.btn{border:0;cursor:pointer;justify-self:start;font-family:inherit}
+#join button.btn:disabled{opacity:.6;cursor:default}
+@media(max-width:640px){#join form{grid-template-columns:minmax(0,1fr)}}
 .daily{margin-top:28px;padding-top:18px;border-top:1px solid #d5dde8}
 .daily h2{margin:0 0 4px;font-size:clamp(19px,2.6vw,24px)}
 .daily .sub{color:#3a4a5e;margin:0 0 12px;max-width:80ch}
@@ -436,6 +446,22 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   </div>
  </div>
 </section>
+<section class="band" id="join" hidden>
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>09</b>Community<i></i></p><h2>Join the community</h2>
+  <form id="joinForm" method="POST" accept-charset="utf-8">
+   <label>Name<input name="name" autocomplete="name" required></label>
+   <label>Email<input name="email" type="email" autocomplete="email" required></label>
+   <label>Organisation (optional)<input name="organisation" autocomplete="organization"></label>
+   <label class="full">What interests you (optional)<textarea name="interests" rows="3"></textarea></label>
+   <div class="hp" aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+   <p class="fine full">Your details are used only for Observatory updates. To be removed, email <a href="mailto:hacsobservatory@outlook.com">hacsobservatory@outlook.com</a>.</p>
+   <button class="btn" type="submit">Join</button>
+  </form>
+  <p id="joinDone" hidden>Thanks for joining.</p>
+  <p id="joinErr" class="fine" role="alert" hidden>That didn't go through. Please try again, or email hacsobservatory@outlook.com.</p>
+ </div>
+</section>
 <footer>
  <div class="wrap">
   <p>This is a demonstration. Each incident was checked against the sources linked in its detail view on the date shown there. Organisations' own accounts can be incomplete, and many of these attacks are still being investigated.</p>
@@ -656,6 +682,13 @@ function locLine(i){
  return `<h3>Location on the map</h3><p>${esc([i.location_city,i.location_state].filter(Boolean).join(", "))}, ${i.location_basis==="incident"?"where the incident happened":"head office"}${i.location_place?` (${esc(i.location_place)})`:""}.</p>${i.location_note||src?`<p class="sub">${esc(i.location_note||"")}${src}</p>`:""}`;
 }
 
+// Join the community: put the Formspree form ID here to show the section.
+const FORMSPREE_ID="";
+(function(){const sec=$("join"),f=$("joinForm");if(!sec||!f||!/^[A-Za-z0-9]+$/.test(FORMSPREE_ID))return;
+ f.action="https://formspree.io/f/"+FORMSPREE_ID;sec.hidden=false;
+ f.addEventListener("submit",e=>{e.preventDefault();const b=f.querySelector("button");b.disabled=true;$("joinErr").hidden=true;
+  fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(r=>{if(!r.ok)throw new Error(r.status);f.hidden=true;$("joinDone").hidden=false}).catch(()=>{$("joinErr").hidden=false;b.disabled=false})});
+})();
 // Picks: friends back AI or HACS. Added by hand to the picks file; no input here.
 const PICK_END=Date.UTC(2026,11,31,13,29);// 11:59 PM 31 Dec 2026 Adelaide (ACDT, UTC+10:30)
 let picks={AI:0,HACS:0};
