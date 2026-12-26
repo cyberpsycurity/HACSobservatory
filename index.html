@@ -146,6 +146,7 @@ footer p{max-width:80ch}
 #join label{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--soft)}
 #join input,#join textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-height:44px}
 #join textarea{resize:vertical}
+#join{scroll-margin-top:12px}
 #join .full{grid-column:1/-1}
 #join .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 #join .fine{font-size:14px;color:var(--soft);margin:0}
@@ -671,7 +672,7 @@ function locLine(i){
 // Join the community: put the Formspree form ID here to show the section.
 const FORMSPREE_ID="mvkrdrwe";
 (function(){const sec=$("join"),f=$("joinForm");if(!sec||!f||!/^[A-Za-z0-9]+$/.test(FORMSPREE_ID))return;
- f.action="https://formspree.io/f/"+FORMSPREE_ID;sec.hidden=false;if($("joinCta"))$("joinCta").hidden=false;
+ f.action="https://formspree.io/f/"+FORMSPREE_ID;sec.hidden=false;const jc=$("joinCta");if(jc){jc.hidden=false;const ja=jc.querySelector("a");if(ja)ja.addEventListener("click",e=>{e.preventDefault();const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;sec.scrollIntoView({behavior:calm?"auto":"smooth",block:"start"});const fi=f.querySelector("input:not([tabindex])");if(fi)setTimeout(()=>fi.focus({preventScroll:true}),calm?0:700)})}
  f.addEventListener("submit",e=>{e.preventDefault();const b=f.querySelector("button");b.disabled=true;$("joinErr").hidden=true;
   fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(r=>{if(!r.ok)throw new Error(r.status);f.hidden=true;$("joinDone").hidden=false}).catch(()=>{$("joinErr").hidden=false;b.disabled=false})});
 })();
