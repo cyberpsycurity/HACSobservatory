@@ -7490,5 +7490,46 @@
   "location_lon": 144.96,
   "location_place": "Officeworks head office, Bentleigh",
   "location_note": "Mapped to Melbourne; head office is in Bentleigh in Melbourne's south-east. Not checked against a source."
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 26 Dec 2026 by the scan. Earlier scans missed it (it was on the unchecked leads list).",
+   "Same Yotpo incident as the other Yotpo brands. Supplement Mart's own notice gives no method, so neither AI nor HACS is marked.",
+   "The notice says Supplement Mart's own systems, website, checkout and stores show no sign of access."
+  ],
+  "checked": "2026-12-26",
+  "country": "Australia",
+  "date_reported": "2026-12-17",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-supplement-mart-yotpo",
+  "impact": "As stated by the company: names, email addresses, phone numbers (if provided), and order numbers, dates and products. It says payment details, passwords, postal or billing addresses, dates of birth and ID documents were not involved. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Neerabup",
+  "location_lat": -31.665,
+  "location_lon": 115.774,
+  "location_note": "Mapped to Neerabup, WA, the address on Supplement Mart's notice.",
+  "location_place": "Supplement Mart, Neerabup",
+  "location_state": "WA",
+  "method": "Customer data was taken from Yotpo, the outside provider that runs Supplement Mart's loyalty rewards program. Yotpo told the company on 11 Dec, confirmed data was taken on 13 Dec and said access was contained on 15 Dec; on 19 Dec it said access began earlier than first reported. No method given.",
+  "method_tier": "primary",
+  "org": "Supplement Mart (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Official statement (company website)",
+    "label": "Supplement Mart, Cyber security incident notice, 17 Dec 2026 (updated 19 Dec)",
+    "tier": "primary",
+    "url": "https://www.supplementmart.com.au/pages/cyber-security-incident"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
