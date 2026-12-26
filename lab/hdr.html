@@ -786,7 +786,7 @@ let sq=false;addEventListener("scroll",()=>{if(rm.matches||sq)return;sq=true;req
 const cv=document.createElement("canvas");cv.className="hbeam";cv.setAttribute("aria-hidden","true");top.insertBefore(cv,top.firstChild);
 const c=cv.getContext("2d");if(!c){cv.remove();return}
 const rm=matchMedia("(prefers-reduced-motion: reduce)").matches,track=matchMedia("(pointer: fine) and (min-width: 701px)").matches&&!rm,small=innerWidth<701;
-const B=(small?[[.25,.8,-10,5,23,0],[.75,.8,10,5,31,1]]:[[.18,1,-16,5,23,0],[.4,.7,-6,5,31,0],[.6,.7,6,5,35,1],[.82,1,16,5,39,1]]).map((p,i)=>({x:p[0],w:p[1],base:p[2],amp:p[3],per:p[4]*1000,ph:i*2.1,a:null,col:p[5]?"179,18,46":"29,71,200"}));
+const B=(small?[[.2,.8,5,4,23,0],[.8,.8,-5,4,31,1]]:[[.1,.8,12,4,23,0],[.4,.6,-8,4,31,0],[.6,.6,8,4,35,1],[.9,.8,-12,4,39,1]]).map((p,i)=>({x:p[0],w:p[1],base:p[2],amp:p[3],per:p[4]*1000,ph:i*2.1,a:null,col:p[5]?"179,18,46":"29,71,200"}));
 let W=0,H=0,tx=null,ty=null,last=-1e9,run=false,inView=true,fr=0;
 const size=()=>{W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.max(1,Math.round(W));cv.height=Math.max(1,Math.round(H))};
 const beam=(ox,oy,deg,COL)=>{const r=deg*Math.PI/180,topY=Math.min(70,H*.06),L=(oy-topY)/Math.cos(r),ex=ox+Math.sin(r)*L,ey=oy-Math.cos(r)*L;
