@@ -298,11 +298,11 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
 .jsrv .rv .eyb i{width:0}.jsrv .rv.in .eyb i{width:64px}
 @media(prefers-reduced-motion:reduce){.blobs i{translate:none}.jsrv .rv{opacity:1;transform:none}.eyb i{width:64px!important}}
 
-.hcard{position:relative;isolation:isolate;outline:3px dashed orange}
+.hcard{position:relative;isolation:isolate}
 .hglow{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .hcard .tband .sky{top:-28px}
-.top .beams{position:absolute;top:-28px;bottom:-24px;left:calc(50% - 50vw);width:100vw;overflow:hidden;outline:4px solid lime;outline-offset:-4px}
-.top .beam{position:absolute;bottom:0;left:var(--x);width:clamp(130px,15vw,240px);height:150%;transform-origin:50% 100%;transform:translateX(-50%) rotate(var(--a0));background:linear-gradient(90deg,transparent 0,rgba(255,0,0,.5) 36%,rgba(255,0,0,.8) 50%,rgba(255,0,0,.5) 64%,transparent 100%);clip-path:polygon(47.5% 100%,52.5% 100%,100% 0,0 0);-webkit-mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.5) 45%,transparent 90%);mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.5) 45%,transparent 90%);animation:sweep var(--d) ease-in-out infinite alternate;will-change:transform}
+.top .beams{position:absolute;top:-28px;left:calc(50% - 50vw);width:100vw;height:var(--bh,700px);overflow:hidden;outline:3px solid lime;outline-offset:-3px}
+.top .beam{position:absolute;bottom:0;left:var(--x);width:clamp(130px,15vw,240px);height:150%;transform-origin:50% 100%;transform:translateX(-50%) rotate(var(--a0));background:linear-gradient(90deg,transparent 0,rgba(13,148,136,.09) 36%,rgba(13,148,136,.17) 50%,rgba(13,148,136,.09) 64%,transparent 100%);clip-path:polygon(47.5% 100%,52.5% 100%,100% 0,0 0);-webkit-mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.5) 45%,transparent 90%);mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.5) 45%,transparent 90%);animation:sweep var(--d) ease-in-out infinite alternate;will-change:transform}
 .top .beams.track .beam{animation:none}
 .top .sl1{--x:14%;--a0:-30deg;--a1:14deg;--d:19s}
 .top .sl2{--x:58%;--a0:26deg;--a1:-20deg;--d:26s;animation-delay:-9s}
@@ -793,6 +793,7 @@ let sq=false;addEventListener("scroll",()=>{if(rm.matches||sq)return;sq=true;req
 /* Searchlights at the top: drift on their own and lean towards the mouse (desktop only). */
 (()=>{const top=document.querySelector("header.top"),bx=top&&top.querySelector(".beams");if(!bx)return;
 const rm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer: fine) and (min-width: 701px)");if(rm.matches||!fine.matches)return;
+const hc=top.querySelector(".hcard");const fit=()=>{if(hc)bx.style.setProperty("--bh",(hc.offsetHeight+52)+"px")};fit();addEventListener("resize",fit);if("ResizeObserver" in window&&hc)new ResizeObserver(fit).observe(hc);
 const P=[[1,-8,22,19],[.6,10,24,26],[.35,-22,18,33]];
 const B=[...bx.querySelectorAll(".beam")].map((el,i)=>{const p=P[i]||P[2];return{el,w:p[0],base:p[1],amp:p[2],per:p[3]*1000,ph:i*2.1,x:parseFloat(getComputedStyle(el).getPropertyValue("--x"))/100||.5,a:null}});
 let tx=null,ty=null,last=-1e9,run=false,inView=true;bx.classList.add("track");
