@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="../">
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HACS Observatory: tracking human factors and AI in Australian cyber attacks</title>
+<meta name="google-site-verification" content="RdWVyGs2gE1kuUXesWTRiynAnZlV9IaoMGsE7gCJcN4" />
+<meta name="description" content="HACS Observatory tracks the 147 cyber attacks reported in Australia since 4 December 2026, and whether the human factor (phishing, social engineering) or AI was confirmed or leaning.">
+<link rel="canonical" href="https://cyberpsycurity.github.io/HACSobservatory/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HACS Observatory">
+<meta property="og:title" content="HACS Observatory: tracking human factors and AI in Australian cyber attacks">
+<meta property="og:description" content="HACS Observatory tracks the 147 cyber attacks reported in Australia since 4 December 2026, and whether the human factor (phishing, social engineering) or AI was confirmed or leaning.">
+<meta property="og:url" content="https://cyberpsycurity.github.io/HACSobservatory/">
+<meta property="og:image" content="https://cyberpsycurity.github.io/HACSobservatory/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HACS Observatory: human factors and AI in Australian cyber attacks">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HACS Observatory: tracking human factors and AI in Australian cyber attacks">
+<meta name="twitter:description" content="HACS Observatory tracks the 147 cyber attacks reported in Australia since 4 December 2026, and whether the human factor (phishing, social engineering) or AI was confirmed or leaning.">
+<meta name="twitter:image" content="https://cyberpsycurity.github.io/HACSobservatory/assets/share.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "HACS Observatory", "url": "https://cyberpsycurity.github.io/HACSobservatory/", "description": "HACS Observatory tracks the 147 cyber attacks reported in Australia since 4 December 2026, and whether the human factor (phishing, social engineering) or AI was confirmed or leaning.", "inLanguage": "en-AU"}, {"@context": "https://schema.org", "@type": "Dataset", "name": "HACS Observatory incidents", "description": "The 147 cyber attacks reported in Australia since 4 December 2026, with whether a human factor (such as phishing, social engineering or an impersonated IT help desk) or AI was confirmed by the organisation or an official, or leaning (mentioned in reporting but not yet confirmed), with sources for each.", "url": "https://cyberpsycurity.github.io/HACSobservatory/", "isAccessibleForFree": true, "spatialCoverage": {"@type": "Place", "name": "Australia"}, "temporalCoverage": "2026-12-04/..", "dateModified": "2026-12-26", "keywords": ["HACS", "human aspects of cyber security", "cyber attacks", "Australia", "phishing", "social engineering", "AI", "data breach"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cyberpsycurity.github.io/HACSobservatory/data/incidents.json"}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0f3157;--line:#24496f;--ink:#ffffff;--soft:#b9cde2;--sky:#8fd3ff;--pink:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,tr:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{padding:28px 0 36px;border-bottom:1px solid var(--line)}
+.demo{display:inline-block;font-size:13px;color:var(--bg);background:var(--sky);padding:3px 10px;border-radius:99px;font-weight:600}
+h1{font-weight:300;font-size:clamp(32px,6vw,52px);line-height:1.05;margin:14px 0 10px}
+h1 b{font-weight:600}
+h2{font-weight:500;font-size:clamp(24px,3.4vw,32px);line-height:1.1;margin:0 0 14px}
+.lede{color:var(--soft);max-width:68ch;margin:0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);margin-top:28px;align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.figs{margin-top:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.fig{background:var(--bg);padding:16px}
+.fig .n{font-size:clamp(34px,5vw,46px);font-weight:300;line-height:1}
+.fig .n.c{color:var(--sky)}.fig .n.m{color:var(--pink)}
+.fig .l{font-size:14px;color:var(--soft);margin-top:6px}
+.chart h3{font-size:17px;font-weight:500;margin:0 0 4px}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--soft);margin:0 0 14px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.kc{background:var(--sky)}.km{border:2px solid var(--pink)}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.track{display:flex;height:22px;background:var(--bg2);border-radius:4px;overflow:hidden}
+.track .c{background:var(--sky)}.track .m{background:repeating-linear-gradient(135deg,var(--pink) 0 3px,transparent 3px 7px);border-right:2px solid var(--pink)}
+.bar .v{font-size:14px;color:var(--soft);text-align:end}
+[hidden]{display:none!important}
+.band{padding:44px 0;border-bottom:1px solid var(--line)}
+.rule{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.rule{grid-template-columns:minmax(0,1fr)}}
+.rule div{border-top:3px solid var(--sky);padding-top:12px}
+.rule div.m{border-color:var(--pink)}.rule div.t{border-color:var(--soft)}
+.rule h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.rule p{margin:0;color:var(--soft)}
+.scope{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:18px 0 0}
+.scope button{font:inherit;font-size:15px;color:var(--soft);background:transparent;border:0;padding:10px 16px;min-height:44px;cursor:pointer}
+.scope button[aria-pressed="true"]{background:var(--sky);color:var(--bg);font-weight:600}
+.ctx ul{margin:0;padding-left:20px;max-width:80ch}.ctx li{margin:0 0 10px;color:var(--soft)}.ctx li b{color:var(--ink)}.ctx .note{color:var(--soft);max-width:80ch}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.ctl input,.ctl select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-height:44px}
+.ctl input{flex:1 1 220px}
+.ctl select{flex:0 1 auto}
+.count{font-size:14px;color:var(--soft);margin:0 0 8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:start;font-weight:500;color:var(--soft);font-size:14px;border-bottom:1px solid var(--line);padding:8px 10px;white-space:nowrap}
+th button{all:unset;cursor:pointer;min-height:32px}
+th button[aria-sort=ascending]::after{content:" ▲"}th button[aria-sort=descending]::after{content:" ▼"}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--bg2)}
+.org{font-weight:600}
+.sub{color:var(--soft);font-size:14px}
+.chip{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;margin:2px 4px 2px 0;white-space:nowrap}
+.chip.c{background:var(--sky);color:var(--bg);font-weight:600}
+.chip.m{border:1px solid var(--pink);color:var(--pink)}
+.chip.n{color:var(--soft);border:1px solid var(--line)}
+.chip.f{border:1px solid #e39b2d;color:#e39b2d}
+.tier{font-size:13px;color:var(--soft)}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100vh - 40px)}
+dialog::backdrop{background:rgba(3,14,28,.7)}
+.dh{position:sticky;top:0;background:var(--bg);padding:18px 20px 12px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:start}
+.dh h2{margin:0;font-size:26px}
+.x{margin-inline-start:auto;font:inherit;font-size:15px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:6px;min-width:44px;min-height:44px;cursor:pointer}
+.db{padding:16px 20px 24px}
+.db h3{font-size:15px;font-weight:600;color:var(--soft);margin:18px 0 6px}
+.hf{border-inline-start:3px solid var(--sky);padding:4px 0 4px 12px;margin:8px 0}
+.hf.m{border-color:var(--pink)}
+.hf.f{border-color:#e39b2d}
+.hf p{margin:2px 0}
+ul.src{padding-inline-start:18px;margin:0}ul.src li{margin:4px 0}
+ul.cav{padding-inline-start:18px;margin:0;color:var(--soft)}
+footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
+footer p{max-width:80ch}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft);font-size:13px}.stack td:empty{display:none}.bar{grid-template-columns:7.5em minmax(0,1fr) 3em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rule{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{background:#f6f8fb;color:#0b1b2e;border-bottom:0}
+.top .demo{background:#0b1b2e;color:#fff}
+.top h1{color:#0b1b2e}.top .lede{color:#3a4a5e}
+.vs{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:26px 0 10px}
+.vs .side{display:flex;flex-direction:column}.vs .r{text-align:end;align-items:flex-end}
+.vs .lab{font-size:clamp(18px,2.6vw,24px);font-weight:600}
+.vs .big{font-size:clamp(56px,11vw,104px);font-weight:700;line-height:.95}
+.vs .sm{font-size:clamp(15px,2vw,19px);color:#3a4a5e}
+.vs .sm b{color:#0b1b2e}
+.vs .big .of{font-size:.36em;font-weight:600;color:#3a4a5e;margin-left:.15em}
+.def{font-size:15px;color:#3a4a5e;margin:0 0 10px}.def b{color:#0b1b2e}
+#method .def{font-size:inherit;color:var(--soft);margin:0 0 22px;max-width:80ch}#method .def b{color:var(--ink);font-weight:600}
+.impnote{font-size:14px;color:var(--soft);border-left:3px solid var(--pink);padding:2px 0 2px 10px;margin:8px 0 0}
+.ai .lab,.ai .big{color:#b3122e}.hacs .lab,.hacs .big{color:#1d47c8}
+.ebar{position:relative;display:flex;height:clamp(40px,7vw,60px);background:#e3e8ef;border-radius:6px;overflow:hidden}
+.ebar .grp{display:flex}.ebar .grp.r{margin-left:auto;flex-direction:row-reverse}
+.ebar i{display:block;height:100%}
+.ebar::after{content:"";position:absolute;left:50%;top:-6px;bottom:-6px;width:3px;margin-left:-1.5px;background:#0b1b2e}
+.ebar .aic{background:#b3122e}.ebar .aim{background:#f2a3b1}
+.ebar .hc{background:#1d47c8}.ebar .hm{background:#a9c0ff}
+.ekey{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0 0;font-size:15px;color:#3a4a5e}
+.ekey span{white-space:nowrap}.ekey i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.ekey .note{flex-basis:100%;font-size:14px;white-space:normal}
+.goto{background:#0b1b2e;color:#fff}
+.goto .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.goto .lb{display:block;font-size:clamp(15px,1.8vw,19px);color:#c9d4e3;letter-spacing:.02em}
+.goto .url{display:block;font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(24px,4.4vw,52px);line-height:1.1;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.goto .url:hover,.goto .url:focus-visible{text-decoration:underline}
+.goto .full{display:block;margin-top:4px;font-size:clamp(14px,1.6vw,18px);color:#c9d4e3;text-decoration:none;overflow-wrap:anywhere}
+.goto .full:hover,.goto .full:focus-visible{text-decoration:underline}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:18px 0 0}
+.cta .sub{margin:0}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:#0b1b2e;color:#fff;font-weight:600;font-size:17px;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:#1d47c8;color:#fff}
+#loop .lp{display:flex;flex-wrap:wrap;align-items:center;gap:20px 36px;margin-top:16px}
+#loop .lp p{margin:0 0 12px;max-width:52ch}
+#join form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;max-width:760px;margin-top:16px}
+#join label{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--soft)}
+#join input,#join textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-height:44px}
+#join textarea{resize:vertical}
+#join{scroll-margin-top:12px}
+#join .full{grid-column:1/-1}
+#join .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#join .fine{font-size:14px;color:var(--soft);margin:0}
+#join button.btn{border:0;cursor:pointer;justify-self:start;font-family:inherit}
+#join button.btn:disabled{opacity:.6;cursor:default}
+@media(max-width:640px){#join form{grid-template-columns:minmax(0,1fr)}}
+.daily{margin-top:28px;padding-top:18px;border-top:1px solid #d5dde8}
+.daily h2{margin:0 0 4px;font-size:clamp(19px,2.6vw,24px)}
+.daily .sub{color:#3a4a5e;margin:0 0 12px;max-width:80ch}
+.dkey{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.dkey li{display:flex;align-items:center;gap:7px;background:#e8edf4;color:#0b1b2e;border-radius:6px;padding:5px 10px;font-size:14px;font-weight:600}
+.dkey i{width:12px;height:12px;border-radius:2px;display:block}
+.dcard{background:#fff;border:1px solid #dde4ee;border-radius:10px;padding:16px clamp(10px,2vw,18px) 12px}
+.dplot{position:relative;height:clamp(190px,30vw,280px);margin-left:30px}
+.dgrid{position:absolute;inset:0;pointer-events:none}
+.dgrid span{position:absolute;left:0;right:0;border-top:1px solid #e6ebf2}
+.dgrid span b{position:absolute;right:100%;margin-right:8px;transform:translateY(-50%);font-size:12px;font-weight:400;color:#5a6a7e;font-variant-numeric:tabular-nums}
+.dgrid span.z{border-top:1px solid #9aa8ba}
+.dbars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:clamp(2px,.8vw,10px)}
+.dbar{flex:1 1 0;height:100%;display:flex;align-items:flex-end;padding:0;margin:0;border:0;background:transparent;cursor:pointer;font:inherit}
+.dbar .col{position:relative;display:block;width:100%;max-width:56px;height:100%;margin:0 auto}
+.dbar .stk{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden}
+.dbar .stk i{display:block;width:100%}
+.dbar .stk i.gap{background:#fff;flex:0 0 2px}
+.dbar:hover .stk,.dbar:focus-visible .stk,.dbar.on .stk{outline:2px solid #0b1b2e;outline-offset:1px}
+.dbar:focus{outline:none}
+.dx{display:flex;gap:clamp(2px,.8vw,10px);margin:6px 0 0 30px}
+.dx span{flex:1 1 0;text-align:center;font-size:12px;color:#5a6a7e;white-space:nowrap;overflow:visible}
+.dx span.h{visibility:hidden}
+.dtip{position:absolute;z-index:3;top:0;transform:translateX(-50%);background:#0b1b2e;color:#fff;border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.4;pointer-events:none;white-space:nowrap;box-shadow:0 4px 14px rgba(11,27,46,.25)}
+.dtip b{font-weight:600}
+.dtip[hidden]{display:none}
+.dnote{margin:10px 0 0;font-size:13px;color:#5a6a7e;max-width:90ch}
+.baseline{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.baseline h2{margin:0;font-size:clamp(19px,2.6vw,24px)}
+.baseline .vs{margin:14px 0 8px}
+.baseline .vs .big{font-size:clamp(36px,6vw,56px)}
+.baseline .ebar{height:clamp(26px,4.5vw,38px)}
+.baseline .cmp{margin:12px 0 0;font-size:16px;color:#3a4a5e}
+.baseline .sub{margin:8px 0 0;max-width:80ch}
+.tick{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin:20px 0 0;padding:16px 20px 20px;background:#0b1b2e;color:#fff;border-radius:12px}
+.tick .lv{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#b9cde2;flex-basis:100%}
+.tick .dot{width:10px;height:10px;border-radius:50%;background:#ff5c8a;animation:tpulse 1.6s ease-out infinite}
+.tick.run .dot{background:#8fd3ff;animation-duration:.8s}
+.tick.off .dot{background:#6c7f95;animation:none}
+@keyframes tpulse{0%{box-shadow:0 0 0 0 rgba(255,92,138,.65)}70%{box-shadow:0 0 0 12px rgba(255,92,138,0)}100%{box-shadow:0 0 0 0 rgba(255,92,138,0)}}
+.tick .clk{display:flex;align-items:flex-end;gap:6px;font-variant-numeric:tabular-nums}
+.tick .u{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tick .u b{display:block;min-width:1.7em;text-align:center;font-size:clamp(30px,5.5vw,46px);font-weight:700;line-height:1;padding:8px 6px;border-radius:8px;background:linear-gradient(180deg,#17395e 0 49%,#0f2a47 51% 100%);box-shadow:inset 0 0 0 1px #24496f}
+.tick .u small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8fa6bf}
+.tick .sep{font-size:clamp(26px,4.5vw,38px);font-weight:700;color:#4d6f94;padding-bottom:24px}
+.tick .nx{font-size:15px;color:#b9cde2;line-height:1.45}.tick .nx strong{color:#fff;font-weight:600}
+.tick .pr{position:absolute;left:0;bottom:0;height:5px;width:0;background:linear-gradient(90deg,#b3122e,#f2a3b1 48%,#a9c0ff 52%,#1d47c8);transition:width 1s linear}
+.tick.run .pr{width:100%!important;background-size:200% 100%;animation:tsweep 1.2s linear infinite}
+@keyframes tsweep{from{background-position:0 0}to{background-position:-200% 0}}
+@media(max-width:600px){.tick .nx{flex-basis:100%}}
+.tband{position:relative;isolation:isolate}
+.tband .sky{position:absolute;z-index:-1;top:-28px;left:calc(50% - 50vw);width:100vw;height:calc(100% + 36px);pointer-events:none;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 60%);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 60%)}
+.mark{display:inline-block;width:.8em;height:.8em;vertical-align:-.08em;margin-left:.25em;color:#0b1b2e}
+@media(max-width:600px){.tband .sky{opacity:.75}}
+.mtn{display:block;width:100%;height:auto;margin:0;max-height:520px}
+.yodel{background:#f6f8fb;color:#0b1b2e;border-radius:14px;padding:clamp(12px,3vw,28px)}
+.mtn text{font-family:inherit}
+.mtn .clb{transition:transform 1.8s cubic-bezier(.3,.7,.3,1)}
+.mtn .flg{transition:opacity .5s 1.4s}
+.mtn.pre .flg{opacity:0}
+.mtn .bob{animation:mbob .5s ease-in-out 4 alternate}
+@keyframes mbob{to{transform:translateY(-3px)}}
+#map .mapgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start;margin-top:8px}
+@media(max-width:860px){#map .mapgrid{grid-template-columns:minmax(0,1fr)}}
+#map .mapbox{background:radial-gradient(120% 90% at 70% 40%,#123a63 0%,var(--bg) 70%);border:1px solid var(--line);border-radius:14px;padding:clamp(6px,1.5vw,14px)}
+#ausMap{display:block;width:100%;height:auto}
+#ausMap .land{fill:#163f69;stroke:#3a6a98;stroke-width:1.4;stroke-linejoin:round}
+#ausMap .grat{stroke:#1b4670;stroke-width:1;fill:none;stroke-dasharray:2 7}
+#ausMap .glow{fill:url(#heatG);mix-blend-mode:screen;pointer-events:none}
+#ausMap .pin{fill:#ffd2de}
+#ausMap .lead{stroke:#8fb3d6;stroke-width:1.2;fill:none;opacity:.7}
+#ausMap .bub circle{fill:var(--pink);fill-opacity:.9;stroke:#fff;stroke-opacity:.75;stroke-width:2;transition:transform .2s,fill-opacity .2s;transform-box:fill-box;transform-origin:center}
+#ausMap .bub text{fill:#fff;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+#ausMap .bub{cursor:pointer;outline:none}
+#ausMap .bub:hover circle,#ausMap .bub:focus-visible circle,#ausMap .bub.on circle{transform:scale(1.12);fill-opacity:1}
+#ausMap .bub:focus-visible circle{stroke:var(--sky);stroke-width:4}
+#ausMap .bub.on circle{stroke:var(--sky);stroke-width:3.5}
+#ausMap .lab{fill:var(--soft);font-size:24px}
+#ausMap .lab.on{fill:#fff;font-weight:600}
+#ausMap .bub{animation:pop .5s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+#map .cities{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+#map .cities button{font:inherit;font-size:14px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:5px 12px;cursor:pointer}
+#map .cities button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+#map .cities b{font-weight:700;margin-inline-start:4px}
+#map .cityPanel{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+#map .cityPanel h3{margin:0 0 2px;font-size:20px;font-weight:600}
+#map .cityPanel ul{list-style:none;margin:10px 0 0;padding:0}
+#map .cityPanel li{border-top:1px solid var(--line)}
+#map .cityPanel li button{all:unset;display:block;width:100%;box-sizing:border-box;padding:8px 0;cursor:pointer;color:var(--sky)}
+#map .cityPanel li button:hover,#map .cityPanel li button:focus-visible{text-decoration:underline;outline:none}
+#map .cityPanel li .sub{display:block;font-size:13px}
+#map .note{margin:12px 0 0}
+h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family:"Fraunces",Georgia,serif}
+
+/* design layer: drifting light, numbered sections, soft cards */
+.top{position:relative}.top>.wrap{position:relative;z-index:1}
+.band{position:relative;isolation:isolate}
+.blobs{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.band>.blobs{z-index:-1}
+.blobs i{position:absolute;display:block;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,var(--c) 0,transparent 66%);opacity:var(--o,.5);translate:calc(var(--px,0)*var(--k,0)*1px) calc((var(--py,0)*var(--k,0) + var(--sy,0)*var(--ks,0))*1px);animation:var(--a) var(--d,28s) ease-in-out infinite alternate;will-change:transform}
+.blobs .b1{--x:-14%;--y:-6%;--s:min(72vw,820px);--c:rgba(79,116,230,.62);--k:38;--ks:.18;--a:bd1;--d:27s}
+.blobs .b2{--x:58%;--y:-4%;--s:min(62vw,700px);--c:rgba(240,112,140,.58);--k:-30;--ks:.1;--a:bd2;--d:31s}
+.blobs .b3{--x:26%;--y:30%;--s:min(56vw,620px);--c:rgba(150,92,214,.42);--k:22;--ks:.26;--a:bd3;--d:35s;--o:.45}
+.blobs .b4{--x:66%;--y:62%;--s:min(50vw,560px);--c:rgba(143,190,255,.5);--k:-18;--ks:.06;--a:bd1;--d:39s;--o:.4}
+.blobs.dk i{--o:.3;mix-blend-mode:screen}
+.blobs.dk .b1{--c:rgba(79,116,230,.7);--y:-30%;--x:-18%}
+.blobs.dk .b2{--c:rgba(255,92,138,.55);--y:20%;--x:70%}
+@keyframes bd1{0%{transform:translate(0,0) scale(1)}50%{transform:translate(7vw,5vh) scale(1.12)}100%{transform:translate(-3vw,9vh) scale(.94)}}
+@keyframes bd2{0%{transform:translate(0,0) scale(1.05)}50%{transform:translate(-8vw,7vh) scale(.92)}100%{transform:translate(-2vw,-4vh) scale(1.14)}}
+@keyframes bd3{0%{transform:translate(0,0) scale(.95)}50%{transform:translate(6vw,-6vh) scale(1.1)}100%{transform:translate(-7vw,3vh) scale(1)}}
+@media(max-width:700px){.blobs .b3,.blobs .b4{display:none}.blobs i{--k:0!important}.blobs .b1{--s:120vw}.blobs .b2{--s:110vw;--x:40%}}
+.top h1{font-weight:300;font-size:clamp(44px,8.4vw,92px);letter-spacing:-.025em;line-height:.98;margin:18px 0 16px}
+.top h1 .hl{background:linear-gradient(95deg,#1d47c8 0,#6a1b9a 52%,#b3122e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:400}
+.top .lede{font-size:clamp(16px,1.6vw,19px);max-width:62ch}
+.eyb{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:15px;letter-spacing:.02em;color:var(--soft)}
+.eyb b{font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--sky);font-variant-numeric:tabular-nums}
+.eyb i{display:block;height:1px;width:64px;background:currentColor;opacity:.45;transition:width .9s .25s cubic-bezier(.2,.7,.2,1)}
+.top .eyb{color:#3a4a5e}.top .eyb b{color:#1d47c8}
+.band h2{font-weight:300;font-size:clamp(30px,5vw,54px);letter-spacing:-.018em;line-height:1.04;margin:0 0 20px}
+.daily h2,.baseline h2{font-weight:300!important;font-size:clamp(26px,4vw,42px)!important;letter-spacing:-.015em;line-height:1.05}
+.daily,.baseline{border-top:0!important;margin-top:44px!important;padding-top:0!important}
+.rule{gap:clamp(14px,2vw,22px)}
+.rule>div{position:relative;overflow:hidden;isolation:isolate;border-top:0!important;border-radius:22px;padding:24px 24px 28px;background:linear-gradient(165deg,rgba(143,211,255,.10),rgba(15,49,87,.55) 70%);box-shadow:inset 0 0 0 1px rgba(143,211,255,.16);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.rule>div::before{content:"";position:absolute;z-index:-1;width:70%;aspect-ratio:1;right:-18%;top:-30%;border-radius:50%;background:radial-gradient(circle,rgba(79,116,230,.55),transparent 66%);animation:bd2 22s ease-in-out infinite alternate}
+.rule>div.m::before{background:radial-gradient(circle,rgba(255,92,138,.45),transparent 66%);animation-name:bd3}
+.rule>div:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px rgba(143,211,255,.3),0 18px 40px -22px rgba(0,0,0,.6)}
+.rule h3{font-family:"Fraunces",Georgia,serif;font-weight:400!important;font-size:clamp(22px,2.6vw,28px)!important;margin:0 0 10px!important}
+.rule>div:not(.m) h3{color:var(--sky)}.rule>div.m h3{color:var(--pink)}
+.glowc{position:relative}
+.glowc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),var(--gl,rgba(255,255,255,.09)),transparent 45%)}
+.glowc:hover::after{opacity:1}
+.dcard{border:0!important;border-radius:22px!important;background:linear-gradient(170deg,#fff 0,#fbfcfe 100%)!important;box-shadow:0 1px 0 rgba(11,27,46,.04),0 18px 50px -26px rgba(11,27,46,.35);--gl:rgba(79,116,230,.07)}
+.tick{border-radius:22px!important}
+.ebar{border-radius:10px!important}
+#map .mapbox,#map .cityPanel,.yodel{border-radius:22px!important}
+.btn{transition:background .25s,transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(29,71,200,.7)}
+.jsrv .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.jsrv .rv.in{opacity:1;transform:none}
+.jsrv .rv .eyb i{width:0}.jsrv .rv.in .eyb i{width:64px}
+@media(prefers-reduced-motion:reduce){.blobs i{translate:none}.jsrv .rv{opacity:1;transform:none}.eyb i{width:64px!important}}
+
+.hcard{position:relative;isolation:isolate;outline:3px dashed orange}
+.hglow{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.hcard .tband .sky{top:-28px}
+.top .beams{position:absolute;top:-28px;bottom:-24px;left:calc(50% - 50vw);width:100vw;overflow:hidden;outline:4px solid lime;outline-offset:-4px}
+.top .beam{position:absolute;bottom:0;left:var(--x);width:clamp(130px,15vw,240px);height:150%;transform-origin:50% 100%;transform:translateX(-50%) rotate(var(--a0));background:linear-gradient(90deg,transparent 0,rgba(255,0,0,.5) 36%,rgba(255,0,0,.8) 50%,rgba(255,0,0,.5) 64%,transparent 100%);clip-path:polygon(47.5% 100%,52.5% 100%,100% 0,0 0);-webkit-mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.5) 45%,transparent 90%);mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.5) 45%,transparent 90%);animation:sweep var(--d) ease-in-out infinite alternate;will-change:transform}
+.top .beams.track .beam{animation:none}
+.top .sl1{--x:14%;--a0:-30deg;--a1:14deg;--d:19s}
+.top .sl2{--x:58%;--a0:26deg;--a1:-20deg;--d:26s;animation-delay:-9s}
+.top .sl3{--x:90%;--a0:-6deg;--a1:-40deg;--d:33s;animation-delay:-15s}
+@keyframes sweep{from{transform:translateX(-50%) rotate(var(--a0))}to{transform:translateX(-50%) rotate(var(--a1))}}
+@media(max-width:700px){.top .sl3{display:none}.top .beam{width:110px}}
+@media(prefers-reduced-motion:reduce){.top .beam{animation:none}}
+.ebar .gapl{position:absolute;top:0;bottom:0;z-index:1;display:flex;align-items:center;justify-content:center;pointer-events:none;min-width:0;padding:0 6px}
+.ebar .gapl span{background:#e3e8ef;color:#738190;font-size:12px;line-height:1.2;letter-spacing:.01em;padding:2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ebar .gapl .s{display:none}
+@media(max-width:600px){.ebar .gapl .l{display:none}.ebar .gapl .s{display:inline}.ebar .gapl span{font-size:11.5px;padding:2px 6px}}
+.vs .lab .lx{display:block;font-size:.62em;font-weight:500;color:var(--soft);margin-top:1px}
+.vs .lab .lxs{display:none}
+@media(max-width:600px){.vs .lab .lx{display:none}.vs .lab .lxs{display:inline;font-size:.75em;font-weight:500;color:var(--soft)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[▲▼]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <div class="hcard">
+  <div class="hglow" aria-hidden="true"><div class="beams"><i class="beam sl1"></i><i class="beam sl2"></i><i class="beam sl3"></i></div></div>
+  <div class="tband"><svg class="sky" viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false"><g fill="#0b1b2e"><circle cx="389" cy="45" r="1.6" opacity="0.22"/><circle cx="87" cy="161" r="0.8" opacity="0.22"/><circle cx="1092" cy="64" r="0.6" opacity="0.5"/><circle cx="502" cy="72" r="1.2" opacity="0.5"/><circle cx="71" cy="170" r="0.8" opacity="0.22"/><circle cx="693" cy="119" r="0.8" opacity="0.22"/><circle cx="668" cy="40" r="1.0" opacity="0.3"/><circle cx="649" cy="171" r="1.2" opacity="0.3"/><circle cx="124" cy="171" r="0.8" opacity="0.38"/><circle cx="117" cy="214" r="1.2" opacity="0.22"/><circle cx="743" cy="149" r="1.2" opacity="0.5"/><circle cx="933" cy="140" r="1.0" opacity="0.38"/><circle cx="360" cy="238" r="1.6" opacity="0.3"/><circle cx="98" cy="90" r="1.0" opacity="0.38"/><circle cx="875" cy="86" r="0.6" opacity="0.22"/><circle cx="614" cy="49" r="0.8" opacity="0.3"/><circle cx="1120" cy="127" r="1.6" opacity="0.22"/><circle cx="917" cy="172" r="0.8" opacity="0.38"/><circle cx="834" cy="178" r="1.2" opacity="0.5"/><circle cx="83" cy="28" r="0.8" opacity="0.5"/><circle cx="836" cy="19" r="1.6" opacity="0.38"/><circle cx="777" cy="298" r="1.0" opacity="0.38"/><circle cx="860" cy="266" r="0.8" opacity="0.22"/><circle cx="1129" cy="107" r="1.2" opacity="0.22"/><circle cx="592" cy="65" r="0.8" opacity="0.3"/><circle cx="886" cy="119" r="1.0" opacity="0.22"/><circle cx="200" cy="120" r="0.8" opacity="0.3"/><circle cx="983" cy="259" r="0.8" opacity="0.5"/><circle cx="1184" cy="205" r="1.0" opacity="0.3"/><circle cx="181" cy="53" r="0.8" opacity="0.3"/><circle cx="14" cy="249" r="0.8" opacity="0.38"/><circle cx="338" cy="44" r="1.2" opacity="0.38"/><circle cx="732" cy="96" r="0.8" opacity="0.22"/><circle cx="548" cy="261" r="1.6" opacity="0.5"/><circle cx="478" cy="118" r="1.0" opacity="0.5"/><circle cx="75" cy="20" r="0.8" opacity="0.5"/><circle cx="195" cy="102" r="0.6" opacity="0.22"/><circle cx="0" cy="45" r="0.6" opacity="0.38"/><circle cx="736" cy="21" r="0.8" opacity="0.5"/><circle cx="178" cy="76" r="0.8" opacity="0.38"/><circle cx="569" cy="35" r="1.0" opacity="0.5"/><circle cx="576" cy="94" r="0.8" opacity="0.22"/><circle cx="900" cy="222" r="1.0" opacity="0.3"/><circle cx="620" cy="62" r="1.2" opacity="0.38"/><circle cx="176" cy="163" r="0.6" opacity="0.38"/><circle cx="1174" cy="259" r="1.6" opacity="0.38"/><circle cx="622" cy="272" r="0.8" opacity="0.3"/><circle cx="639" cy="234" r="0.8" opacity="0.3"/><circle cx="736" cy="237" r="0.8" opacity="0.3"/><circle cx="982" cy="222" r="0.8" opacity="0.3"/><circle cx="621" cy="107" r="0.6" opacity="0.22"/><circle cx="948" cy="142" r="0.8" opacity="0.38"/><circle cx="537" cy="281" r="0.8" opacity="0.38"/><circle cx="97" cy="31" r="1.0" opacity="0.3"/><circle cx="405" cy="145" r="1.2" opacity="0.22"/><circle cx="575" cy="196" r="1.6" opacity="0.22"/><circle cx="1002" cy="36" r="1.0" opacity="0.3"/><circle cx="574" cy="54" r="1.6" opacity="0.38"/><circle cx="104" cy="284" r="1.6" opacity="0.5"/><circle cx="556" cy="223" r="0.6" opacity="0.3"/><circle cx="204" cy="38" r="0.8" opacity="0.5"/><circle cx="968" cy="44" r="1.2" opacity="0.5"/><circle cx="789" cy="105" r="1.2" opacity="0.3"/><circle cx="26" cy="240" r="1.6" opacity="0.22"/><circle cx="632" cy="280" r="1.0" opacity="0.3"/><circle cx="991" cy="63" r="0.8" opacity="0.3"/><circle cx="352" cy="72" r="1.2" opacity="0.38"/><circle cx="311" cy="126" r="0.8" opacity="0.22"/><circle cx="1092" cy="106" r="1.0" opacity="0.5"/><circle cx="993" cy="263" r="0.8" opacity="0.3"/><circle cx="628" cy="6" r="1.0" opacity="0.3"/><circle cx="730" cy="233" r="0.8" opacity="0.3"/><circle cx="170" cy="186" r="0.6" opacity="0.22"/><circle cx="391" cy="156" r="1.2" opacity="0.5"/><circle cx="941" cy="32" r="1.2" opacity="0.22"/><circle cx="298" cy="83" r="0.6" opacity="0.5"/><circle cx="674" cy="228" r="0.6" opacity="0.5"/><circle cx="391" cy="292" r="1.2" opacity="0.3"/><circle cx="831" cy="136" r="1.2" opacity="0.5"/><circle cx="609" cy="74" r="1.2" opacity="0.38"/><circle cx="1107" cy="268" r="0.8" opacity="0.5"/><circle cx="165" cy="36" r="1.0" opacity="0.38"/><circle cx="87" cy="72" r="0.6" opacity="0.3"/><circle cx="803" cy="235" r="0.8" opacity="0.38"/><circle cx="172" cy="265" r="1.0" opacity="0.3"/><circle cx="896" cy="28" r="1.0" opacity="0.3"/><circle cx="1188" cy="250" r="0.8" opacity="0.5"/><circle cx="1193" cy="121" r="1.0" opacity="0.3"/><circle cx="428" cy="28" r="0.8" opacity="0.22"/><circle cx="406" cy="138" r="1.6" opacity="0.22"/><circle cx="461" cy="155" r="0.8" opacity="0.22"/><circle cx="135" cy="276" r="0.8" opacity="0.22"/><circle cx="101" cy="82" r="0.8" opacity="0.38"/><circle cx="907" cy="246" r="1.6" opacity="0.38"/><circle cx="487" cy="161" r="1.2" opacity="0.5"/><circle cx="841" cy="27" r="0.6" opacity="0.3"/><circle cx="510" cy="22" r="0.6" opacity="0.22"/><circle cx="962" cy="25" r="0.8" opacity="0.22"/><circle cx="317" cy="37" r="0.6" opacity="0.38"/><circle cx="1193" cy="125" r="0.8" opacity="0.3"/><circle cx="52" cy="213" r="0.6" opacity="0.3"/><circle cx="314" cy="54" r="0.8" opacity="0.38"/><circle cx="637" cy="62" r="1.0" opacity="0.3"/><circle cx="325" cy="241" r="0.8" opacity="0.22"/><circle cx="18" cy="220" r="1.2" opacity="0.3"/><circle cx="617" cy="74" r="1.0" opacity="0.22"/><circle cx="790" cy="195" r="1.6" opacity="0.5"/><circle cx="655" cy="267" r="1.2" opacity="0.38"/><circle cx="825" cy="295" r="0.8" opacity="0.3"/><circle cx="999" cy="212" r="1.6" opacity="0.3"/><circle cx="486" cy="104" r="0.6" opacity="0.3"/><circle cx="17" cy="188" r="0.8" opacity="0.5"/><circle cx="196" cy="25" r="1.0" opacity="0.38"/><circle cx="719" cy="208" r="0.6" opacity="0.5"/><circle cx="222" cy="81" r="0.6" opacity="0.38"/><circle cx="437" cy="99" r="1.2" opacity="0.38"/><circle cx="293" cy="290" r="0.8" opacity="0.3"/><circle cx="428" cy="0" r="1.0" opacity="0.22"/><circle cx="570" cy="151" r="0.8" opacity="0.3"/><circle cx="606" cy="1" r="0.8" opacity="0.22"/></g><g stroke="#1d47c8" stroke-width="1" opacity=".22"><line x1="760" y1="60" x2="830" y2="40"/><line x1="830" y1="40" x2="900" y2="85"/><line x1="900" y1="85" x2="870" y2="150"/><line x1="870" y1="150" x2="800" y2="135"/><line x1="800" y1="135" x2="760" y2="60"/><line x1="900" y1="85" x2="960" y2="130"/><line x1="870" y1="150" x2="960" y2="130"/><line x1="1010" y1="200" x2="1080" y2="170"/><line x1="1080" y1="170" x2="1140" y2="215"/><line x1="1140" y1="215" x2="1100" y2="260"/><line x1="1100" y1="260" x2="1040" y2="250"/><line x1="1040" y1="250" x2="1010" y2="200"/><line x1="1080" y1="170" x2="1100" y2="260"/><line x1="620" y1="215" x2="690" y2="245"/><line x1="690" y1="245" x2="735" y2="205"/><line x1="735" y1="205" x2="700" y2="170"/><line x1="700" y1="170" x2="620" y2="215"/><line x1="1050" y1="50" x2="1120" y2="80"/><line x1="1120" y1="80" x2="1170" y2="35"/></g><g fill="#1d47c8" opacity=".38"><circle cx="760" cy="60" r="2.2"/><circle cx="830" cy="40" r="2.2"/><circle cx="900" cy="85" r="2.2"/><circle cx="870" cy="150" r="2.2"/><circle cx="800" cy="135" r="2.2"/><circle cx="960" cy="130" r="2.2"/><circle cx="1010" cy="200" r="2.2"/><circle cx="1080" cy="170" r="2.2"/><circle cx="1140" cy="215" r="2.2"/><circle cx="1100" cy="260" r="2.2"/><circle cx="1040" cy="250" r="2.2"/><circle cx="620" cy="215" r="2.2"/><circle cx="690" cy="245" r="2.2"/><circle cx="735" cy="205" r="2.2"/><circle cx="700" cy="170" r="2.2"/><circle cx="1050" cy="50" r="2.2"/><circle cx="1120" cy="80" r="2.2"/><circle cx="1170" cy="35" r="2.2"/></g></svg>
+  <span class="demo">Demo, checked by hand against the sources listed</span>
+  <h1>HACS <span class="hl">Observatory</span><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(35 20 24)"><path d="M6 22 A14 8 0 0 0 34 22 Z"/><path d="M20 22 V11"/><circle cx="20" cy="9.5" r="1.8" fill="currentColor" stroke="none"/></g><path d="M18 31 L13 43 M22 31 L28 43 M10 43 H31"/><path d="M33 9 a6 6 0 0 1 6 6" stroke="#b3122e"/><path d="M33 3.5 a11.5 11.5 0 0 1 11.5 11.5" stroke="#1d47c8"/></svg><br><span id="headline">Australia's cyber attacks since 4 December 2026</span></h1>
+  <p class="lede">Since 4 December, Australian organisations have reported <span id="ledeN">147</span> cyber attacks. For each one we record whether AI was involved, whether a human factor was involved (such as phishing, social engineering or an impersonated IT help desk), or both. Each is either confirmed or leaning.</p>
+  </div>
+  <div id="figs" aria-live="polite"></div>
+  <div class="tick" id="tick" role="timer" aria-live="off"><div class="lv"><i class="dot"></i><span id="tLab">Next check for new incidents</span></div><div class="clk" id="tClk"></div><div class="nx" id="tNx"></div><i class="pr" id="tPr"></i></div>
+  <div class="cta" id="joinCta" hidden><a class="btn" href="#join">Join the community</a></div>
+  </div>
+  <section class="daily" id="daily" aria-labelledby="dailyHead">
+   <p class="eyb" aria-hidden="true"><b>01</b>The wave so far<i></i></p><h2 id="dailyHead">Day by day</h2>
+   <p class="sub">AI and human factor tags on the attacks reported each day.</p>
+   <ul class="dkey"><li><i style="background:#1d47c8"></i>Human factor only, confirmed</li><li><i style="background:#a9c0ff"></i>Human factor only, leaning</li><li><i style="background:#6a1b9a"></i>Both, one side confirmed</li><li><i style="background:#cda6e6"></i>Both, leaning</li><li><i style="background:#f2a3b1"></i>AI only, leaning</li><li><i style="background:#b3122e"></i>AI only, confirmed</li><li><i style="background:#cfd6e0"></i>Neither</li><li><i style="background:#e39b2d"></i>Neither, but customers phished after the breach</li></ul>
+   <div class="dcard"><div id="dailyChart"><p class="sub">Loading…</p></div></div>
+  </section>
+  <section class="baseline" id="baseline" aria-labelledby="baselineHead">
+   <p class="eyb" aria-hidden="true"><b>02</b>For comparison<i></i></p><h2 id="baselineHead">Before the wave: 4 June to 3 December 2026</h2>
+   <div id="baselineFigs"><p class="sub">Loading the six months before the wave…</p></div>
+  </section>
+ </div>
+</header>
+
+<section class="band" id="method">
+ <div class="blobs dk" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>03</b>Method<i></i></p><h2>How we count</h2>
+  <p class="def"><b>HACS (human aspects of cyber security):</b> the attack worked by targeting people rather than only technology, for example phishing, social engineering or an impersonated IT help desk.</p>
+  <div class="rule">
+   <div><h3>Confirmed</h3><p>Confirmed means a company, official or spokesperson (named or not) linked the human factor or AI to that attack.</p></div>
+   <div class="m"><h3>Leaning</h3><p>Leaning means the human factor or AI was mentioned in surrounding reporting but not yet confirmed for that attack. Ads, stories about other attacks, and advice to watch for scams afterwards don't count.</p></div>
+  </div>
+  <p class="note">Impersonation attacks such as fake IT staff calls may use AI, for example synthetic voices. We only count AI for an attack when reporting raises it, so these can be undercounted on the AI side.</p>
+ </div>
+</section>
+
+<section class="band ctx" id="context">
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>04</b>Context<i></i></p><h2>What officials have said</h2>
+  <p class="note">These general comments appear in coverage of most of the attacks listed, which is why those incidents show AI and a human factor as leaning. None of them links either to a particular attack.</p>
+  <ul>
+   <li><b>Australian Signals Directorate:</b> its head said AI is speeding up attacks. <a href="https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496" target="_blank" rel="noopener">ABC News, 11 Dec</a></li>
+   <li><b>Prime Minister:</b> said AI is contributing to the rise in these incidents. <a href="https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496" target="_blank" rel="noopener">ABC News, 11 Dec</a></li>
+   <li><b>Home Affairs Minister:</b> called it part of a global rise in AI-enabled hacking. <a href="https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount" target="_blank" rel="noopener">Al Jazeera, 9 Dec</a></li>
+   <li><b>Australian Cyber Security Centre alert:</b> criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says this is separate from the attacks listed here, so it counts as a mention of a human factor, never a confirmation. <a href="https://cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls" target="_blank" rel="noopener">cyber.gov.au</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="incidents">
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>05</b>The list<i></i></p><h2>Incidents</h2>
+  <div class="ctl" role="search">
+   <input id="q" type="search" placeholder="Search organisation, method or sector" aria-label="Search incidents">
+   <select id="fHf" aria-label="Human aspects (HACS)">
+    <option value="">HACS: any</option><option value="confirmed">HACS confirmed</option><option value="mentioned">HACS confirmed or leaning</option><option value="none">No HACS</option>
+   </select>
+   <select id="fAi" aria-label="AI">
+    <option value="">AI: any</option><option value="confirmed">AI confirmed</option><option value="mentioned">AI confirmed or leaning</option><option value="none">No AI</option>
+   </select>
+  </div>
+  <p class="count" id="count">Loading incidents…</p>
+  <table class="stack">
+   <thead><tr>
+    <th><button data-k="date_reported" aria-sort="descending">Reported</button></th>
+    <th><button data-k="org">Organisation</button></th>
+    <th><button data-k="hf">Human factor</button></th>
+    <th><button data-k="ai">AI</button></th>
+   </tr></thead>
+   <tbody id="rows"></tbody>
+  </table>
+ </div>
+</section>
+
+<section class="band" id="map">
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>06</b>Places<i></i></p><h2>Where the reports come from</h2>
+  <p class="sub note" id="mapNote">National organisations are placed at their head office (the Australian head office for overseas firms). Local incidents are placed where they happened.</p>
+  <div class="mapgrid">
+   <div class="mapbox"><svg id="ausMap" role="img" aria-labelledby="mapTitle"><title id="mapTitle">Map of Australia with a bubble for each city, sized by number of incidents</title></svg></div>
+   <div>
+    <ul class="cities" id="cityList" aria-label="Cities"></ul>
+    <div class="cityPanel" id="cityPanel" aria-live="polite"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="join" hidden>
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>07</b>Community<i></i></p><h2>Join the community</h2>
+  <form id="joinForm" method="POST" accept-charset="utf-8">
+   <label>Name<input name="name" autocomplete="name" required></label>
+   <label>Email<input name="email" type="email" autocomplete="email" required></label>
+   <label>Organisation (optional)<input name="organisation" autocomplete="organization"></label>
+   <label class="full">What interests you (optional)<textarea name="interests" rows="3"></textarea></label>
+   <div class="hp" aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+   <p class="fine full">Your details are used only for Observatory updates. To be removed, email <a href="mailto:hacsobservatory@outlook.com">hacsobservatory@outlook.com</a>.</p>
+   <button class="btn" type="submit">Join</button>
+  </form>
+  <p id="joinDone" hidden>Thanks for joining.</p>
+  <p id="joinErr" class="fine" role="alert" hidden>That didn't go through. Please try again, or email hacsobservatory@outlook.com.</p>
+ </div>
+</section>
+<section class="band" id="yodeller">
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>08</b>Just for fun<i></i></p><h2>Yodeller mode</h2>
+  <div class="yodel" id="yodel"></div>
+ </div>
+</section>
+<section class="band" id="loop">
+ <div class="blobs dk" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>09</b>Updates<i></i></p><h2>Stay in the loop</h2>
+  <div class="lp">
+   <div><p>Want to hear when the observatory changes?</p><a class="btn" href="mailto:hacsobservatory@outlook.com?subject=Keep%20me%20in%20the%20loop%20on%20HACS%20Observatory%20updates">Keep me in the loop</a></div>
+  </div>
+ </div>
+</section>
+<footer>
+ <div class="wrap">
+  <p>This is a demonstration. Each incident was checked against the sources linked in its detail view on the date shown there. Organisations' own accounts can be incomplete, and many of these attacks are still being investigated.</p>
+  <p>The method, coding rules and data are on <a href="https://github.com/cyberpsycurity/HACSobservatory">GitHub</a>.</p>
+  <p>Visits are counted with GoatCounter, which doesn't store IP addresses or use cookies.</p>
+  <p id="updated"></p>
+ </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+ <div class="dh"><div><h2 id="dTitle"></h2><div class="sub" id="dSub"></div></div><button class="x" id="dClose" aria-label="Close">✕</button></div>
+ <div class="db" id="dBody"></div>
+</dialog>
+
+<script>
+{
+const HF={social_engineering:"Social engineering",phishing:"Phishing",vishing:"Voice phishing",help_desk:"IT help desk compromise",insider:"Insider",mfa_fatigue:"MFA fatigue",credential_misuse:"Credential misuse",other:"Other"};
+const TIER={primary:"Organisation or official",secondary:"News report",tertiary:"Unreliable site"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
+const $=id=>document.getElementById(id);
+const RANK={confirmed:2,mentioned:1,none:0};
+let lastCheck="";let data=[],sortK="date_reported",sortDir=-1,source="file";
+
+const hfOf=i=>Array.isArray(i.human)?i.human:[];
+const hfLevel=i=>{const h=hfOf(i);return h.some(x=>x.status==="confirmed")?"confirmed":h.length?"mentioned":"none"};
+const aiLevel=i=>i.ai&&i.ai.confirmed?"confirmed":i.ai&&i.ai.mentioned?"mentioned":"none";
+const fmtDate=d=>{if(!d)return "";const p=String(d).split("-");const m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];return p.length===3?`${+p[2]} ${m[+p[1]-1]} ${p[0]}`:p.length===2?`${m[+p[1]-1]} ${p[0]}`:p[0]};
+
+function chip(l,types){
+ const t=types&&types.length?": "+types.map(x=>esc(HF[x]||x)).join(", "):"";
+ return l==="confirmed"?`<span class="chip c">Confirmed${t}</span>`:l==="mentioned"?`<span class="chip m">Leaning</span>`:'<span class="chip n">None</span>';
+}
+const hfTypes=i=>{const l=hfLevel(i);return [...new Set(hfOf(i).filter(x=>l!=="confirmed"||x.status==="confirmed").map(x=>x.label||x.type))]};
+const aiTypes=i=>i.ai&&i.ai.label?[i.ai.label]:[];
+const followOn=i=>!!(i.followon_phishing&&hfLevel(i)==="none");
+const foChip=i=>followOn(i)?'<span class="chip f">Phished after the breach</span>':"";
+const impersonation=i=>!(i.ai&&i.ai.confirmed)&&hfOf(i).some(x=>/imperson|phishing call|voice/i.test(x.label||"")||x.type==="vishing"||x.type==="help_desk");
+const impNote=i=>impersonation(i)?`<p class="impnote">Impersonation calls like this may use AI, for example a synthetic voice. ${aiLevel(i)==="mentioned"?"Reporting hasn't linked AI to this attack, so it isn't confirmed on the AI side.":"Reporting hasn't raised AI for this attack, so it isn't counted on the AI side."}</p>`:"";
+
+// Day-by-day bars: per reported day, human factor and AI tags (confirmed and leaning), built from the incidents.
+function drawDaily(){
+ const el=$("dailyChart");if(!el)return;
+ const days=[...new Set(data.map(i=>i.date_reported).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")))].sort();
+ if(!days.length){el.innerHTML='<p class="sub">No incidents yet.</p>';return}
+ const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Adelaide"}).format(new Date());
+ const end=days[days.length-1]>today?days[days.length-1]:today,list=[];
+ for(let t=Date.parse(days[0]+"T00:00:00Z");t<=Date.parse(end+"T00:00:00Z");t+=864e5)list.push(new Date(t).toISOString().slice(0,10));
+ const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],lab=d=>`${+d.slice(8)} ${M[+d.slice(5,7)-1]}`;
+ const rows=list.map(d=>{const D=data.filter(i=>i.date_reported===d),hs=i=>hfLevel(i)!=="none",as=i=>aiLevel(i)!=="none",cf=i=>hfLevel(i)==="confirmed"||aiLevel(i)==="confirmed",H=D.filter(i=>hs(i)&&!as(i)),A=D.filter(i=>as(i)&&!hs(i)),B=D.filter(i=>hs(i)&&as(i));
+  return {d,n:D.length,hc:H.filter(i=>hfLevel(i)==="confirmed").length,hl:H.filter(i=>hfLevel(i)!=="confirmed").length,bc:B.filter(cf).length,bl:B.filter(i=>!cf(i)).length,ac:A.filter(i=>aiLevel(i)==="confirmed").length,al:A.filter(i=>aiLevel(i)!=="confirmed").length,x:D.filter(i=>!hs(i)&&!as(i)&&!followOn(i)).length,f:D.filter(i=>!hs(i)&&!as(i)&&followOn(i)).length}});
+ const top=Math.max(1,...rows.map(r=>r.n));
+ const step=[1,2,5,10,20,50,100].find(s=>top/s<=5)||Math.ceil(top/5),max=Math.ceil(top/step)*step;
+ let grid="";for(let v=0;v<=max;v+=step)grid+=`<span class="${v?"":"z"}" style="bottom:${(v/max*100).toFixed(2)}%"><b>${v}</b></span>`;
+ const pct=x=>(x/max*100).toFixed(2)+"%";
+ const bars=rows.map((r,k)=>{const tot=r.n;
+  const seg=(x,c)=>x?`<i style="flex:${x} 1 0;min-height:1px;background:${c}"></i>`:"";
+  const g=[[seg(r.hc,"#1d47c8"),seg(r.hl,"#a9c0ff")],[seg(r.bc,"#6a1b9a"),seg(r.bl,"#cda6e6")],[seg(r.al,"#f2a3b1"),seg(r.ac,"#b3122e")],[seg(r.f,"#e39b2d"),seg(r.x,"#cfd6e0")]].map(x=>x.join("")).filter(Boolean).join('<i class="gap"></i>');
+  const say=`${lab(r.d)}: ${r.n} attack${r.n===1?"":"s"} reported. Human factor only: ${r.hc} confirmed, ${r.hl} leaning. Both: ${r.bc} with one side confirmed, ${r.bl} leaning. AI only: ${r.ac} confirmed, ${r.al} leaning. Neither: ${r.x+r.f}${r.f?`, including ${r.f} phished after the breach`:""}.`;
+  return `<button type="button" class="dbar" data-k="${k}" aria-label="${esc(say)}"><span class="col">${tot?`<span class="stk" style="height:${pct(tot)}">${g}</span>`:""}</span></button>`}).join("");
+ el.innerHTML=`<div class="dplot"><div class="dgrid" aria-hidden="true">${grid}</div><div class="dbars">${bars}</div><div class="dtip" id="dTip" hidden></div></div><div class="dx" aria-hidden="true">${rows.map(r=>`<span>${lab(r.d)}</span>`).join("")}</div>`;
+ const tip=$("dTip"),plot=el.querySelector(".dplot");
+ const show=b=>{const r=rows[+b.dataset.k];el.querySelectorAll(".dbar.on").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+  tip.innerHTML=`<b>${lab(r.d)}</b> · ${r.n} attack${r.n===1?"":"s"} reported<br>Human factor only: ${r.hc} confirmed, ${r.hl} leaning<br>Both: ${r.bc} one side confirmed, ${r.bl} leaning<br>AI only: ${r.ac} confirmed, ${r.al} leaning<br>Neither: ${r.x+r.f}${r.f?`<br>Phished after the breach: ${r.f}`:""}`;
+  tip.hidden=false;const pb=plot.getBoundingClientRect(),bb=b.getBoundingClientRect(),w=tip.offsetWidth;
+  let x=bb.left+bb.width/2-pb.left;x=Math.max(w/2-30,Math.min(pb.width-w/2+4,x));tip.style.left=x+"px";};
+ const hide=()=>{tip.hidden=true;el.querySelectorAll(".dbar.on").forEach(x=>x.classList.remove("on"))};
+ el.querySelectorAll(".dbar").forEach(b=>{b.addEventListener("pointerenter",()=>show(b));b.addEventListener("focus",()=>show(b));b.addEventListener("click",()=>show(b));b.addEventListener("blur",hide)});
+ plot.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")hide()});
+ const lbls=el.querySelectorAll(".dx span"),every=Math.max(1,Math.ceil(rows.length*48/(plot.clientWidth||900)));
+ lbls.forEach((x,k)=>x.classList.toggle("h",(rows.length-1-k)%every!==0));
+ if(!drawDaily.rs){drawDaily.rs=1;let t;addEventListener("resize",()=>{clearTimeout(t);t=setTimeout(drawDaily,150)})}
+}
+
+function summary(){
+ const n=data.length,cnt=(f,l)=>data.filter(i=>f(i)===l).length;
+ const ac=cnt(aiLevel,"confirmed"),am=n-cnt(aiLevel,"none"),hc=cnt(hfLevel,"confirmed"),hm=n-cnt(hfLevel,"none");
+ $("headline").textContent=n?`${n} Australian cyber attacks since 4 December`:"Australia's cyber attacks since 4 December 2026";
+ const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%";
+ const nn=data.filter(i=>aiLevel(i)==="none"&&hfLevel(i)==="none").length;
+ const std=`<div class="vs"><div class="side hacs"><span class="lab">Human aspects <span class="lxs">(HACS)</span><span class="lx">(of cyber security; aka HACS)</span></span><span class="big">${hc}<span class="of"> confirmed</span></span><span class="sm"><b>${hm-hc}</b> leaning HACS</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${ac}<span class="of"> confirmed</span></span><span class="sm"><b>${am-ac}</b> leaning AI</span></div></div>
+  <div class="ebar" role="img" aria-label="Out of ${n} attacks: human factor confirmed in ${hc}, leaning in ${hm-hc}. AI confirmed in ${ac}, leaning in ${am-ac}."><div class="grp" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div><div class="grp r" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div>${2*n-hm-am>0?`<div class="gapl" style="left:${w(hm)};right:${w(am)}"><span class="l">No cause confirmed or suggested</span><span class="s">No cause yet</span></div>`:""}</div>
+  <div class="ekey"><span><i style="background:#1d47c8"></i>Human factor confirmed</span><span><i style="background:#a9c0ff"></i>Human factor leaning</span><span><i style="background:#f2a3b1"></i>AI leaning</span><span><i class="aic" style="background:#b3122e"></i>AI confirmed</span><span class="note">The bar spans ${2*n}: each side reaches the middle line at ${n}, the number of attacks, and the bar grows as attacks are added. The blank in the middle is attacks with no link to that side yet, and ${nn} attacks have no cause confirmed or suggested for either. Dark = confirmed by the organisation or an official. Light = leaning: mentioned in coverage, not yet confirmed.</span></div>`;
+ $("figs").innerHTML=std;
+ drawYodel(n,am,ac,hm,hc);
+ drawDaily();
+ drawBaseline();
+}
+
+// Six-month baseline: a fixed set coded on 14 Dec 2026 (rechecked 24 Dec), kept in its own file. Same rules and scale as the live bar.
+let base=null;
+function drawBaseline(){
+ const el=$("baselineFigs");if(!el||!base)return;
+ const rows=base,n=rows.length,cnt=(f,l)=>rows.filter(i=>f(i)===l).length;
+ const ac=cnt(aiLevel,"confirmed"),am=n-cnt(aiLevel,"none"),hc=cnt(hfLevel,"confirmed"),hm=n-cnt(hfLevel,"none");
+ const SCALE=Math.max(1,2*n),w=x=>(x/SCALE*100).toFixed(2)+"%",pc=(x,t)=>t?Math.round(x/t*100)+"%":"0%";
+ const L=data.length,lam=L-data.filter(i=>aiLevel(i)==="none").length,lhm=L-data.filter(i=>hfLevel(i)==="none").length,lac=data.filter(i=>aiLevel(i)==="confirmed").length,lhc=data.filter(i=>hfLevel(i)==="confirmed").length;
+ el.innerHTML=`<div class="vs"><div class="side hacs"><span class="lab">Human aspects <span class="lxs">(HACS)</span><span class="lx">(of cyber security; aka HACS)</span></span><span class="big">${hc}<span class="of"> confirmed</span></span><span class="sm"><b>${hm-hc}</b> leaned HACS</span></div><div class="side r ai"><span class="lab">AI</span><span class="big">${ac}<span class="of"> confirmed</span></span><span class="sm"><b>${am-ac}</b> leaned AI</span></div></div>
+  <div class="ebar" role="img" aria-label="Out of ${n} attacks reported 4 June to 3 December 2026: human factor confirmed in ${hc}, leaned in ${hm-hc}. AI confirmed in ${ac}, leaned in ${am-ac}."><div class="grp" style="width:${w(hm)}"><i class="hc" style="width:${hm?(hc/hm*100).toFixed(2):0}%;flex:none"></i><i class="hm" style="flex:1"></i></div><div class="grp r" style="width:${w(am)}"><i class="aic" style="width:${am?(ac/am*100).toFixed(2):0}%;flex:none"></i><i class="aim" style="flex:1"></i></div></div>
+  <p class="cmp">Of the ${n} attacks in those six months, the human factor was confirmed in ${pc(hc,n)} and AI in ${pc(ac,n)} (one attack could count for both).${L?` Since 4 December it is ${pc(lhc,L)} and ${pc(lac,L)}.`:""} Confirmed or leaned: human factor ${pc(hm,n)} and AI ${pc(am,n)} before the wave${L?`, against ${pc(lhm,L)} and ${pc(lam,L)} confirmed or leaning since`:""}.</p>
+  <p class="sub">A fixed snapshot of Australian attacks first reported in the six months before the wave, coded on 14 December 2026 and rechecked on 24 December 2026, with the same rules and colours as the bar above. It spans ${2*n}, twice the number of attacks. It includes only attacks that the organisation or an official confirmed had happened. Coverage was thinner before the wave, so the confirmed figures are the fairer comparison.</p>`;
+}
+fetch("data/baseline-6mo.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(Array.isArray(j)){base=j.filter(i=>i&&i.id&&i.org&&i.status!=="withdrawn");drawBaseline()}}).catch(()=>{const el=$("baselineFigs");if(el)el.innerHTML='<p class="sub">The six months before the wave could not be loaded.</p>'});
+
+function render(){
+ const q=$("q").value.trim().toLowerCase(),fh=$("fHf").value,fa=$("fAi").value;
+ let list=data.filter(i=>{
+  if(q&&![i.org,i.method,i.sector,i.impact].join(" ").toLowerCase().includes(q))return false;
+  const ok=(l,f)=>!f||(f==="mentioned"?l!=="none":l===f);
+  if(!ok(hfLevel(i),fh))return false;
+  if(!ok(aiLevel(i),fa))return false;return true});
+ const val=i=>sortK==="ai"?RANK[aiLevel(i)]:sortK==="hf"?RANK[hfLevel(i)]:String(i[sortK]??"").toLowerCase();
+ list.sort((a,b)=>{const x=val(a),y=val(b);return (x<y?-1:x>y?1:0)*sortDir});
+ $("count").textContent=`Showing ${list.length} of ${data.length} incidents. Select one for what happened and the sources.`;
+ $("rows").innerHTML=list.map(i=>`<tr tabindex="0" data-id="${esc(i.id)}"><td>${esc(fmtDate(i.date_reported))}</td><td><span class="org">${esc(i.org)}</span><div class="sub">${esc(i.sector)}</div></td><td>${chip(hfLevel(i),hfTypes(i))}${foChip(i)}</td><td>${chip(aiLevel(i),aiTypes(i))}</td></tr>`).join("");
+}
+
+function srcLink(s){if(!s)return"";const u=safeUrl(s.url);const lab=esc(s.label||u);return `${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${lab}</a>`:lab} <span class="tier">(${esc(TIER[s.tier]||s.tier||"")})</span>`}
+
+function openDetail(id){
+ const i=data.find(x=>x.id===id);if(!i)return;
+ $("dTitle").textContent=i.org;
+ $("dSub").textContent=`${i.sector} · attack ${fmtDate(i.incident_date)||"date not stated"} · reported ${fmtDate(i.date_reported)}`;
+ const h=hfOf(i),ai=i.ai||{};
+ $("dBody").innerHTML=`
+  <h3>What happened</h3><p>${esc(i.method)}</p>
+  ${i.impact?`<h3>Impact</h3><p>${esc(i.impact)}</p>`:""}
+  <h3>Human factor</h3>
+  ${h.length?h.map(x=>`<div class="hf ${x.status==="confirmed"?"":"m"}"><p>${chip(x.status,[x.label||x.type])}</p><p>${esc(x.note)}</p><p class="sub">Source: ${srcLink(x.source)}</p></div>`).join(""):"<p class=\"sub\">None in the coverage checked.</p>"}
+  ${followOn(i)?`<div class="hf f"><p>${foChip(i)}</p><p>${esc(i.followon_phishing.note||"Customers were sent scam messages after the breach. That came after the attack, so it is shown in its own colour but not counted as a human factor.")}</p></div>`:""}
+  ${impNote(i)}
+  <h3>AI</h3>
+  ${aiLevel(i)==="none"?"<p class=\"sub\">None in the coverage checked.</p>":`<div class="hf ${ai.confirmed?"":"m"}"><p>${chip(aiLevel(i),aiTypes(i))}</p><p>${esc(ai.note)}</p>${(ai.sources||[]).map(s=>`<p class="sub">Source: ${srcLink(s)}</p>`).join("")}</div>`}
+  ${locLine(i)}
+  <h3>Sources</h3><ul class="src">${(i.sources||[]).map(s=>`<li>${srcLink(s)}</li>`).join("")}</ul>
+  ${(i.caveats||[]).length?`<h3>Notes</h3><ul class="cav">${i.caveats.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}
+  <p class="tier" style="margin-top:18px">Last checked ${esc(fmtDate(i.checked))}</p>`;
+ const d=$("dlg");if(!d.open){try{d.showModal()}catch(e){d.setAttribute("open","")}}
+ if(location.hash!=="#i-"+id)history.replaceState(null,"","#i-"+id);
+}
+function closeDetail(){const d=$("dlg");if(d.open)d.close();if(location.hash.startsWith("#i-"))history.replaceState(null,"",location.pathname+location.search)}
+function fromHash(){const h=location.hash;if(h.startsWith("#i-"))openDetail(h.slice(3));else if($("dlg").open)$("dlg").close()}
+
+// Map of where reports come from. Outline: Natural Earth 1:50m via world-atlas, simplified and baked in here.
+const AUS={d:"M445.1,20.6 444.1,26.4 448.4,31.9 451.2,45.2 450.6,50.1 453.7,60.1 456.7,62.0 464.4,58.2 466.9,62.5 476.4,69.9 476.2,78.7 478.9,88.3 478.5,94.1 483.4,101.9 485.7,102.5 485.5,105.0 488.9,114.4 487.5,124.9 491.9,129.6 491.4,134.3 492.7,136.5 497.3,140.0 501.9,141.2 503.9,143.4 508.1,143.2 512.9,149.6 525.6,155.8 527.9,158.2 529.8,161.4 527.5,161.2 526.8,163.0 534.6,172.0 536.4,177.8 538.2,179.5 540.3,190.7 542.0,193.7 543.7,192.9 546.0,195.5 545.5,191.6 546.1,189.5 547.5,189.2 549.8,192.6 554.4,195.7 554.8,192.8 556.4,193.4 557.7,196.0 558.9,210.5 563.5,215.9 573.6,221.5 577.9,229.3 582.8,232.7 585.7,239.3 589.6,243.1 589.7,247.4 593.3,251.9 592.1,257.5 592.6,272.2 599.4,289.5 600.0,296.6 599.8,299.6 596.0,306.8 594.9,316.8 591.3,327.8 590.1,342.2 587.7,348.0 584.3,352.3 583.0,358.8 578.0,362.8 578.5,364.1 573.2,366.5 567.6,376.7 565.5,377.7 565.3,383.4 563.0,384.7 564.6,385.1 559.3,392.8 558.3,401.3 556.7,401.8 556.6,404.0 554.8,404.6 549.2,414.9 545.8,431.6 545.3,442.8 538.7,446.9 520.6,447.8 514.8,449.5 499.7,461.6 490.2,462.6 492.0,465.4 493.9,464.5 494.2,468.2 492.9,469.6 489.4,464.9 486.0,465.5 483.9,461.6 481.1,461.5 478.0,459.5 480.2,457.1 479.2,454.6 476.5,454.6 475.0,457.0 471.6,458.9 467.9,456.3 470.8,456.3 473.9,452.1 470.6,449.0 463.2,452.9 467.2,454.1 450.5,464.2 434.4,457.0 430.4,457.2 423.5,455.1 421.6,457.0 419.1,456.6 413.0,451.9 407.2,451.1 403.7,448.9 394.7,438.2 394.1,435.1 395.8,428.5 393.9,423.7 391.3,419.2 382.7,410.7 385.8,409.7 387.4,411.2 387.3,407.3 386.0,406.8 376.0,411.7 371.0,411.2 375.8,401.5 375.6,397.2 369.6,387.4 363.7,403.5 351.7,405.1 353.7,399.7 359.2,399.7 360.8,394.5 360.8,387.2 363.1,382.2 367.3,377.6 366.1,371.4 368.1,369.6 365.0,361.1 365.2,365.2 360.0,371.3 357.0,378.5 345.0,385.1 337.0,395.5 338.1,400.8 335.5,398.8 333.4,400.1 328.6,395.2 325.6,394.3 327.0,392.6 330.4,394.2 327.0,383.9 322.1,378.4 319.6,372.3 313.4,370.8 310.4,363.9 312.3,363.6 312.4,360.6 303.9,355.0 297.2,354.6 290.5,350.8 282.4,351.7 275.1,346.6 266.5,343.2 261.2,345.0 251.5,344.6 233.9,346.6 220.9,352.7 209.8,355.9 189.0,356.5 171.8,366.1 164.1,368.3 155.3,381.9 148.7,384.4 145.0,382.7 133.1,384.5 131.7,382.5 122.0,381.7 99.0,384.2 95.7,386.3 93.0,390.7 84.8,392.5 73.5,400.9 65.3,402.7 49.5,400.9 41.6,397.7 35.4,391.6 27.1,388.8 26.9,376.6 29.7,378.7 32.3,378.6 34.6,376.9 37.1,371.3 36.1,362.6 37.7,358.2 37.3,346.5 28.1,327.8 26.3,309.2 24.8,304.4 21.4,299.9 20.1,294.5 14.6,286.9 12.6,274.7 2.2,259.4 0.0,255.5 1.7,256.5 2.6,253.8 5.9,261.7 8.2,262.3 9.7,260.8 9.9,258.0 6.0,254.1 3.2,247.8 4.0,245.9 7.9,249.7 8.0,254.6 9.9,252.7 12.0,257.8 13.5,259.0 15.3,257.3 15.3,250.1 3.5,226.7 4.5,217.3 8.5,209.9 9.1,201.6 7.4,197.0 11.5,185.4 13.9,183.6 14.2,194.4 17.7,192.1 22.7,183.5 33.7,178.1 41.9,170.5 52.3,164.2 58.7,164.0 62.7,165.4 74.4,159.6 82.6,157.8 87.9,153.3 95.0,154.1 107.6,150.8 116.0,146.9 121.0,142.2 128.4,128.3 136.0,122.2 136.2,121.0 134.4,119.9 133.0,111.0 135.7,104.9 141.5,100.4 145.3,94.6 147.8,101.6 154.0,112.5 154.5,104.4 158.0,105.9 158.7,102.6 153.0,95.5 155.0,94.3 154.7,91.1 156.5,90.6 158.4,93.7 161.2,91.8 165.0,93.8 172.0,94.0 166.5,92.3 166.7,89.6 169.1,89.3 170.2,85.2 169.5,84.5 168.0,86.9 166.2,83.4 167.1,79.0 168.9,79.1 170.8,75.4 176.3,78.2 176.5,76.0 174.0,76.0 173.0,73.5 175.9,70.9 180.6,72.9 181.1,71.1 179.0,70.0 178.0,66.2 179.6,64.0 183.9,62.3 184.7,58.6 185.8,59.2 185.2,63.1 186.3,61.7 187.5,62.1 188.6,64.6 190.5,62.5 191.8,56.3 191.0,54.0 192.9,54.4 194.0,57.1 196.2,54.7 198.6,57.0 201.8,53.6 201.7,50.9 203.6,50.1 211.8,54.9 222.6,66.1 220.9,76.3 222.2,74.6 223.6,75.8 222.5,72.6 223.1,70.8 228.4,67.2 235.6,69.0 237.9,73.5 238.7,68.8 241.5,69.8 244.1,73.2 244.1,68.4 247.3,68.0 243.7,65.1 245.1,63.6 240.4,60.9 245.3,54.0 247.1,47.3 251.6,45.3 253.4,42.9 251.6,40.3 252.1,37.1 254.3,35.9 255.5,32.7 258.7,32.0 258.8,28.5 260.5,28.4 262.4,30.6 262.5,27.4 264.8,27.0 264.7,24.9 267.7,24.3 268.7,22.5 270.9,25.9 277.6,25.2 280.2,26.0 283.0,24.4 285.3,26.2 286.8,23.6 289.8,23.4 288.6,21.9 289.2,15.6 286.3,13.0 280.3,12.7 276.6,9.8 278.7,7.8 281.5,10.0 283.1,8.2 284.2,8.5 289.3,13.2 292.0,11.3 293.5,11.6 296.8,16.5 302.0,18.3 307.5,18.6 315.1,22.2 319.7,21.1 324.2,24.5 327.0,25.0 337.4,18.5 336.2,19.8 336.9,21.2 334.2,24.8 337.7,23.8 339.8,28.3 342.4,28.5 343.5,26.4 342.6,23.5 345.2,20.6 346.6,20.6 347.6,23.6 351.9,25.4 352.6,27.1 346.6,34.3 347.4,37.9 345.4,41.6 343.0,40.1 337.5,42.9 337.9,53.3 336.9,56.9 329.8,66.9 330.5,69.6 341.6,77.5 342.9,80.3 347.3,82.5 349.1,82.2 349.0,84.7 350.2,85.6 353.5,85.4 363.9,91.2 371.9,99.3 383.3,102.2 386.8,109.3 398.5,115.5 401.1,115.5 405.5,114.2 410.3,110.8 418.9,88.5 419.5,80.9 422.1,71.8 420.6,62.1 421.6,56.9 419.8,51.0 422.4,42.1 421.9,36.9 424.4,34.2 426.4,34.6 425.8,31.5 422.8,29.5 423.0,27.1 425.7,21.0 427.1,22.2 430.1,4.0 432.5,2.9 434.4,0.0 436.6,0.7 435.8,2.8 438.3,5.0 440.0,9.9 440.6,18.4ZM349.2,51.1 351.8,50.8 349.7,56.3 352.7,57.4 352.4,58.4 348.2,59.0 343.6,57.9 345.0,56.5 344.9,52.1 348.3,49.0ZM258.7,11.0 264.7,10.3 268.4,8.0 272.4,12.0 271.2,14.5 263.6,20.1 257.1,15.0 255.0,8.4 255.9,7.9ZM362.3,413.3 368.9,413.6 370.1,415.2 369.3,416.0 363.4,415.9 362.2,418.0 360.1,418.8 356.5,417.3 355.6,418.2 349.8,418.2 346.6,415.8 348.1,413.5 358.4,410.9 362.1,411.3ZM472.8,496.6 476.3,496.4 491.7,502.9 497.7,501.5 499.6,502.9 499.7,501.1 501.7,500.0 508.6,500.2 511.0,497.6 514.8,498.0 516.2,496.5 519.9,497.8 521.0,499.3 521.7,520.2 521.0,520.9 519.4,517.7 519.9,516.2 519.2,516.9 515.5,526.1 516.4,535.8 513.5,536.8 512.2,535.2 511.4,533.5 513.3,533.2 513.7,532.0 510.4,530.6 509.8,533.1 508.5,533.7 506.2,529.7 506.9,532.6 505.4,536.7 504.4,537.4 501.8,535.8 503.0,537.7 499.9,543.3 495.1,541.6 487.7,542.2 486.9,539.4 490.1,538.4 485.1,538.0 479.4,532.0 476.1,525.6 475.1,520.5 479.1,524.8 479.8,522.5 477.1,519.1 475.6,519.9 475.7,517.0 468.7,506.6 466.9,499.8 468.0,494.7Z",W:600,H:543.4,L0:112.5,P0:-9.5,C:0.898794,X0:0.61417,Y0:1.20704,S:16.51071};
+const PLACES={"Sydney":[-33.87,151.21],"Melbourne":[-37.81,144.96],"Brisbane":[-27.47,153.03],"Perth":[-31.95,115.86],"Adelaide":[-34.93,138.6],"Hobart":[-42.88,147.33],"Darwin":[-12.46,130.84],"Canberra":[-35.28,149.13],"Gold Coast":[-28.02,153.4],"Newcastle":[-32.93,151.78],"Wollongong":[-34.42,150.89],"Geelong":[-38.15,144.36],"Sunshine Coast":[-26.65,153.07],"Townsville":[-19.26,146.82],"Cairns":[-16.92,145.77],"Toowoomba":[-27.56,151.95],"Ballarat":[-37.56,143.85],"Bendigo":[-36.76,144.28],"Launceston":[-41.44,147.14],"Albury":[-36.08,146.92],"Wodonga":[-36.12,146.89],"Armidale":[-30.51,151.67],"Port Macquarie":[-31.43,152.91],"Lismore":[-28.81,153.28],"Coffs Harbour":[-30.3,153.11],"Wagga Wagga":[-35.12,147.37],"Orange":[-33.28,149.1],"Dubbo":[-32.25,148.6],"Tamworth":[-31.09,150.93],"Mackay":[-21.14,149.19],"Rockhampton":[-23.38,150.51],"Bundaberg":[-24.87,152.35],"Alice Springs":[-23.7,133.88],"Bunbury":[-33.33,115.64],"Mildura":[-34.19,142.16],"Mount Gambier":[-37.83,140.78],"Whyalla":[-33.03,137.58],"Devonport":[-41.18,146.35],"Burnie":[-41.05,145.91]};
+const CAPS={NSW:"Sydney",VIC:"Melbourne",QLD:"Brisbane",WA:"Perth",SA:"Adelaide",TAS:"Hobart",NT:"Darwin",ACT:"Canberra"};
+const proj=(lat,lon)=>[((lon-AUS.L0)*AUS.C-AUS.X0)*AUS.S,((AUS.P0-lat)-AUS.Y0)*AUS.S];
+let mapSel="";
+function placeOf(i){
+ const lat=+i.location_lat,lon=+i.location_lon;
+ const city=i.location_city,st=(i.location_state||"").toUpperCase();
+ if(isFinite(lat)&&isFinite(lon)&&i.location_lat!=null&&i.location_lon!=null&&lat<-9&&lat>-44&&lon>112&&lon<155)return{key:city||`${lat},${lon}`,city:city||"Unnamed place",state:st,ll:[lat,lon]};
+ if(city&&PLACES[city])return{key:city,city,state:st,ll:PLACES[city]};
+ if(CAPS[st])return{key:CAPS[st],city:CAPS[st],state:st,ll:PLACES[CAPS[st]],approx:city||true};
+ return null;
+}
+function drawMap(){
+ const svg=$("ausMap");if(!svg)return;
+ const groups=new Map();let unplaced=0;
+ for(const i of data){const p=placeOf(i);if(!p){unplaced++;continue}
+  if(!groups.has(p.key))groups.set(p.key,{city:p.city,state:p.state,ll:p.ll,items:[]});
+  const g=groups.get(p.key);g.items.push({i,approx:p.approx});if(!g.state&&p.state)g.state=p.state}
+ const list=[...groups.values()].sort((a,b)=>b.items.length-a.items.length||a.city.localeCompare(b.city));
+ // bubbles: area tracks count; nudge apart where they overlap, with a pin at the true spot
+ for(const g of list){const[x,y]=proj(...g.ll);g.x0=x;g.y0=y;g.x=x;g.y=y;g.r=9+8*Math.sqrt(g.items.length)}
+ for(let k=0;k<120;k++)for(let a=0;a<list.length;a++)for(let b=a+1;b<list.length;b++){
+  const A=list[a],B=list[b];let dx=B.x-A.x,dy=B.y-A.y,d=Math.hypot(dx,dy)||.01;const m=A.r+B.r+3;
+  if(d<m){const s=(m-d)/2;dx/=d;dy/=d;const wa=B.r/(A.r+B.r),wb=A.r/(A.r+B.r);A.x-=dx*s*2*wa;A.y-=dy*s*2*wa;B.x+=dx*s*2*wb;B.y+=dy*s*2*wb}}
+ // labels in a column beside the coast, kept from overlapping
+ const right=list.filter(g=>g.x0>=AUS.W*.45).sort((a,b)=>a.y-b.y),left=list.filter(g=>g.x0<AUS.W*.45).sort((a,b)=>a.y-b.y);
+ const spread=(arr,minY)=>{let last=-1e9;for(const g of arr){g.ly=Math.max(g.y,last+28,minY);last=g.ly}};
+ spread(right,10);spread(left,10);
+ let maxR=AUS.W;for(const g of list)maxR=Math.max(maxR,g.x+g.r);
+ const colR=maxR+30;let minX=-12,maxX=AUS.W+12;
+ for(const g of right){g.lx=colR;g.anchor="start";maxX=Math.max(maxX,colR+15*(g.city.length+4)*0.62+10)}
+ let minL=0;for(const g of list)minL=Math.min(minL,g.x-g.r);
+ for(const g of left){g.lx=minL-30;g.anchor="end";minX=Math.min(minX,g.lx-15*(g.city.length+4)*0.62-10)}
+ let maxY=AUS.H+12;for(const g of list)maxY=Math.max(maxY,g.ly+20,g.y+g.r+8);
+ svg.setAttribute("viewBox",`${minX.toFixed(0)} -14 ${(maxX-minX).toFixed(0)} ${(maxY+14).toFixed(0)}`);
+ if(!mapSel||!groups.has(mapSel))mapSel=list.length?[...groups.keys()].find(k=>groups.get(k)===list[0]):"";
+ const keyOf=g=>[...groups.entries()].find(e=>e[1]===g)[0];
+ let h=`<title id="mapTitle">Map of Australia with a bubble for each city, sized by number of incidents</title>
+ <defs><radialGradient id="heatG"><stop offset="0" stop-color="#ff5c8a" stop-opacity=".6"/><stop offset=".45" stop-color="#ff8f6b" stop-opacity=".22"/><stop offset="1" stop-color="#ff8f6b" stop-opacity="0"/></radialGradient></defs>`;
+ for(let lat=-15;lat>=-40;lat-=5){const y=proj(lat,130)[1];h+=`<line class="grat" x1="0" x2="${AUS.W}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}"/>`}
+ for(let lon=115;lon<=150;lon+=5){const x=proj(-25,lon)[0];h+=`<line class="grat" y1="0" y2="${AUS.H}" x1="${x.toFixed(1)}" x2="${x.toFixed(1)}"/>`}
+ h+=`<path class="land" d="${AUS.d}"/>`;
+ for(const g of list)h+=`<circle class="glow" cx="${g.x0.toFixed(1)}" cy="${g.y0.toFixed(1)}" r="${(g.r*2.8).toFixed(1)}"/>`;
+ for(const g of list){
+  const moved=Math.hypot(g.x-g.x0,g.y-g.y0)>2;
+  if(moved)h+=`<line class="lead" x1="${g.x0.toFixed(1)}" y1="${g.y0.toFixed(1)}" x2="${g.x.toFixed(1)}" y2="${g.y.toFixed(1)}"/><circle class="pin" cx="${g.x0.toFixed(1)}" cy="${g.y0.toFixed(1)}" r="3"/>`;
+  const ex=g.anchor==="start"?g.x+g.r:g.x-g.r;
+  h+=`<polyline class="lead" points="${ex.toFixed(1)},${g.y.toFixed(1)} ${(g.anchor==="start"?g.lx-8:g.lx+8).toFixed(1)},${g.ly.toFixed(1)} ${(g.anchor==="start"?g.lx-3:g.lx+3).toFixed(1)},${g.ly.toFixed(1)}"/>`;
+ }
+ list.forEach((g,n)=>{const k=keyOf(g),c=g.items.length,on=k===mapSel?" on":"";
+  h+=`<g class="bub${on}" data-k="${esc(k)}" tabindex="0" role="button" aria-label="${esc(g.city)}: ${c} incident${c>1?"s":""}" style="animation-delay:${n*60}ms"><circle cx="${g.x.toFixed(1)}" cy="${g.y.toFixed(1)}" r="${g.r.toFixed(1)}"/><text x="${g.x.toFixed(1)}" y="${g.y.toFixed(1)}" style="font-size:${Math.max(15,g.r*.85).toFixed(0)}px">${c}</text></g>`;
+  h+=`<text class="lab${on}" x="${g.lx.toFixed(1)}" y="${(g.ly+7).toFixed(1)}" text-anchor="${g.anchor}">${esc(g.city)}</text>`});
+ svg.innerHTML=h;
+ $("cityList").innerHTML=list.map(g=>{const k=keyOf(g);return`<li><button type="button" data-k="${esc(k)}" aria-pressed="${k===mapSel}">${esc(g.city)}<b>${g.items.length}</b></button></li>`}).join("");
+ const pick=k=>{mapSel=k;for(const el of svg.querySelectorAll(".bub"))el.classList.toggle("on",el.dataset.k===k);
+  svg.querySelectorAll(".lab").forEach((el,n)=>el.classList.toggle("on",keyOf(list[n])===k));
+  for(const b of $("cityList").querySelectorAll("button"))b.setAttribute("aria-pressed",b.dataset.k===k);
+  const g=groups.get(k);if(!g){$("cityPanel").innerHTML="";return}
+  const c=g.items.length;
+  $("cityPanel").innerHTML=`<h3>${esc(g.city)}${g.state?`, ${esc(g.state)}`:""}</h3><div class="sub">${c} incident${c>1?"s":""}</div><ul>${g.items.sort((a,b)=>a.i.org.localeCompare(b.i.org)).map(({i,approx})=>`<li><button type="button" data-id="${esc(i.id)}">${esc(i.org)}<span class="sub">${i.location_basis==="incident"?"Where the incident happened":"Head office"}${approx&&approx!==true?` (${esc(approx)}, shown at ${esc(g.city)})`:approx?" (state only, shown at the capital)":""}</span></button></li>`).join("")}</ul>`};
+ svg.onclick=e=>{const b=e.target.closest(".bub");if(b)pick(b.dataset.k)};
+ svg.onkeydown=e=>{const b=e.target.closest(".bub");if(b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(b.dataset.k)}};
+ svg.onpointerover=e=>{const b=e.target.closest(".bub");if(b&&e.pointerType==="mouse")pick(b.dataset.k)};
+ $("cityList").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.k)};
+ $("cityPanel").onclick=e=>{const b=e.target.closest("button[data-id]");if(b)openDetail(b.dataset.id)};
+ pick(mapSel);
+ $("mapNote").textContent="National organisations are placed at their head office (the Australian head office for overseas firms). Local incidents are placed where they happened."+(unplaced?` ${unplaced} incident${unplaced>1?"s have":" has"} no location yet.`:"");
+}
+function locLine(i){
+ if(!i.location_city&&!i.location_state)return"";
+ const s=i.location_source,u=s&&safeUrl(s.url);
+ const src=s?` Source: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.label||u)}</a>`:esc(s.label)}`:"";
+ return `<h3>Location on the map</h3><p>${esc([i.location_city,i.location_state].filter(Boolean).join(", "))}, ${i.location_basis==="incident"?"where the incident happened":"head office"}${i.location_place?` (${esc(i.location_place)})`:""}.</p>${i.location_note||src?`<p class="sub">${esc(i.location_note||"")}${src}</p>`:""}`;
+}
+
+// Join the community: put the Formspree form ID here to show the section.
+const FORMSPREE_ID="mvkrdrwe";
+(function(){const sec=$("join"),f=$("joinForm");if(!sec||!f||!/^[A-Za-z0-9]+$/.test(FORMSPREE_ID))return;
+ f.action="https://formspree.io/f/"+FORMSPREE_ID;sec.hidden=false;const jc=$("joinCta");if(jc){jc.hidden=false;const ja=jc.querySelector("a");if(ja)ja.addEventListener("click",e=>{e.preventDefault();const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;sec.scrollIntoView({behavior:calm?"auto":"smooth",block:"start"});const fi=f.querySelector("input:not([tabindex])");if(fi)setTimeout(()=>fi.focus({preventScroll:true}),calm?0:700)})}
+ f.addEventListener("submit",e=>{e.preventDefault();const b=f.querySelector("button");b.disabled=true;$("joinErr").hidden=true;
+  fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(r=>{if(!r.ok)throw new Error(r.status);f.hidden=true;$("joinDone").hidden=false}).catch(()=>{$("joinErr").hidden=false;b.disabled=false})});
+})();
+function setData(list,from){
+ data=list.filter(i=>i&&i.id&&i.org&&i.status!=="withdrawn"&&i.wave==="au-dec-2026");source=from;
+ summary();render();drawMap();
+ const last=data.map(i=>i.checked||"").sort().pop();lastCheck=last;
+ {const ln=$("ledeN");if(ln)ln.textContent=data.length}
+ $("updated").textContent=`${data.length} incidents. Most recent check ${fmtDate(last)}.`;
+ fromHash();
+}
+
+// Countdown to the next scheduled check: hourly at :07, 8:07 AM to 9:07 PM Adelaide time.
+const TZ="Australia/Adelaide",FIRST=8,LAST=21,MIN=7,RUN=5*60e3;
+const wf=new Intl.DateTimeFormat("en-AU",{timeZone:TZ,year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",second:"numeric",hourCycle:"h23"});
+const tf=new Intl.DateTimeFormat("en-AU",{timeZone:TZ,hour:"numeric",minute:"2-digit"});
+const wall=t=>{const o={};for(const p of wf.formatToParts(new Date(t)))if(p.type!=="literal")o[p.type]=+p.value;return o};
+const off=t=>{const w=wall(t);return Date.UTC(w.year,w.month-1,w.day,w.hour%24,w.minute,w.second)-Math.floor(t/1000)*1000};
+const at=(y,m,d,hh,mm,ref)=>{const g=Date.UTC(y,m-1,d,hh,mm);return g-off(g-off(ref))};
+function slots(now){const w=wall(now),l=[];for(let d=-1;d<=1;d++)for(let hh=FIRST;hh<=LAST;hh++)l.push(at(w.year,w.month,w.day+d,hh,MIN,now));l.sort((a,b)=>a-b);return{prev:[...l].reverse().find(x=>x<=now),next:l.find(x=>x>now)}}
+const pad=n=>String(n).padStart(2,"0");
+let tState="";
+function tick(){
+ const now=Date.now(),{prev,next}=slots(now),left=Math.max(0,next-now);
+ const running=prev&&now-prev<RUN,night=!running&&next-prev>2*3600e3;
+ const st=running?"run":night?"off":"on";
+ const el=$("tick");if(tState!==st){el.className="tick"+(st==="on"?"":" "+st);tState=st}
+ $("tLab").textContent=running?"Checking for new incidents now":night?"Updates paused overnight · resuming in":"Next check for new incidents in";
+ const s=Math.floor(left/1000),H=Math.floor(s/3600),M=Math.floor(s%3600/60),S=s%60;
+ const u=(v,l)=>`<span class="u"><b>${pad(v)}</b><small>${l}</small></span>`,sep='<span class="sep">:</span>';
+ $("tClk").innerHTML=(H?u(H,"hrs")+sep:"")+u(M,"min")+sep+u(S,"sec");
+ const nt=tf.format(next).replace(/\s?(am|pm)$/i,(m,x)=>" "+x.toUpperCase());
+ $("tNx").innerHTML=`Next check <strong>${esc(nt)}</strong> Adelaide time<br>Hourly from 8:07 AM to 9:07 PM${lastCheck?` · sources last checked <strong>${esc(fmtDate(lastCheck))}</strong>`:""}`;
+ $("tPr").style.width=running?"":((now-prev)/(next-prev)*100).toFixed(2)+"%";
+}
+tick();setInterval(tick,1000);
+// Yodeller mode: two climbers race up the two faces of one mountain. Summit = all attacks.
+const calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+let animate=false,yodelSeen=false,yodelObs=null;
+const MB=330,MS=56,ML=40,MR=560,MX=300;
+const facePt=(side,f)=>side<0?[ML+(MX-ML)*f,MB-(MB-MS)*f]:[MR-(MR-MX)*f,MB-(MB-MS)*f];
+function hiker(col,dark){return `<path d="M-4 0 L-1 -11 L5 -1" fill="none" stroke="#2b3a4c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-11" y="-24" width="7" height="12" rx="2.5" fill="${dark}"/><rect x="-6" y="-25" width="12" height="15" rx="4" fill="${col}"/>
+<path d="M3 -20 L9 -14" stroke="${col}" stroke-width="3.5" stroke-linecap="round"/><path d="M9 -22 L12 1" stroke="#5b6b7d" stroke-width="2" stroke-linecap="round"/><path d="M7 -23 L12 -22" stroke="#5b6b7d" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1" cy="-31" r="5.5" fill="#f2d3b5"/><path d="M-5 -32 A6 6 0 0 1 7 -32 Z" fill="${dark}"/><circle cx="4" cy="-31" r="1" fill="#2b3a4c"/>`}
+function mountain(n,am,ac,hm,hc){
+ const N=Math.max(1,n),step=N<=20?5:N<=60?10:20;
+ const fa=am/N,fh=hm/N,ca=ac/N,ch=hc/N;
+ const lead=ac===hc?`Neck and neck at ${ac} confirmed`:ac>hc?`AI leads, ${ac} to ${hc} confirmed`:`Human factor leads, ${hc} to ${ac} confirmed`;
+ let ticks="";
+ for(let v=step;v<N;v+=step){for(const s of [-1,1]){const [x,y]=facePt(s,v/N);ticks+=`<path d="M${x} ${y} l${s*-8} 0" stroke="#9aa8b8" stroke-width="1.5"/><text x="${x+s*-12}" y="${y+5}" text-anchor="${s<0?"end":"start"}" font-size="14" fill="#6a7a8c">${v}</text>`}}
+ const flag=(s,f,c,light,dark)=>{if(!c)return"";const [x,y]=facePt(s,f);return `<g class="flg"><path d="M${x} ${y} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${x} ${y-30} l${-s*22} 7 l${s*22} 7 Z" fill="${light}" stroke="${dark}" stroke-width="1.5"/><text x="${x-s*8}" y="${y-38}" text-anchor="${s<0?"start":"end"}" font-size="15" font-weight="700" fill="${dark}">${c} leaning</text></g>`};
+ const climber=(s,f,v,col,dark,lab)=>{const [x,y]=facePt(s,f);const [bx,by]=facePt(s,0);const tx=animate?bx:x,ty=animate?by:y;
+  const out=(s<0?x:600-x)>=130,o=out?s:-s,an=o<0?"end":"start";
+  return `<g class="clb" data-x="${x}" data-y="${y}" style="transform:translate(${tx}px,${ty}px)"><g class="${animate?"bob":""}"><g transform="scale(${-s},1) rotate(-14)">${hiker(col,dark)}</g></g>
+  <text x="${o*16}" y="-44" text-anchor="${an}" font-size="17" font-weight="700" fill="${dark}">${lab}</text><text x="${o*16}" y="-25" text-anchor="${an}" font-size="15" fill="#3a4a5e">${v} confirmed</text></g>`};
+ return `<svg class="mtn${animate?" pre":""}" viewBox="0 0 600 360" role="img" aria-label="Mountain race out of ${n} attacks. Human factor has climbed to ${hc} confirmed, with ${hm-hc} more leaning. AI has climbed to ${ac} confirmed, with ${am-ac} more leaning. ${lead}.">
+ <defs><linearGradient id="mrock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e3"/><stop offset="1" stop-color="#e9eef4"/></linearGradient></defs>
+ <path d="M${ML-30} ${MB} L${MX} ${MS} L${MR+30} ${MB} Z" fill="url(#mrock)"/>
+ <path d="M${MX} ${MS} L${MX-34} ${MS+36} L${MX-14} ${MS+30} L${MX} ${MS+42} L${MX+16} ${MS+29} L${MX+34} ${MS+36} Z" fill="#fff"/>
+ <path d="M${MX} ${MS+60} L${MX-40} ${MB} M${MX} ${MS+60} L${MX+46} ${MB}" stroke="#d6dee8" stroke-width="2" fill="none"/>
+ <path d="M${ML} ${MB} L${MX} ${MS}" stroke="#a9c0ff" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+ <path d="M${MR} ${MB} L${MX} ${MS}" stroke="#f2a3b1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+ <path d="M${ML-40} ${MB} H${MR+40}" stroke="#9aa8b8" stroke-width="2"/>
+ ${ticks}
+ <path d="M${MX} ${MS} v-30" stroke="#2b3a4c" stroke-width="2"/><path d="M${MX} ${MS-30} l22 7 l-22 7 Z" fill="#0b1b2e"/>
+ <text x="${MX+28}" y="${MS-14}" font-size="15" fill="#3a4a5e">Summit: all ${n}</text>
+ <text x="${MX}" y="${MB+24}" text-anchor="middle" font-size="18" font-weight="700" fill="#0b1b2e">${lead}</text>
+ ${flag(-1,fh,hm-hc,"#a9c0ff","#1d47c8")}${flag(1,fa,am-ac,"#f2a3b1","#b3122e")}
+ ${climber(-1,ch,hc,"#4f74e6","#1d47c8","Human factor")}${climber(1,ca,ac,"#e0465f","#b3122e","AI")}
+ </svg>
+ <div class="ekey"><span class="note">Each climber has reached the number of attacks where its side is confirmed by the organisation or an official. The light flag above marks how far it would get if every leaning attack were confirmed. The summit is all ${n} attacks, and the mountain grows as attacks are added.</span></div>`;
+}
+function climb(){
+ const svg=document.querySelector("#yodel .mtn");if(!svg||!animate){return}
+ animate=false;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  svg.classList.remove("pre");
+  svg.querySelectorAll(".clb").forEach(g=>{g.style.transform=`translate(${g.dataset.x}px,${g.dataset.y}px)`});
+ }));
+}
+function drawYodel(n,am,ac,hm,hc){
+ const box=$("yodel");if(!box)return;
+ animate=!calm&&!yodelSeen;
+ box.innerHTML=mountain(n,am,ac,hm,hc);
+ if(!animate)return;
+ if(!("IntersectionObserver" in window)){yodelSeen=true;climb();return}
+ if(!yodelObs)yodelObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){yodelSeen=true;yodelObs.disconnect();climb()}},{threshold:.35});
+ yodelObs.disconnect();yodelObs.observe(box);
+}
+$("rows").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]");if(tr&&!e.target.closest("a"))openDetail(tr.dataset.id)});
+$("rows").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("tr[data-id]")){e.preventDefault();openDetail(e.target.dataset.id)}});
+$("dClose").addEventListener("click",closeDetail);
+$("dlg").addEventListener("close",()=>{if(location.hash.startsWith("#i-"))history.replaceState(null,"",location.pathname+location.search)});
+$("dlg").addEventListener("click",e=>{if(e.target===$("dlg"))closeDetail()});
+for(const id of ["q","fHf","fAi"])$(id).addEventListener("input",render);
+document.querySelectorAll("th button").forEach(b=>b.addEventListener("click",()=>{
+ const k=b.dataset.k;sortDir=k===sortK?-sortDir:(k==="org"?1:-1);sortK=k;
+ document.querySelectorAll("th button").forEach(x=>x.removeAttribute("aria-sort"));
+ b.setAttribute("aria-sort",sortDir>0?"ascending":"descending");render()}));
+window.addEventListener("hashchange",fromHash);
+
+fetch("data/incidents.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(source!=="db"&&Array.isArray(j))setData(j,"file")}).catch(()=>{if(!data.length)$("count").textContent="The incident list could not be loaded."});
+
+}
+</script>
+<script data-goatcounter="https://hacsobservatory.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(()=>{const d=document,R=d.documentElement,rm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer: fine)");
+if(!rm.matches&&"IntersectionObserver" in window){R.classList.add("jsrv");
+const t=[...d.querySelectorAll(".daily>*,.baseline>*,.band>.wrap>*")];
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}},{rootMargin:"0px 0px -8% 0px",threshold:0});
+t.forEach((el,i)=>{if(el.offsetHeight>innerHeight*.8||el.matches("table")||el.querySelector("table"))return;el.classList.add("rv");const k=[...el.parentNode.children].indexOf(el);el.style.transitionDelay=Math.min(k,4)*70+"ms";io.observe(el)});
+}
+d.querySelectorAll(".rule>div,.dcard,.tick,#map .cityPanel").forEach(el=>el.classList.add("glowc"));
+let tx=0,ty=0,cx=0,cy=0,run=false,sy=0;
+const loop=()=>{cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;R.style.setProperty("--px",cx.toFixed(3));R.style.setProperty("--py",cy.toFixed(3));if(Math.abs(tx-cx)>.002||Math.abs(ty-cy)>.002)requestAnimationFrame(loop);else run=false};
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const g=e.target.closest&&e.target.closest(".glowc");if(g){const r=g.getBoundingClientRect();g.style.setProperty("--mx",(e.clientX-r.left)+"px");g.style.setProperty("--my",(e.clientY-r.top)+"px")}
+if(rm.matches||!fine.matches)return;tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1;if(!run){run=true;requestAnimationFrame(loop)}},{passive:true});
+let sq=false;addEventListener("scroll",()=>{if(rm.matches||sq)return;sq=true;requestAnimationFrame(()=>{sq=false;const y=Math.min(scrollY,2400);if(Math.abs(y-sy)>1){sy=y;R.style.setProperty("--sy",y.toFixed(0))}})},{passive:true});
+})();
+</script>
+<script>
+/* Searchlights at the top: drift on their own and lean towards the mouse (desktop only). */
+(()=>{const top=document.querySelector("header.top"),bx=top&&top.querySelector(".beams");if(!bx)return;
+const rm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer: fine) and (min-width: 701px)");if(rm.matches||!fine.matches)return;
+const P=[[1,-8,22,19],[.6,10,24,26],[.35,-22,18,33]];
+const B=[...bx.querySelectorAll(".beam")].map((el,i)=>{const p=P[i]||P[2];return{el,w:p[0],base:p[1],amp:p[2],per:p[3]*1000,ph:i*2.1,x:parseFloat(getComputedStyle(el).getPropertyValue("--x"))/100||.5,a:null}});
+let tx=null,ty=null,last=-1e9,run=false,inView=true;bx.classList.add("track");
+const loop=t=>{if(!run)return;const r=bx.getBoundingClientRect(),idle=tx===null||t-last>2500;
+ for(const b of B){const ox=r.left+r.width*b.x,oy=r.bottom,drift=b.base+b.amp*Math.sin(2*Math.PI*t/b.per+b.ph);
+  let tg=drift;if(!idle){const ang=Math.atan2(tx-ox,oy-ty)*180/Math.PI;tg=Math.max(-60,Math.min(60,ang))*b.w+drift*(1-b.w)}
+  if(b.a===null)b.a=drift;b.a+=(tg-b.a)*.05;b.el.style.transform=`translateX(-50%) rotate(${b.a.toFixed(2)}deg)`}
+ requestAnimationFrame(loop)};
+const go=()=>{const want=inView&&!document.hidden;if(want&&!run){run=true;requestAnimationFrame(loop)}else if(!want)run=false};
+if("IntersectionObserver" in window)new IntersectionObserver(es=>{inView=es.some(e=>e.isIntersecting);go()}).observe(top);
+document.addEventListener("visibilitychange",go);go();
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=bx.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom){tx=null;return}tx=e.clientX;ty=e.clientY;last=performance.now()},{passive:true});
+})();
+</script>
+</body>
+</html>
