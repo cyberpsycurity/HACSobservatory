@@ -137,23 +137,12 @@ Requested 12 Dec 2026: place local incidents where they hit, and national organi
   `location_lon` (decimal degrees of the town centre). Without them, the page puts the incident at
   the state capital and says so.
 
-## Picks: "Who wins? AI vs HACS"
+## Join the community
 
-Friends back the side they think will win. This section is hidden on the public site for now; to
-show it, remove `hidden` from the `picks` section in `index.html`. It shows only how many back each
-side: no names and no stakes. The counts are updated by hand when the site owner gets them.
-
-The file is `data/picks.json`.
-
-It holds two counts:
-
-```json
-{"AI": 1, "HACS": 0}
-```
-
-The page works out the result itself from the incidents: the side with more confirmed incidents at
-11:59 PM on 31 December 2026 (Adelaide time) wins, ties broken by mentions. Before then it shows who
-is ahead. After the deadline it counts only incidents reported up to 31 December.
+A sign-up form below the map (with a button to it under the countdown) posts to Formspree, which emails each sign-up to the
+project inbox. It collects a name, an email address and, optionally, an organisation and interests.
+The form ID is set in `FORMSPREE_ID` in `index.html`; with it empty, the section and its button stay
+hidden. The earlier "Who wins? AI vs HACS" picks were removed on 26 December 2026.
 
 ## Six-month baseline ("Before the wave")
 

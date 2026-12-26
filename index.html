@@ -246,16 +246,6 @@ footer p{max-width:80ch}
 #map .cityPanel li .sub{display:block;font-size:13px}
 #map .note{margin:12px 0 0}
 h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family:"Fraunces",Georgia,serif}
-#picks .pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,20px);margin-top:16px}
-#picks .col{background:var(--bg2);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:14px 16px}
-#picks .col.ai{--c:#e0465f}#picks .col.hacs{--c:#4f74e6}
-#picks .col h3{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(19px,2.6vw,24px)}
-#picks .col .ct{font-size:16px;color:var(--soft);margin-top:6px}
-#picks .col .num{display:block;font-family:"Fraunces",Georgia,serif;font-size:clamp(40px,7vw,56px);line-height:1;color:var(--ink)}
-#picks .badge{font:600 12px/1 "Source Sans 3",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;background:var(--c);color:#fff;border-radius:99px;padding:6px 10px}
-#picks .score{margin:12px 0 0;font-size:17px}
-#picks .score b{font-family:"Fraunces",Georgia,serif}
-@media(max-width:520px){#picks .pk{grid-template-columns:minmax(0,1fr)}}
 
 /* design layer: drifting light, numbered sections, soft cards */
 .top{position:relative}.top>.wrap{position:relative;z-index:1}
@@ -297,7 +287,7 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
 .dcard{border:0!important;border-radius:22px!important;background:linear-gradient(170deg,#fff 0,#fbfcfe 100%)!important;box-shadow:0 1px 0 rgba(11,27,46,.04),0 18px 50px -26px rgba(11,27,46,.35);--gl:rgba(79,116,230,.07)}
 .tick{border-radius:22px!important}
 .ebar{border-radius:10px!important}
-#map .mapbox,#map .cityPanel,.yodel,#picks .col{border-radius:22px!important}
+#map .mapbox,#map .cityPanel,.yodel{border-radius:22px!important}
 .btn{transition:background .25s,transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(29,71,200,.7)}
 .jsrv .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -340,7 +330,7 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   </div>
   <div id="figs" aria-live="polite"></div>
   <div class="tick" id="tick" role="timer" aria-live="off"><div class="lv"><i class="dot"></i><span id="tLab">Next check for new incidents</span></div><div class="clk" id="tClk"></div><div class="nx" id="tNx"></div><i class="pr" id="tPr"></i></div>
-  <div class="cta" id="bet"><a class="btn" href="mailto:hacsobservatory@outlook.com?subject=My%20pick%20for%20the%20winner%20(AI%20or%20HACS)%3A%20">Place your bet: AI or HACS?</a></div>
+  <div class="cta" id="joinCta" hidden><a class="btn" href="#join">Join the community</a></div>
   </div>
   <section class="daily" id="daily" aria-labelledby="dailyHead">
    <p class="eyb" aria-hidden="true"><b>01</b>The wave so far<i></i></p><h2 id="dailyHead">Day by day</h2>
@@ -420,35 +410,9 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
  </div>
 </section>
 
-<section class="band" id="picks" hidden>
- <div class="wrap">
-  <h2>Who wins? AI vs HACS</h2>
-  <p class="sub note" style="margin:0">The winner is the side with more confirmed incidents at 11:59 PM on 31 December 2026, Adelaide time, with ties broken by mentions.</p>
-  <p class="score" id="pkScore" aria-live="polite"></p>
-  <div class="pk">
-   <div class="col hacs"><h3>HACS backers <span id="pkBadgeHACS"></span></h3><div class="ct" id="pkCtHACS"></div></div>
-   <div class="col ai"><h3>AI backers <span id="pkBadgeAI"></span></h3><div class="ct" id="pkCtAI"></div></div>
-  </div>
- </div>
-</section>
-<section class="band" id="yodeller">
- <div class="wrap">
-  <p class="eyb" aria-hidden="true"><b>07</b>Just for fun<i></i></p><h2>Yodeller mode</h2>
-  <div class="yodel" id="yodel"></div>
- </div>
-</section>
-<section class="band" id="loop">
- <div class="blobs dk" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
- <div class="wrap">
-  <p class="eyb" aria-hidden="true"><b>08</b>Updates<i></i></p><h2>Stay in the loop</h2>
-  <div class="lp">
-   <div><p>Want to hear when the observatory changes?</p><a class="btn" href="mailto:hacsobservatory@outlook.com?subject=Keep%20me%20in%20the%20loop%20on%20HACS%20Observatory%20updates">Keep me in the loop</a></div>
-  </div>
- </div>
-</section>
 <section class="band" id="join" hidden>
  <div class="wrap">
-  <p class="eyb" aria-hidden="true"><b>09</b>Community<i></i></p><h2>Join the community</h2>
+  <p class="eyb" aria-hidden="true"><b>07</b>Community<i></i></p><h2>Join the community</h2>
   <form id="joinForm" method="POST" accept-charset="utf-8">
    <label>Name<input name="name" autocomplete="name" required></label>
    <label>Email<input name="email" type="email" autocomplete="email" required></label>
@@ -460,6 +424,21 @@ h1,h2,.org,.vs .lab,.big,.clk,.clk b,.vs .sm b,.stack td:first-child{font-family
   </form>
   <p id="joinDone" hidden>Thanks for joining.</p>
   <p id="joinErr" class="fine" role="alert" hidden>That didn't go through. Please try again, or email hacsobservatory@outlook.com.</p>
+ </div>
+</section>
+<section class="band" id="yodeller">
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>08</b>Just for fun<i></i></p><h2>Yodeller mode</h2>
+  <div class="yodel" id="yodel"></div>
+ </div>
+</section>
+<section class="band" id="loop">
+ <div class="blobs dk" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
+ <div class="wrap">
+  <p class="eyb" aria-hidden="true"><b>09</b>Updates<i></i></p><h2>Stay in the loop</h2>
+  <div class="lp">
+   <div><p>Want to hear when the observatory changes?</p><a class="btn" href="mailto:hacsobservatory@outlook.com?subject=Keep%20me%20in%20the%20loop%20on%20HACS%20Observatory%20updates">Keep me in the loop</a></div>
+  </div>
  </div>
 </section>
 <footer>
@@ -685,34 +664,13 @@ function locLine(i){
 // Join the community: put the Formspree form ID here to show the section.
 const FORMSPREE_ID="mvkrdrwe";
 (function(){const sec=$("join"),f=$("joinForm");if(!sec||!f||!/^[A-Za-z0-9]+$/.test(FORMSPREE_ID))return;
- f.action="https://formspree.io/f/"+FORMSPREE_ID;sec.hidden=false;
+ f.action="https://formspree.io/f/"+FORMSPREE_ID;sec.hidden=false;if($("joinCta"))$("joinCta").hidden=false;
  f.addEventListener("submit",e=>{e.preventDefault();const b=f.querySelector("button");b.disabled=true;$("joinErr").hidden=true;
   fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(r=>{if(!r.ok)throw new Error(r.status);f.hidden=true;$("joinDone").hidden=false}).catch(()=>{$("joinErr").hidden=false;b.disabled=false})});
 })();
-// Picks: friends back AI or HACS. Added by hand to the picks file; no input here.
-const PICK_END=Date.UTC(2026,11,31,13,29);// 11:59 PM 31 Dec 2026 Adelaide (ACDT, UTC+10:30)
-let picks={AI:0,HACS:0};
-function standing(){
- const over=Date.now()>=PICK_END,pool=over?data.filter(i=>!i.date_reported||i.date_reported<="2026-12-31"):data;
- const ac=pool.filter(i=>aiLevel(i)==="confirmed").length,hc=pool.filter(i=>hfLevel(i)==="confirmed").length;
- const am=pool.filter(i=>aiLevel(i)!=="none").length,hm=pool.filter(i=>hfLevel(i)!=="none").length;
- const lead=ac!==hc?(ac>hc?"AI":"HACS"):am!==hm?(am>hm?"AI":"HACS"):"";
- return {over,ac,hc,am,hm,lead,byMentions:ac===hc&&!!lead};
-}
-function drawPicks(){
- if(!$("pkScore"))return;
- const st=standing(),badge=st.over?"Winner":"Currently winning";
- $("pkScore").innerHTML=st.lead?`${st.over?"Final":"Right now"}: <b>${st.lead}</b> ${st.over?"wins":"is ahead"}, ${st.byMentions?`level on confirmed (${st.ac} each), ahead on mentions ${Math.max(st.am,st.hm)} to ${Math.min(st.am,st.hm)}`:`${Math.max(st.ac,st.hc)} confirmed to ${Math.min(st.ac,st.hc)}`}.`:`${st.over?"Final":"Right now"}: <b>level</b>, ${st.ac} confirmed and ${st.am} mentioned each.`;
- for(const side of ["HACS","AI"]){
-  const c=Math.max(0,Math.floor(+picks[side]||0));
-  $("pkBadge"+side).innerHTML=st.lead===side?`<span class="badge">${badge}</span>`:"";
-  $("pkCt"+side).innerHTML=`<span class="num">${c}</span> backer${c===1?"":"s"}`;
- }
-}
-fetch("data/picks.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(j&&typeof j==="object"&&!Array.isArray(j)){picks=j;drawPicks()}}).catch(()=>{});
 function setData(list,from){
  data=list.filter(i=>i&&i.id&&i.org&&i.status!=="withdrawn"&&i.wave==="au-dec-2026");source=from;
- summary();render();drawMap();drawPicks();
+ summary();render();drawMap();
  const last=data.map(i=>i.checked||"").sort().pop();lastCheck=last;
  {const ln=$("ledeN");if(ln)ln.textContent=data.length}
  $("updated").textContent=`${data.length} incidents. Most recent check ${fmtDate(last)}.`;
