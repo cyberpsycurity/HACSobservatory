@@ -791,8 +791,8 @@ const B=[[.14,1,-8,22,19],[.58,.6,12,24,26],[.9,.35,-24,18,33]].slice(0,small?2:
 let W=0,H=0,dpr=1,tx=null,ty=null,last=-1e9,run=false,inView=true;
 const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.max(1,Math.round(W*dpr));cv.height=Math.max(1,Math.round(H*dpr))};
 const beam=(ox,oy,deg)=>{const r=deg*Math.PI/180,L=H*1.5,ex=ox+Math.sin(r)*L,ey=oy-Math.cos(r)*L;
- const gr=c.createLinearGradient(ox,oy,ex,ey);gr.addColorStop(0,"rgba(13,148,136,.22)");gr.addColorStop(.45,"rgba(13,148,136,.09)");gr.addColorStop(1,"rgba(13,148,136,0)");c.fillStyle=gr;
- for(const s of[7,4.5,2.2]){const t=Math.tan(s*Math.PI/180)*L,px=Math.cos(r)*t,py=Math.sin(r)*t;c.beginPath();c.moveTo(ox-px*.04,oy-py*.04);c.lineTo(ex-px,ey-py);c.lineTo(ex+px,ey+py);c.lineTo(ox+px*.04,oy+py*.04);c.closePath();c.globalAlpha=.55;c.fill()}c.globalAlpha=1};
+ const gr=c.createLinearGradient(ox,oy,ex,ey);gr.addColorStop(0,"rgba(13,148,136,.16)");gr.addColorStop(.5,"rgba(13,148,136,.06)");gr.addColorStop(1,"rgba(13,148,136,0)");c.fillStyle=gr;
+ for(const s of[8,6.2,4.6,3.2,1.8]){const t=Math.tan(s*Math.PI/180)*L,px=Math.cos(r)*t,py=Math.sin(r)*t;c.beginPath();c.moveTo(ox-px*.04,oy-py*.04);c.lineTo(ex-px,ey-py);c.lineTo(ex+px,ey+py);c.lineTo(ox+px*.04,oy+py*.04);c.closePath();c.globalAlpha=.34;c.fill()}c.globalAlpha=1};
 const draw=t=>{c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);const r=cv.getBoundingClientRect(),idle=!track||tx===null||t-last>2500;
  for(const b of B){const ox=W*b.x,oy=H,drift=b.base+(rm?0:b.amp*Math.sin(2*Math.PI*t/b.per+b.ph));let tg=drift;
   if(!idle){const ang=Math.atan2(tx-(r.left+ox),(r.top+oy)-ty)*180/Math.PI;tg=Math.max(-60,Math.min(60,ang))*b.w+drift*(1-b.w)}
