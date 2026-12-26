@@ -7531,5 +7531,66 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": true,
+   "label": "AI tools used",
+   "mentioned": true,
+   "note": "HelloFresh Group's own statement (24 Dec) says 'unauthorized actors used AI powered methods to gain access to some information about our customers across our brands'. The email to Australian customers, as quoted by Gold Coast Magazine, says 'unauthorised actors used AI tools to gain access to information about our customers'. That is the company's own claim; it doesn't say how the AI tools were used.",
+   "sources": [
+    {
+     "kind": "Company statement",
+     "label": "HelloFresh Group, Security incident statement, 24 Dec 2026",
+     "tier": "primary",
+     "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf"
+    },
+    {
+     "kind": "Journalism quoting the company's customer email",
+     "label": "Gold Coast Magazine, HelloFresh Joins Growing List of Brands Hit by Hackers, 26 Dec 2026",
+     "tier": "secondary",
+     "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+    }
+   ]
+  },
+  "caveats": [
+   "Added 27 Dec 2026 by the scan. Held back earlier until a source said Australian customers were affected.",
+   "Australian scope rests on Gold Coast Magazine's report (Editorial Team byline) that HelloFresh emailed Australian customers on 26 Dec; the email itself wasn't seen here, and the group statement names no brands or countries. Which Australian brands (HelloFresh, Youfoodz, EveryPlate) are affected isn't stated.",
+   "AI confirmed on the company's own statement, not an independent finding. No human-factor method is given, so HACS isn't marked."
+  ],
+  "checked": "2026-12-27",
+  "country": "Australia",
+  "date_reported": "2026-12-26",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-hellofresh-australia",
+  "impact": "As stated in the customer email: names, postal and/or billing addresses, email addresses, phone numbers and order information may be involved. The company says full payment details and passwords were not exposed and there's no sign customer accounts were accessed. Number of Australians affected not disclosed.",
+  "incident_date": "2026-12-21",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as HelloFresh Australia's home city, not checked against a source.",
+  "location_place": "HelloFresh Australia, Sydney",
+  "location_state": "NSW",
+  "method": "Per HelloFresh, unauthorised actors used AI-powered methods (AI tools, in the customer email) to get access to customer information across the group's brands. The company says it found this on 21 Dec, secured its systems and is investigating with outside experts. No further method given.",
+  "method_tier": "primary",
+  "org": "HelloFresh (Australian customers)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Company statement",
+    "label": "HelloFresh Group, Security incident statement, 24 Dec 2026",
+    "tier": "primary",
+    "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf"
+   },
+   {
+    "kind": "Journalism quoting the company's customer email",
+    "label": "Gold Coast Magazine, HelloFresh Joins Growing List of Brands Hit by Hackers, 26 Dec 2026",
+    "tier": "secondary",
+    "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
