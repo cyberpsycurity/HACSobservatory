@@ -7414,9 +7414,9 @@
   "country": "Australia",
   "incident_date": "2026-09-01",
   "date_reported": "2026-12-25",
-  "method": "Card-skimming code was hidden on the checkout of five online stores that share one shopping platform (Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ and Unilux). It intermittently showed a look-alike payment window, styled for each brand, to capture card number, expiry and CVV, then swapped in the real one. Electrolux's first investigation says the skimmer ran from 1 Sep to 25 Dec; a researcher saw evidence it was active on 8 Sep. A spokesman says there is no evidence its core systems or databases were compromised. How the code got onto the platform hasn't been stated.",
+  "method": "Card-skimming code was hidden on the checkout of five online stores that share one shopping platform (Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ and Unilux). It intermittently showed a look-alike payment window, styled for each brand, to capture card number, expiry and CVV, then swapped in the real one. Electrolux's first investigation says the skimmer ran from 1 Sep to 25 Dec; a researcher saw evidence it was active on 8 Sep. A spokesman says there is no evidence its core systems or databases were compromised. The ABC (27 Dec) reports access to the system was gained through one of Electrolux's third-party suppliers; how the supplier was compromised hasn't been stated.",
   "method_tier": "secondary",
-  "impact": "Electrolux took down its online payment portals as soon as it found the skimmer and says all five sites are now fixed and taking payments again. It hasn't said how many shoppers' card details were taken, and urges customers to watch their accounts.",
+  "impact": "Electrolux Group says approximately 18,000 consumers may be affected. Data at risk may include names, email addresses, postal addresses, phone numbers and credit card details. The five sites were fixed and taking payments again from 26 Dec, with extra security and monitoring; Electrolux says it will contact affected customers once it has clearer contact details, and urges them to check card statements.",
   "ai": {
    "confirmed": false,
    "mentioned": false,
@@ -7436,6 +7436,18 @@
     "label": "AAP via Yahoo News Australia, 'No evidence' homeware brand compromised in card skim, 26 Dec 2026",
     "tier": "secondary",
     "url": "https://au.news.yahoo.com/no-evidence-homeware-brand-compromised-042446435.html"
+   },
+   {
+    "kind": "Journalism (ABC News, with an Electrolux Group statement)",
+    "label": "ABC News, credit card details among data potentially stolen from 18,000 Electrolux customers, 27 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+   },
+   {
+    "kind": "Journalism (AAP, with an Electrolux spokesperson)",
+    "label": "AAP via Yahoo News Australia, credit cards among data compromised in Electrolux hack, 27 Dec 2026",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/credit-cards-among-data-compromised-033601498.html"
    }
   ],
   "caveats": [
@@ -7443,9 +7455,10 @@
    "Electrolux Group told the ABC it is investigating and has stopped access to the payment gateways on all sites. The method detail comes from outside researchers (Scott Helme, and Dvuln, which verified a live skimmer with test card details).",
    "The look-alike payment window is code injected to fool shoppers, not a human-factor compromise of Electrolux or its platform, so HACS isn't counted (same basis as Supré).",
    "Updated 26 Dec 2026 by the scan: AAP (26 Dec) quotes an Electrolux spokesman that the sites are remediated, the skimmer ran 1 Sep to 25 Dec per its initial investigation, and there's no evidence core systems or databases were compromised. incident_date moved from 30 Nov to 1 Sep.",
-   "The AAP story says AI is suspected in the Australia Post and NAB breaches; that line doesn't name this incident, so AI isn't counted as mentioned."
+   "The AAP story says AI is suspected in the Australia Post and NAB breaches; that line doesn't name this incident, so AI isn't counted as mentioned.",
+   "Updated 27 Dec 2026 by the scan: Electrolux Group statement (ABC and AAP, 27 Dec) puts the number at approximately 18,000 consumers and lists names, emails, postal addresses, phone numbers and card details. ABC says access came through a third-party supplier. Neither story mentions AI, phishing or social engineering, so status stays neither."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "location_basis": "HQ",
   "location_city": "Sydney",
   "location_state": "NSW",
