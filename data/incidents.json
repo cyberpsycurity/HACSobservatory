@@ -7618,5 +7618,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 28 Dec 2026 by the scan.",
+   "Same Yotpo incident as the other Yotpo brands. Beginning Boutique's own notice gives no method, so neither AI nor HACS is marked.",
+   "The notice says the incident was within Yotpo's systems, not Beginning Boutique's website or payment systems. Date of the notice not shown; a tracker lists it as made public 27 Dec."
+  ],
+  "checked": "2026-12-28",
+  "country": "Australia",
+  "date_reported": "2026-12-27",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-beginning-boutique-yotpo",
+  "impact": "As stated by the company: first and last names, email addresses, some phone numbers, and order numbers, products and dates. It says payment and banking details, passwords, ID details, dates of birth and postal addresses were not involved. Number affected not disclosed.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Gold Coast",
+  "location_lat": -28.02,
+  "location_lon": 153.4,
+  "location_note": "Mapped to Gold Coast, Qld, where the brand is based, not checked against a source.",
+  "location_place": "Beginning Boutique, Gold Coast",
+  "location_state": "QLD",
+  "method": "Customer data was downloaded from Yotpo, an outside provider, after an unauthorised third party got into Yotpo's internal systems. Yotpo told the company on 13 Dec. No method given. The company says it ended its relationship with Yotpo and notified the ACSC and the OAIC.",
+  "method_tier": "primary",
+  "org": "Beginning Boutique (via Yotpo)",
+  "sector": "Retail",
+  "sources": [
+   {
+    "kind": "Official statement (company website)",
+    "label": "Beginning Boutique, Data security update",
+    "tier": "primary",
+    "url": "https://www.beginningboutique.com.au/pages/data-security-update"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
