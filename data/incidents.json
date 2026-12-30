@@ -7700,5 +7700,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 30 Dec 2026 by the scan.",
+   "The ABC's article body does not say which edition of Grazia's website was involved; its page tags say Grazia Australia, and researchers detected the code from an Australian connection (and from a US one).",
+   "A website compromise that targets visitors' iPhones, not a breach of customer records. Grazia had not commented when the ABC published. No AI or human-factor method is given, so neither is marked; the attack needs no click or login from the visitor."
+  ],
+  "checked": "2026-12-30",
+  "country": "Australia",
+  "date_reported": "2026-12-30",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-grazia-website",
+  "impact": "As reported by the ABC, citing researchers: iPhones running outdated iOS that visited the site could be exploited to steal photos, messages, location history and crypto wallet details. Not known how many visitors were affected or whether any phone was compromised. Apple has released fixes.",
+  "incident_date": "2026-12-28",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney as an assumed home city for Grazia's Australian edition, not checked against a source.",
+  "location_place": "Grazia (Australian edition), Sydney",
+  "location_state": "NSW",
+  "method": "Per researchers Scott Helme and Jamieson O'Reilly (Dvuln), cited by the ABC: malicious code hidden on the Grazia website, linked to the DarkSword iOS exploit kit, attacked vulnerable iPhones that simply visited the site (drive-by). Code seen live from 28 Dec 9:44pm to at least 29 Dec 1:35pm AEDT; attacker domain registered 2 Dec. How the site was compromised is not stated.",
+  "method_tier": "secondary",
+  "org": "Grazia (fashion magazine website)",
+  "sector": "Media",
+  "sources": [
+   {
+    "kind": "Journalism citing named researchers",
+    "label": "ABC News, Sophisticated hacking tool found on fashion magazine Grazia's website, 30 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
