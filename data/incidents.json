@@ -7659,5 +7659,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 30 Dec 2026 by the scan.",
+   "Synnex's own notice of 29 Dec does not say how the sign-in was obtained, so neither AI nor HACS is marked.",
+   "Earlier reports (from 28 Dec) relied on a security vendor's advisory; this row rests on the company's own notice. A tracker cites a vendor count of at least 426 affected Microsoft accounts; not checked here."
+  ],
+  "checked": "2026-12-30",
+  "country": "Australia",
+  "date_reported": "2026-12-28",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-synnex-australia",
+  "impact": "As stated by the company: an unauthorised account reached some customer cloud tenants, with activity including access to Azure Key Vault and Azure Resource Manager. Number of customers not disclosed; affected resellers emailed. Cloud portal offline, planned back on 31 Dec.",
+  "incident_date": "2026-12-27",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne, where Synnex Australia opened its headquarters (company news releases); city centre used.",
+  "location_place": "Synnex Australia, Melbourne",
+  "location_state": "VIC",
+  "method": "Unauthorised access to a sign-in used to administer partners' Microsoft services (identified 28 Dec, occurred 27 Dec). No method given. Synnex revoked sessions and removed Microsoft partner admin access to customer tenancies for all partners.",
+  "method_tier": "primary",
+  "org": "Synnex Australia (IT distributor, Microsoft cloud partner)",
+  "sector": "Technology (IT distribution and cloud services)",
+  "sources": [
+   {
+    "kind": "Official statement (company website)",
+    "label": "Synnex Australia, Important security update for all CSP Synnex partners, 29 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
