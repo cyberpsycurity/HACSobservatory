@@ -7741,5 +7741,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 31 Dec 2026 by the scan.",
+   "The ABC article does not say how the lender's credentials were obtained, when the three days of access were, or how many files were read. Equifax says its own systems were not compromised. No AI or human-factor method is given, so neither is marked.",
+   "The ABC names Pepper Money as the lender in whose name loans were sought; Pepper Money says it did not request the checks and its systems were not compromised. Equifax did not name the lending customer whose credentials were used."
+  ],
+  "checked": "2026-12-31",
+  "country": "Australia",
+  "date_reported": "2026-12-31",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-equifax-australia",
+  "impact": "As reported by the ABC: an unknown number of individual credit files were accessed; at least 10 people were told someone tried to take out a $1,000 Pepper Money loan in their name. Equifax is notifying affected people by mail and placing blocks on their credit reports.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "North Sydney",
+  "location_lat": -33.84,
+  "location_lon": 151.21,
+  "location_note": "Mapped to North Sydney as Equifax Australia's assumed head office, not checked against a source.",
+  "location_place": "Equifax Australia, North Sydney",
+  "location_state": "NSW",
+  "method": "Per an Equifax Australia statement to the ABC: an unauthorised third party used login credentials assigned to one of Equifax's lending customers to access individual credit files over three days. Equifax disabled the access and is still working out how the credentials were misused.",
+  "method_tier": "primary",
+  "org": "Equifax Australia (credit files)",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "Company statement reported by journalism",
+    "label": "ABC News, Equifax customers report fraudulent loan attempts after credit files breach, 31 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
