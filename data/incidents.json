@@ -7789,5 +7789,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 31 Dec 2026 by the scan.",
+   "The breach was at AU10TIX, an outside ID verification provider, in November 2026; CommSec says it learned on 21 Dec that its customers were affected. AU10TIX itself was earlier not added as a non-Australian organisation; this row exists because an Australian organisation has now stated impact.",
+   "The ABC refers only to a 'vulnerability' at AU10TIX, which AU10TIX says it fixed within hours of finding the breach on 25 Nov. No AI or human-factor method is given, so neither is marked. The ABC's AI-wave reference is a link to a separate story, not a line in this article."
+  ],
+  "checked": "2026-12-31",
+  "country": "Australia",
+  "date_reported": "2026-12-31",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-commsec",
+  "impact": "As reported by the ABC: some CommSec international trading customers had copies of passports or photo ID, and the selfies submitted with them, stolen. CommBank declined to say how many customers were affected. CommSec is advising affected customers to contact the Australian Passport Office.",
+  "incident_date": "2026-11-25",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_note": "Mapped to Sydney city centre as CommSec's assumed head office, not checked against a source.",
+  "location_place": "CommSec, Sydney",
+  "location_state": "NSW",
+  "method": "Per the ABC: customer ID documents were stolen in a breach of AU10TIX, a third-party ID verification provider used by CommSec, through a vulnerability AU10TIX says it fixed within hours of finding it on 25 Nov 2026. CommSec's own systems are not reported as breached.",
+  "method_tier": "secondary",
+  "org": "CommSec (via AU10TIX)",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "Journalism with company notice to customers",
+    "label": "ABC News, CommSec clients have passport and ID details stolen in third-party cyber attack, 31 Dec 2026",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
