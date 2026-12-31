@@ -1,105 +1,112 @@
 [
  {
-  "id": "2026-12-woolworths",
-  "org": "Woolworths Group",
-  "sector": "Retail",
-  "country": "Australia",
-  "incident_date": "2026-12-04",
-  "date_reported": "2026-12-04",
-  "method": "Criminal access to a customer database, followed days later by a further attack across additional systems. How the attackers got in has not been disclosed.",
-  "impact": "A database of about 14 million customer records (names, contact details, dates of birth, rewards numbers) was accessed. Online shopping for Woolworths, BIG W and Milkrun was switched off after the second attack. On 14 Dec Woolworths told the ASX the incidents had cost about $180 million in sales from 8 to 13 Dec, with online shopping still closed and store and distribution operations disrupted.",
-  "method_tier": "primary",
   "ai": {
-   "mentioned": true,
    "confirmed": false,
+   "label": "described as AI-led",
+   "mentioned": true,
    "note": "Al Jazeera calls it the latest in a series of AI-led hacks, and the ABC reports officials saying AI is speeding up the wave. Woolworths has not said AI was involved.",
    "sources": [
     {
+     "kind": "Journalism",
      "label": "Al Jazeera, 9 Dec 2026",
-     "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
      "tier": "secondary",
-     "kind": "Journalism"
+     "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
     },
     {
+     "kind": "Journalism",
      "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
      "tier": "secondary",
-     "kind": "Journalism"
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
     }
-   ],
-   "label": "described as AI-led"
+   ]
   },
+  "caveats": [
+   "Woolworths' own pages give no method. The 14 million figure is the size of the database as reported from its ASX notice; how many records were actually taken is still being assessed.",
+   "A forum seller calling itself KrimCo claimed the attack and offered the data for sale. That claim is unverified.",
+   "Commentary about outsourced IT or a Microsoft flaw being the way in is speculation; no source connects either to this incident.",
+   "Updated 14 Dec 2026 by the scan: sales impact from Woolworths' ASX update as reported by the ABC. Still no method given.",
+   "Updated 31 Dec 2026 by the scan: sales and recovery figures from Woolworths' 31 Dec update as reported by Sharecafe; the ASX document itself wasn't read here. The update describes 'unauthorised access by cyber criminals to the company systems' and still gives no method."
+  ],
+  "checked": "2026-12-31",
+  "country": "Australia",
+  "date_reported": "2026-12-04",
+  "demo": true,
+  "human": [
+   {
+    "label": "Teams IT support scam",
+    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
+    "source": {
+     "kind": "Journalism",
+     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
+     "tier": "secondary",
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    },
+    "status": "mentioned",
+    "type": "social_engineering"
+   }
+  ],
+  "id": "2026-12-woolworths",
+  "impact": "A database of about 14 million customer records (names, contact details, dates of birth, rewards numbers) was accessed. Online shopping for Woolworths, BIG W and Milkrun was switched off after the second attack. On 14 Dec Woolworths told the ASX the incidents had cost about $180 million in sales from 8 to 13 Dec. Its 31 Dec update, as reported by Sharecafe, puts the group sales hit at about one billion dollars from 8 to 30 Dec (about A$860m Australian Food, NZ$90m New Zealand Food, A$80m BIG W), says SAP, warehouse management and core cloud systems are operational again, and expects Australian online shopping to return before the end of January.",
+  "incident_date": "2026-12-04",
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.87,
+  "location_lon": 151.21,
+  "location_place": "Woolworths Group head office, Bella Vista",
+  "location_source": {
+   "label": "Yahoo Finance company profile",
+   "url": "https://au.finance.yahoo.com/q/pr?s=WOW.AX"
+  },
+  "location_state": "NSW",
+  "method": "Criminal access to a customer database, followed days later by a further attack across additional systems. How the attackers got in has not been disclosed.",
+  "method_tier": "primary",
+  "org": "Woolworths Group",
+  "sector": "Retail",
   "sources": [
    {
+    "kind": "Company statement",
     "label": "Woolworths Group cyber incident updates page",
-    "url": "https://woolworthsgroup.com.au/au/en/cyber-incident.html",
     "tier": "primary",
-    "kind": "Company statement"
+    "url": "https://woolworthsgroup.com.au/au/en/cyber-incident.html"
    },
    {
+    "kind": "Company statement",
     "label": "Woolworths Group media release, 4 Dec 2026",
-    "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
     "tier": "primary",
-    "kind": "Company statement"
+    "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
    },
    {
+    "kind": "Journalism",
     "label": "BleepingComputer on the second Woolworths incident, 8 Dec 2026",
-    "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
     "tier": "secondary",
-    "kind": "Journalism"
+    "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach"
    },
    {
+    "kind": "Journalism",
     "label": "Al Jazeera, 9 Dec 2026",
-    "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
     "tier": "secondary",
-    "kind": "Journalism"
+    "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
    },
    {
+    "kind": "Journalism",
     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
     "tier": "secondary",
-    "kind": "Journalism"
+    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
    },
    {
     "kind": "Journalism",
     "label": "ABC News markets live blog, 14 Dec 2026",
     "tier": "secondary",
     "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-   }
-  ],
-  "caveats": [
-   "Woolworths' own pages give no method. The 14 million figure is the size of the database as reported from its ASX notice; how many records were actually taken is still being assessed.",
-   "A forum seller calling itself KrimCo claimed the attack and offered the data for sale. That claim is unverified.",
-   "Commentary about outsourced IT or a Microsoft flaw being the way in is speculation; no source connects either to this incident.",
-   "Updated 14 Dec 2026 by the scan: sales impact from Woolworths' ASX update as reported by the ABC. Still no method given."
-  ],
-  "human": [
+   },
    {
-    "type": "social_engineering",
-    "status": "mentioned",
-    "note": "Coverage of this attack carries the ASD's warning that criminals are posing as IT support on Microsoft Teams to get remote access. The ASD says that warning is separate from the reported incidents, so it is mentioned only.",
-    "source": {
-     "label": "ABC News live coverage of the cyber attacks, 11 Dec 2026",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-     "tier": "secondary",
-     "kind": "Journalism"
-    },
-    "label": "Teams IT support scam"
+    "kind": "Journalism reporting the company's ASX update",
+    "label": "Sharecafe, Woolworths Group Provides Cyber Incident and Sales Impact Update, 31 Dec 2026",
+    "tier": "secondary",
+    "url": "https://sharecafe.com.au/2026/12/31/woolworths-group-provides-cyber-incident-and-sales-impact-update"
    }
   ],
-  "checked": "2026-12-14",
-  "demo": true,
-  "wave": "au-dec-2026",
-  "location_city": "Sydney",
-  "location_state": "NSW",
-  "location_basis": "HQ",
-  "location_place": "Woolworths Group head office, Bella Vista",
-  "location_source": {
-   "label": "Yahoo Finance company profile",
-   "url": "https://au.finance.yahoo.com/q/pr?s=WOW.AX"
-  },
-  "location_lat": -33.87,
-  "location_lon": 151.21
+  "wave": "au-dec-2026"
  },
  {
   "id": "2026-12-australia-post",
