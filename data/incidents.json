@@ -8041,5 +8041,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 1 Jan 2027 by the scan.",
+   "Neither the company's statements nor the coverage say how the intrusion happened, so neither AI nor a human factor is marked. The Guardian's headline says 'stolen'; its body and the company say 'accessed'.",
+   "Head office location not checked against a source."
+  ],
+  "checked": "2027-01-01",
+  "country": "Australia",
+  "date_reported": "2027-01-01",
+  "demo": true,
+  "human": [],
+  "id": "2027-01-chemist-warehouse",
+  "impact": "About 4,300 customers in Australia and New Zealand, per the company as reported by AAP and Guardian Australia: personal information from records of declined online payment attempts (including ones flagged as potentially fraudulent), plus the last four digits and expiry dates of the cards used. The company says no personal health information was accessed and it will contact each affected customer. Its website was taken offline until further notice.",
+  "incident_date": "2026-12-29",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.8136,
+  "location_lon": 144.9631,
+  "location_note": "Mapped to Melbourne city centre on the assumption that Chemist Warehouse's head office is in Melbourne; not checked against a source.",
+  "location_place": "Chemist Warehouse, Melbourne",
+  "location_state": "VIC",
+  "method": "Per a company spokesperson (Guardian Australia) and AAP: unauthorised access to 'a small subset' of online records, identified and halted on 29 Dec, several weeks after the records were first accessed. How access was gained is not stated.",
+  "method_tier": "secondary",
+  "org": "Chemist Warehouse",
+  "sector": "Retail (pharmacy)",
+  "sources": [
+   {
+    "kind": "Journalism quoting company spokesperson",
+    "label": "Guardian Australia, 1 Jan 2027",
+    "tier": "secondary",
+    "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+   },
+   {
+    "kind": "Journalism (AAP)",
+    "label": "Yahoo News Australia (AAP), 1 Jan 2027",
+    "tier": "secondary",
+    "url": "https://au.news.yahoo.com/chemist-warehouse-shuts-down-website-071241306.html"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
