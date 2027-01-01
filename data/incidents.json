@@ -7832,26 +7832,43 @@
   "wave": "au-dec-2026"
  },
  {
-  "id": "2026-12-peter-alexander",
-  "org": "Peter Alexander",
-  "sector": "Retail",
-  "country": "Australia",
-  "date_reported": "2026-12-31",
-  "incident_date": "",
-  "wave": "au-dec-2026",
-  "demo": true,
-  "checked": "2027-01-01",
-  "method": "Per the company's notice to customers, as reported by NewsWire: 'unauthorised third party access to our systems containing personal information'. How the access happened, and which system, is not stated.",
-  "method_tier": "secondary",
-  "impact": "Per the company's notice as reported by NewsWire: first names and email addresses of some customers in Australia and New Zealand were accessed. The company says passwords, last names, mobile numbers, dates of birth, card details, addresses and order details were not. It has engaged cyber security experts and notified regulators in both countries.",
   "ai": {
    "confirmed": false,
    "mentioned": false,
    "note": "",
    "sources": []
   },
+  "caveats": [
+   "Added 1 Jan 2027 by the scan.",
+   "The company's warning that the stolen details could be used for scams and phishing is about possible later misuse, not how the breach happened, so HACS is not marked. The article places it in the wider wave of retail incidents but makes no AI link, so AI is not marked.",
+   "Updated 1 Jan 2027 by the scan: the company's own notice (marked updated, no update date shown) now lists last names and mobile numbers, where provided, as accessed. This replaces the earlier NewsWire account that said they were not. Still no method given, so status stays neither/neither. The 7NEWS report could not be opened here."
+  ],
+  "checked": "2027-01-01",
+  "country": "Australia",
+  "date_reported": "2026-12-31",
+  "demo": true,
   "human": [],
+  "id": "2026-12-peter-alexander",
+  "impact": "Per the company's own customer notice (31 Dec 2026, marked updated): first names and email addresses of some customers in Australia and New Zealand were accessed, plus last names and mobile numbers where customers had provided them. The company says passwords, dates of birth, card details, delivery and billing addresses and detailed order information were not. It has engaged cyber security experts and notified regulators in both countries.",
+  "incident_date": "",
+  "location_basis": "HQ",
+  "location_city": "Melbourne",
+  "location_lat": -37.81,
+  "location_lon": 144.96,
+  "location_note": "Mapped to Melbourne city centre: the brand was founded in Melbourne and is part of Just Group (Premier Investments); head office not checked against a source.",
+  "location_place": "Peter Alexander, Melbourne",
+  "location_state": "VIC",
+  "method": "Per the company's own customer notice: 'unauthorised third party access to our systems'. How the access happened, and which system, is not stated.",
+  "method_tier": "primary",
+  "org": "Peter Alexander",
+  "sector": "Retail",
   "sources": [
+   {
+    "kind": "Official statement (company website)",
+    "label": "Peter Alexander, Data security breach: Customer update, 31 Dec 2026 (updated)",
+    "tier": "primary",
+    "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update"
+   },
    {
     "kind": "Journalism quoting company notice to customers",
     "label": "The Nightly (NewsWire, first published on news.com.au), Peter Alexander data breach exposes customer names and email addresses in Australia and New Zealand, 31 Dec 2026",
@@ -7859,18 +7876,7 @@
     "url": "https://thenightly.com.au/business/peter-alexander-data-breach-exposes-customer-names-and-email-addresses-in-australia-and-new-zealand-c-23356642"
    }
   ],
-  "caveats": [
-   "Added 1 Jan 2027 by the scan.",
-   "The company's warning that the stolen details could be used for scams and phishing is about possible later misuse, not how the breach happened, so HACS is not marked. The article places it in the wider wave of retail incidents but makes no AI link, so AI is not marked.",
-   "An aggregator site reports the company later widened the notice to surnames and mobile numbers; this is unverified and not recorded. The 7NEWS report could not be opened here."
-  ],
-  "location_basis": "HQ",
-  "location_city": "Melbourne",
-  "location_state": "VIC",
-  "location_lat": -37.81,
-  "location_lon": 144.96,
-  "location_place": "Peter Alexander, Melbourne",
-  "location_note": "Mapped to Melbourne city centre: the brand was founded in Melbourne and is part of Just Group (Premier Investments); head office not checked against a source."
+  "wave": "au-dec-2026"
  },
  {
   "id": "2026-12-programmed",
