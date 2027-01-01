@@ -8088,5 +8088,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 1 Jan 2027 by the scan.",
+   "Only one report found so far (SMB Tech, quoting the company's notice to customers); no notice on the company's own site found yet. The notice doesn't say how the third-party platform was accessed or name it, so neither AI nor a human factor is marked. The company's warning to customers about phishing is post-breach advice, not the method.",
+   "The company had an earlier, separate incident in 2023; this row is the new one.",
+   "Head office location per SMB Tech (Sydney); mapped to city centre."
+  ],
+  "checked": "2027-01-01",
+  "country": "Australia",
+  "date_reported": "2027-01-01",
+  "demo": true,
+  "human": [],
+  "id": "2027-01-summ",
+  "impact": "Some customers' email addresses, card brand and card expiry dates may have been exposed, per the company's notice as reported. The company says passwords, full card numbers, security codes, exchange API keys and wallet addresses were not included. Number affected not stated.",
+  "incident_date": null,
+  "location_basis": "HQ",
+  "location_city": "Sydney",
+  "location_lat": -33.8688,
+  "location_lon": 151.2093,
+  "location_note": "Mapped to Sydney city centre; SMB Tech says the company is headquartered in Sydney.",
+  "location_place": "Summ (crypto tax software), Sydney",
+  "location_state": "NSW",
+  "method": "Per the company's notice to customers, as reported by SMB Tech: an unauthorised party accessed customer contact records on an external platform used by several companies, including Summ. The platform is not named and how access was gained is not stated.",
+  "method_tier": "secondary",
+  "org": "Summ (formerly Crypto Tax Calculator)",
+  "sector": "Software (financial/tax)",
+  "sources": [
+   {
+    "kind": "Journalism quoting company notice",
+    "label": "SMB Tech, 1 Jan 2027",
+    "tier": "secondary",
+    "url": "https://smbtech.au/news/crypto-tax-platform-summ-discloses-security-incident-involving-third-party-provider/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
