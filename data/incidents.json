@@ -8000,5 +8000,46 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 1 Jan 2027 by the scan.",
+   "The company's notice says the activity was cyber security related but does not say how it happened, so neither AI nor a human factor is marked. Its scam warning to clients is general advice, not linked to the cause.",
+   "Head office location not checked against a source."
+  ],
+  "checked": "2027-01-01",
+  "country": "Australia",
+  "date_reported": "2026-12-29",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-mybudget",
+  "impact": "Per the company's own notice (updated 30 Dec 2026): its older mobile app and client portal were taken offline as a precaution; core services including scheduled payments continued. It has not confirmed whether personal information was affected and says it will contact affected clients directly.",
+  "incident_date": "2026-12-20",
+  "location_basis": "HQ",
+  "location_city": "Adelaide",
+  "location_lat": -34.93,
+  "location_lon": 138.6,
+  "location_note": "Mapped to Adelaide city centre on the assumption that MyBudget's head office is in Adelaide; not checked against a source.",
+  "location_place": "MyBudget, Adelaide",
+  "location_state": "SA",
+  "method": "Per the company's own notice: security monitoring flagged unusual activity on 20 Dec on its legacy client-facing mobile app and web portal, which it says was 'cyber security related'. How it happened is still being investigated and is not stated.",
+  "method_tier": "primary",
+  "org": "MyBudget",
+  "sector": "Financial services",
+  "sources": [
+   {
+    "kind": "Organisation's own notice",
+    "label": "MyBudget, outage notice, updated 30 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.mybudget.com.au/outage/"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
