@@ -7871,5 +7871,46 @@
   "location_lon": 144.96,
   "location_place": "Peter Alexander, Melbourne",
   "location_note": "Mapped to Melbourne city centre: the brand was founded in Melbourne and is part of Just Group (Premier Investments); head office not checked against a source."
+ },
+ {
+  "id": "2026-12-programmed",
+  "org": "Programmed (via The Access Group FastTrack360)",
+  "sector": "Professional services",
+  "country": "Australia",
+  "date_reported": "2026-12-30",
+  "incident_date": "2026-12-17",
+  "wave": "au-dec-2026",
+  "demo": true,
+  "checked": "2027-01-01",
+  "method": "Per Programmed's notice: a third-party software provider (The Access Group) found unauthorised access to parts of its FastTrack360 platform on 17 Dec 2026 and told Programmed on 22 Dec. How access was gained is not stated.",
+  "method_tier": "primary",
+  "impact": "Per Programmed's notice: an unauthorised third party accessed parts of FastTrack360, a platform run by The Access Group that Programmed uses for candidate and employee data. Potentially affected details include contact and identity details, ID documents, bank, super and tax file numbers, medical records, police check results and employment records. The provider took the platform offline, secured and restored it; Programmed has notified the OAIC and will contact people once they are identified.",
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "human": [],
+  "sources": [
+   {
+    "kind": "Official statement (company website)",
+    "label": "Programmed, FastTrack360 security update, 30 Dec 2026",
+    "tier": "primary",
+    "url": "https://programmed.com.au/fasttrack-360-security-update/"
+   }
+  ],
+  "caveats": [
+   "Added 1 Jan 2027 by the scan.",
+   "Programmed's notice says it is not an indication that anyone's information has been confirmed as compromised, and that its own systems were not found to be compromised. Neither the notice nor the provider's notice as described by trackers says how access was gained, so AI and HACS are not marked.",
+   "Other clients of the same platform may be affected; only Programmed is recorded here because only its own notice was read. Head office location not checked against a source."
+  ],
+  "location_basis": "HQ",
+  "location_city": "Perth",
+  "location_state": "WA",
+  "location_lat": -31.9523,
+  "location_lon": 115.8613,
+  "location_place": "Programmed, Perth",
+  "location_note": "Mapped to Perth city centre on the assumption that Programmed's head office is in Perth; not checked against a source."
  }
 ]
