@@ -8177,5 +8177,47 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 2 Jan 2027 by the scan.",
+   "Energy Queensland's statement says the suspicious activity was on the recruitment provider's network, not its own systems, and that it does not yet know whether any employee information was compromised. The provider is not named. No method is given, so AI and HACS are not marked.",
+   "Separate from the 12 Dec Yurika meter platform incident; no link stated.",
+   "Mapped to Brisbane as Energy Queensland's home city, not checked against a source."
+  ],
+  "checked": "2027-01-02",
+  "country": "Australia",
+  "date_reported": "2026-12-31",
+  "demo": true,
+  "human": [],
+  "id": "2026-12-energy-queensland-recruiter",
+  "impact": "Per Energy Queensland's statement: whether any employee information was compromised is not yet known; staff will be told when more is known. Energy Queensland disabled its integrations with the supplier, and says some online systems across the group are temporarily unavailable as a precaution.",
+  "incident_date": "2026-12-31",
+  "location_basis": "HQ",
+  "location_city": "Brisbane",
+  "location_lat": -27.47,
+  "location_lon": 153.03,
+  "location_note": "Mapped to Brisbane as Energy Queensland's home city, not checked against a source.",
+  "location_place": "Energy Queensland head office",
+  "location_state": "QLD",
+  "method": "Per Energy Queensland's statement: an unnamed external recruitment service provider told it that it is investigating a potential cyber security incident on the provider's own network. How it happened is not stated.",
+  "method_tier": "primary",
+  "org": "Energy Queensland (via recruitment provider)",
+  "sector": "Energy",
+  "sources": [
+   {
+    "kind": "Official statement (company website)",
+    "label": "Energy Queensland, Cyber security statement, 31 Dec 2026",
+    "tier": "primary",
+    "url": "https://www.energyq.com.au/about-us/news/cyber-security-statement-from-energy-queensland"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
