@@ -8130,5 +8130,52 @@
    }
   ],
   "wave": "au-dec-2026"
+ },
+ {
+  "ai": {
+   "confirmed": false,
+   "mentioned": false,
+   "note": "",
+   "sources": []
+  },
+  "caveats": [
+   "Added 2 Jan 2027 by the scan.",
+   "The department's statement says it detected suspicious cyber activity and took systems offline as a precaution; it does not say what the activity was, how it happened, or whether any data was accessed. The reports make no AI or human-factor link, so neither is marked.",
+   "Mapped to Perth as the department's home city, not checked against a source."
+  ],
+  "checked": "2027-01-02",
+  "country": "Australia",
+  "date_reported": "2027-01-01",
+  "demo": true,
+  "human": [],
+  "id": "2027-01-fuelwatch-wa",
+  "impact": "Per the WA Department of Local Government, Industry Regulation and Safety (LGIRS), as reported by SBS News and ABC News: the FuelWatch website and some other department websites and systems were shut down over the New Year long weekend, pausing form submissions, licence renewals and online payments. Retailers were told they need not lodge fuel prices during the outage. No data impact reported.",
+  "incident_date": "2027-01-01",
+  "location_basis": "HQ",
+  "location_city": "Perth",
+  "location_lat": -31.95,
+  "location_lon": 115.86,
+  "location_note": "Mapped to Perth city centre as the WA department's home city; not checked against a source.",
+  "location_place": "WA Department of Local Government, Industry Regulation and Safety, Perth",
+  "location_state": "WA",
+  "method": "Per the department's statement, as reported: it detected suspicious cyber activity on FuelWatch and took the site and some other functions offline as a preventative measure while it reviews whether websites and data are safe. How the activity occurred is not stated.",
+  "method_tier": "secondary",
+  "org": "FuelWatch (WA Department of Local Government, Industry Regulation and Safety)",
+  "sector": "Government",
+  "sources": [
+   {
+    "kind": "Journalism quoting department statement",
+    "label": "SBS News, Chemist Warehouse says customer data stolen in cyber attack, shuts down website (incl. FuelWatch), 1 Jan 2027",
+    "tier": "secondary",
+    "url": "https://www.sbs.com.au/news/article/chemist-warehouse-cyberattack/84gapj1d2"
+   },
+   {
+    "kind": "Journalism quoting department statement",
+    "label": "ABC News, Perth local news briefing, 1 Jan 2027",
+    "tier": "secondary",
+    "url": "https://www.abc.net.au/news/2027-01-01/perth-local-news-briefing/107549474"
+   }
+  ],
+  "wave": "au-dec-2026"
  }
 ]
